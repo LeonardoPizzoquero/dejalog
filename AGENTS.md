@@ -29,6 +29,7 @@ documentation, and builds with the oldest supported Rust (1.85).
 |---|---|
 | `src/lib.rs` | the public API |
 | `src/format.rs` | the file format, blocks and threads |
+| `src/index.rs` | the optional word list of a block, and what it rules out |
 | `src/search.rs` | finds lines in a compressed file |
 | `src/main.rs` | the command |
 | `src/model/mod.rs` | compresses and restores one block |

@@ -8,13 +8,14 @@
 - `dejalog test app.log.deja` restores in memory and verifies the checksums.
 - `dejalog decompress app.log.deja` writes `app.log`; `-o -` prints it.
 - `dejalog grep "text" app.log.deja [-n] [-c] [-i]` prints matching lines without writing the restored file. Fixed text, no regular expressions.
+- `dejalog compress --index app.log` adds a word list (8% to 50% larger) so that grep skips blocks that cannot match: much faster for rare ids and for texts that are not there, no gain for common words.
 - `-b MB` block size (default 16): larger makes smaller files, smaller uses more threads. `-t N` threads (default: processors, at most 4), each up to 700 MB of memory.
 - Exit status: 0 done, 1 grep found nothing, 2 error (message on standard error).
 - Rust: `dejalog::compress(&data, &Options::default())`, `dejalog::decompress(&packed)?`, and `compress_stream`, `decompress_stream`, `search` for files.
 
 ## Tips for agents
 
-- Estimate the time first: 1 GB takes about 5 minutes with 4 threads, and so does every `grep` over it. For several questions about one file, restore it once and use normal tools.
+- Estimate the time first: 1 GB takes about 5 minutes with 4 threads, and so does every `grep` over it unless it has an index. For several questions about one file, restore it once and use normal tools.
 - Run `dejalog test` before you delete an original, and only delete it if the user asked for that.
 - Do not use it for files that must be opened quickly or often, for binary data, or for data that is compressed already.
 
