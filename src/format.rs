@@ -2,18 +2,24 @@
 //!
 //! ```text
 //! file   = "DEJA" version block* 0
-//! block  = length packed-length method crc32(packed) crc32(original) packed
+//! block  = length packed-length method crc32(packed) crc32(original) packed        in version 1
+//! block  = the same, then index-length crc32(index) index                          in version 2
 //! ```
+//!
+//! Version 2 is only written when an index is wanted, so that older programs can read all other files.
 //!
 //! Lengths are LEB128 numbers, checksums are little-endian. A block's length is never 0.
 
 use crate::checksum::crc32;
+use crate::index::{push_number, Index};
 use crate::{default_threads, model, Error};
+use std::collections::VecDeque;
 use std::io::{Read, Write};
 use std::thread;
 
 const MAGIC: [u8; 4] = *b"DEJA";
 const VERSION: u8 = 1;
+const VERSION_WITH_INDEX: u8 = 2;
 
 /// The largest block, 1 GiB.
 pub const MAX_BLOCK_SIZE: usize = 1 << 30;
@@ -26,11 +32,14 @@ pub struct Options {
     pub block_size: usize,
     /// Blocks compressed at the same time. Each takes up to 700 MB of memory.
     pub threads: usize,
+    /// Adds a list of its words to every block. The file grows by a tenth to a half, and
+    /// [`search`](crate::search) skips the blocks that cannot match.
+    pub index: bool,
 }
 
 impl Default for Options {
     fn default() -> Self {
-        Options { block_size: 16 << 20, threads: default_threads() }
+        Options { block_size: 16 << 20, threads: default_threads(), index: false }
     }
 }
 
@@ -52,23 +61,32 @@ enum Method {
     Modelled = 1,
 }
 
-struct Block {
+pub struct Block {
     len: usize,
     method: Method,
     packed_checksum: u32,
     checksum: u32,
     packed: Vec<u8>,
+    /// Packed as well; `None` in version 1.
+    index: Option<Vec<u8>>,
 }
 
 impl Block {
-    fn compress(data: Vec<u8>) -> Self {
+    fn compress(Cut { data, whole_lines }: Cut, with_index: bool) -> Self {
+        let index = with_index.then(|| Index::new(&data, whole_lines).pack());
         let (len, checksum) = (data.len(), crc32(&data));
         let modelled = model::compress(&data);
         let (method, packed) = if modelled.len() < len { (Method::Modelled, modelled) } else { (Method::Stored, data) };
-        Block { len, method, packed_checksum: crc32(&packed), checksum, packed }
+        Block { len, method, packed_checksum: crc32(&packed), checksum, packed, index }
     }
 
-    fn restore(self) -> Result<Vec<u8>, Error> {
+    /// The words of this block, if it has an index.
+    pub fn index(&self) -> Result<Option<Index>, Error> {
+        let index = self.index.as_deref().map(|i| Index::unpack(i).ok_or(Error::Corrupt("an index makes no sense")));
+        index.transpose()
+    }
+
+    pub fn restore(self) -> Result<Vec<u8>, Error> {
         if crc32(&self.packed) != self.packed_checksum {
             return Err(Error::Corrupt("a block has changed"));
         }
@@ -94,11 +112,20 @@ impl Block {
         header.extend(self.checksum.to_le_bytes());
         output.write_all(&header)?;
         output.write_all(&self.packed)?;
-        Ok((header.len() + self.packed.len()) as u64)
+        let mut written = header.len() + self.packed.len();
+        if let Some(index) = &self.index {
+            header.clear();
+            push_number(&mut header, index.len() as u64);
+            header.extend(crc32(index).to_le_bytes());
+            output.write_all(&header)?;
+            output.write_all(index)?;
+            written += header.len() + index.len();
+        }
+        Ok(written as u64)
     }
 
     /// `None` at the end of the file.
-    fn read(input: &mut impl Read) -> Result<Option<Self>, Error> {
+    fn read(input: &mut impl Read, with_index: bool) -> Result<Option<Self>, Error> {
         let len = read_number(input)?;
         if len == 0 {
             return Ok(None);
@@ -115,21 +142,19 @@ impl Block {
         };
         let packed_checksum = u32::from_le_bytes(read_bytes(input)?);
         let checksum = u32::from_le_bytes(read_bytes(input)?);
-        // grows as the data arrives: a damaged length must not reserve memory
-        let mut packed = Vec::new();
-        if input.take(packed_len).read_to_end(&mut packed)? as u64 != packed_len {
-            return Err(Error::Corrupt("it ends too early"));
+        let packed = read_data(input, packed_len)?;
+        let mut index = None;
+        if with_index {
+            let index_len = read_number(input)?;
+            let index_checksum = u32::from_le_bytes(read_bytes(input)?);
+            let data = read_data(input, index_len)?;
+            if crc32(&data) != index_checksum {
+                return Err(Error::Corrupt("an index has changed"));
+            }
+            index = Some(data);
         }
-        Ok(Some(Block { len: len as usize, method, packed_checksum, checksum, packed }))
+        Ok(Some(Block { len: len as usize, method, packed_checksum, checksum, packed, index }))
     }
-}
-
-fn push_number(output: &mut Vec<u8>, mut value: u64) {
-    while value > 127 {
-        output.push(value as u8 | 128);
-        value >>= 7;
-    }
-    output.push(value as u8);
 }
 
 fn read_number(input: &mut impl Read) -> Result<u64, Error> {
@@ -145,6 +170,15 @@ fn read_number(input: &mut impl Read) -> Result<u64, Error> {
     Err(Error::Corrupt("a length is too long"))
 }
 
+/// Grows as the data arrives: a damaged length must not reserve memory.
+fn read_data(input: &mut impl Read, len: u64) -> Result<Vec<u8>, Error> {
+    let mut data = Vec::new();
+    if input.take(len).read_to_end(&mut data)? as u64 != len {
+        return Err(Error::Corrupt("it ends too early"));
+    }
+    Ok(data)
+}
+
 fn read_bytes<const N: usize>(input: &mut impl Read) -> Result<[u8; N], Error> {
     let mut bytes = [0; N];
     input.read_exact(&mut bytes)?;
@@ -152,10 +186,7 @@ fn read_bytes<const N: usize>(input: &mut impl Read) -> Result<[u8; N], Error> {
 }
 
 /// Applies `work` to all items at the same time, one thread each. A panic becomes an error.
-pub fn in_parallel<T: Send, R: Send>(
-    items: Vec<T>,
-    work: impl Fn(T) -> Result<R, Error> + Sync,
-) -> Result<Vec<R>, Error> {
+fn in_parallel<T: Send, R: Send>(items: Vec<T>, work: impl Fn(T) -> Result<R, Error> + Sync) -> Result<Vec<R>, Error> {
     let work = &work;
     thread::scope(|scope| {
         let running: Vec<_> = items.into_iter().map(|item| scope.spawn(move || work(item))).collect();
@@ -165,28 +196,40 @@ pub fn in_parallel<T: Send, R: Send>(
     })
 }
 
+struct Cut {
+    data: Vec<u8>,
+    /// No line reaches into another block.
+    whole_lines: bool,
+}
+
 /// Cuts the input into blocks that end with a line, if a line ends in them.
 struct Cutter<R> {
     input: R,
     size: usize,
     /// The beginning of a line whose end did not fit into the last block.
     rest: Vec<u8>,
+    /// The next block starts a line.
+    at_line_start: bool,
 }
 
 impl<R: Read> Cutter<R> {
-    fn next(&mut self) -> Result<Option<Vec<u8>>, Error> {
+    fn next(&mut self) -> Result<Option<Cut>, Error> {
         let mut block = std::mem::take(&mut self.rest);
         let missing = self.size - block.len();
         let read = self.input.by_ref().take(missing as u64).read_to_end(&mut block)?;
-        if read == missing {
+        let more = read == missing;
+        if more {
             if let Some(end) = block.iter().rposition(|&c| c == b'\n') {
                 self.rest = block.split_off(end + 1);
             }
         }
-        Ok((!block.is_empty()).then_some(block))
+        let ends_a_line = block.ends_with(b"\n");
+        let whole_lines = self.at_line_start && (ends_a_line || !more);
+        self.at_line_start = ends_a_line;
+        Ok((!block.is_empty()).then_some(Cut { data: block, whole_lines }))
     }
 
-    fn batch(&mut self, count: usize) -> Result<Vec<Vec<u8>>, Error> {
+    fn batch(&mut self, count: usize) -> Result<Vec<Cut>, Error> {
         let mut blocks = Vec::new();
         while blocks.len() < count {
             match self.next()? {
@@ -201,16 +244,17 @@ impl<R: Read> Cutter<R> {
 /// Compresses everything `input` has. Holds `threads` blocks in memory at a time.
 pub fn compress_stream(input: impl Read, mut output: impl Write, options: &Options) -> Result<Totals, Error> {
     let threads = options.threads.max(1);
-    let mut cutter = Cutter { input, size: options.block_size.clamp(1, MAX_BLOCK_SIZE), rest: Vec::new() };
+    let mut cutter =
+        Cutter { input, size: options.block_size.clamp(1, MAX_BLOCK_SIZE), rest: Vec::new(), at_line_start: true };
     output.write_all(&MAGIC)?;
-    output.write_all(&[VERSION])?;
+    output.write_all(&[if options.index { VERSION_WITH_INDEX } else { VERSION }])?;
     let mut totals = Totals { packed: MAGIC.len() as u64 + 2, ..Default::default() };
     loop {
         let batch = cutter.batch(threads)?;
         if batch.is_empty() {
             break;
         }
-        for block in in_parallel(batch, |data| Ok(Block::compress(data)))? {
+        for block in in_parallel(batch, |data| Ok(Block::compress(data, options.index)))? {
             totals.original += block.len as u64;
             totals.packed += block.write(&mut output)?;
             totals.blocks += 1;
@@ -221,29 +265,69 @@ pub fn compress_stream(input: impl Read, mut output: impl Write, options: &Optio
     Ok(totals)
 }
 
-/// Restores blocks in order, `threads` at a time, and hands each batch to `each`.
-pub fn restore_blocks(
+/// What to do with a block after a look at it.
+pub enum Decision {
+    Restore(Block),
+    /// The number of lines is all that is needed.
+    Skip {
+        lines: u64,
+    },
+}
+
+/// A block as it is handed out.
+pub enum Part {
+    Restored(Vec<u8>),
+    Skipped { lines: u64 },
+}
+
+/// Hands every block to `each` in order. `look` decides which ones are restored, `threads` at a time.
+pub fn for_blocks(
     mut input: impl Read,
     threads: usize,
-    mut each: impl FnMut(Vec<Vec<u8>>) -> Result<(), Error>,
+    look: impl Fn(Block) -> Result<Decision, Error> + Sync,
+    mut each: impl FnMut(Part) -> Result<(), Error>,
 ) -> Result<(), Error> {
+    let threads = threads.max(1);
     if read_bytes(&mut input).map_err(|e| if let Error::Corrupt(_) = e { Error::NotDejalog } else { e })? != MAGIC {
         return Err(Error::NotDejalog);
     }
     let [version] = read_bytes(&mut input)?;
-    if version != VERSION {
-        return Err(Error::UnsupportedVersion(version));
-    }
+    let with_index = match version {
+        VERSION => false,
+        VERSION_WITH_INDEX => true,
+        other => return Err(Error::UnsupportedVersion(other)),
+    };
     let mut more = true;
-    while more {
-        let mut batch = Vec::new();
-        while more && batch.len() < threads.max(1) {
-            match Block::read(&mut input)? {
-                Some(block) => batch.push(block),
-                None => more = false,
+    let mut waiting = VecDeque::new();
+    while more || !waiting.is_empty() {
+        // look at blocks until there is work for all threads
+        while more && waiting.iter().filter(|d| matches!(d, Decision::Restore(_))).count() < threads {
+            let mut blocks = Vec::new();
+            while more && blocks.len() < threads {
+                match Block::read(&mut input, with_index)? {
+                    Some(block) => blocks.push(block),
+                    None => more = false,
+                }
             }
+            waiting.extend(in_parallel(blocks, &look)?);
         }
-        each(in_parallel(batch, Block::restore)?)?;
+        let mut free = threads;
+        let mut batch = Vec::new();
+        while let Some(decision) = waiting.pop_front() {
+            if matches!(decision, Decision::Restore(_)) {
+                if free == 0 {
+                    waiting.push_front(decision);
+                    break;
+                }
+                free -= 1;
+            }
+            batch.push(decision);
+        }
+        let parts = in_parallel(batch, |decision| match decision {
+            Decision::Restore(block) => block.restore().map(Part::Restored),
+            Decision::Skip { lines } => Ok(Part::Skipped { lines }),
+        })?;
+        parts.into_iter().try_for_each(&mut each)?;
     }
     if input.read(&mut [0])? > 0 {
         return Err(Error::Corrupt("there is something after its end"));
@@ -254,8 +338,9 @@ pub fn restore_blocks(
 /// Restores a whole file, `threads` blocks at a time. Every block is checked before it is written.
 pub fn decompress_stream(input: impl Read, mut output: impl Write, threads: usize) -> Result<u64, Error> {
     let mut written = 0;
-    restore_blocks(input, threads, |blocks| {
-        for block in blocks {
+    let look = |block| Ok(Decision::Restore(block));
+    for_blocks(input, threads, look, |part| {
+        if let Part::Restored(block) = part {
             output.write_all(&block)?;
             written += block.len() as u64;
         }

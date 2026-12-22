@@ -91,8 +91,19 @@ kubectl logs my-pod | dejalog compress - > pod.log.deja
 `-b MB` define quanto é comprimido junto (padrão 16): mais faz arquivos menores, menos deixa mais threads
 trabalhar. `-t N` define as threads (padrão: os processadores, no máximo 4). `dejalog --help` mostra o resto.
 
-O `grep` procura um texto fixo, não padrões, e restaura o arquivo inteiro na memória para isso. Para várias
-buscas no mesmo arquivo, restaure uma vez só.
+O `grep` procura um texto fixo, não padrões, e restaura o arquivo na memória para isso.
+
+**Para buscar com frequência, comprima com `--index`.** Cada bloco passa a levar a lista das suas palavras, e o
+`grep` só restaura os blocos que podem ter o texto. Em 128 MB de logs do HDFS, com 4 threads:
+
+| | Tamanho | Um código raro | Um texto que não existe | Uma palavra comum |
+|---|---|---|---|---|
+| sem índice | 0,88 MB | 50 s | 50 s | 50 s |
+| com `--index` | 1,15 MB | 20 s | 0,6 s | 50 s |
+
+Restaurar um bloco de 16 MB leva quase todos os 20 segundos, seja qual for o tamanho do arquivo. Blocos menores
+(`-b 4`) respondem antes e comprimem um pouco menos. O índice acrescentou 8% a um log de SSH e 31% aqui. Arquivos com
+índice precisam do dejalog 0.2.
 
 No Rust:
 

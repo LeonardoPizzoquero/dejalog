@@ -19,8 +19,10 @@ mod spelling;
 mod tilt;
 mod unit;
 
-use coder::{Decoder, Encoder};
+pub use coder::{Coder, Decoder, Encoder};
+pub use counter::{probability, update_counter, UNKNOWN};
 use line_model::LineModel;
+pub use unit::is_word;
 
 /// Compresses one block. The result does not hold the length of the block.
 pub fn compress(block: &[u8]) -> Vec<u8> {

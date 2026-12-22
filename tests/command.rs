@@ -72,6 +72,9 @@ fn greps_like_grep() {
     check(&run(&here, &["grep", "-n", "-i", "ST", file]), 0, "1:10:00:01 start\n3:10:00:03 stop\n", "");
     check(&run(&here, &["grep", "-c", "10", file, file]), 0, "app.log.deja:3\napp.log.deja:3\n", "");
     check(&run(&here, &["grep", "missing", file]), 1, "", "");
+    check(&run(&here, &["compress", "app.log", "--index", "-q", "-f"]), 0, "", "");
+    check(&run(&here, &["grep", "-n", "17", file]), 0, "2:10:00:02 error 17\n", "");
+    check(&run(&here, &["grep", "18", file]), 1, "", "");
     check(&run(&here, &["grep", "--", "-x", file]), 1, "", "");
 }
 

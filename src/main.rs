@@ -11,7 +11,7 @@ const HELP: &str = "\
 Lossless compression for logs and line-delimited JSON.
 
 Usage:
-  dejalog compress FILE... [-o OUTPUT] [-b MB] [-t N] [-f] [-q]
+  dejalog compress FILE... [-o OUTPUT] [-b MB] [-t N] [-x] [-f] [-q]
   dejalog decompress FILE... [-o OUTPUT] [-t N] [-f] [-q]
   dejalog grep TEXT FILE... [-i] [-n] [-c] [-t N]
   dejalog test FILE... [-t N] [-q]
@@ -25,6 +25,8 @@ Options:
                         smaller blocks use more threads, larger ones make smaller files
   -t, --threads N       blocks at the same time (default: processors, at most 4);
                         each takes up to 700 MB of memory
+  -x, --index           compress: add a list of the words, so that grep can skip most of
+                        the file; it grows by a tenth to a half
   -f, --force           overwrite existing files
   -q, --quiet           print errors only
   -i, --ignore-case     grep: A to Z match a to z
@@ -46,6 +48,7 @@ struct Arguments {
     output: Option<String>,
     block_size: Option<usize>,
     threads: Option<usize>,
+    index: bool,
     force: bool,
     quiet: bool,
     ignore_case: bool,
@@ -72,6 +75,7 @@ impl Arguments {
                 "--output" => 'o',
                 "--block-size" => 'b',
                 "--threads" => 't',
+                "--index" => 'x',
                 "--force" => 'f',
                 "--quiet" => 'q',
                 "--ignore-case" => 'i',
@@ -90,6 +94,7 @@ impl Arguments {
                 'o' => parsed.output = Some(value()?),
                 'b' => parsed.block_size = Some(number(&argument, &value()?, MAX_BLOCK_SIZE >> 20)? << 20),
                 't' => parsed.threads = Some(number(&argument, &value()?, 1024)?),
+                'x' => parsed.index = true,
                 'f' => parsed.force = true,
                 'q' => parsed.quiet = true,
                 'i' => parsed.ignore_case = true,
@@ -179,7 +184,7 @@ fn speed(bytes: u64, start: Instant) -> f64 {
 }
 
 fn compress(arguments: &Arguments) -> Result<(), Failure> {
-    let mut options = Options { threads: arguments.threads(), ..Default::default() };
+    let mut options = Options { threads: arguments.threads(), index: arguments.index, ..Default::default() };
     if let Some(size) = arguments.block_size {
         options.block_size = size;
     }
@@ -275,7 +280,7 @@ fn run() -> Result<bool, Failure> {
     let mut arguments = arguments.map_err(|a| format!("not valid Unicode: {a:?}"))?.into_iter();
     let command = arguments.next().unwrap_or_default();
     match command.as_str() {
-        "compress" => compress(&Arguments::parse(arguments, "obtfq")?).map(|()| true),
+        "compress" => compress(&Arguments::parse(arguments, "obtxfq")?).map(|()| true),
         "decompress" => decompress(&Arguments::parse(arguments, "otfq")?).map(|()| true),
         "test" => test(&Arguments::parse(arguments, "tq")?).map(|()| true),
         "grep" => grep(Arguments::parse(arguments, "inct")?),

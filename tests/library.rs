@@ -8,7 +8,7 @@ const SAMPLE: &[u8] = include_bytes!("data/sample.log");
 const GOLDEN: &[u8] = include_bytes!("data/sample.log.deja");
 
 fn options(block_size: usize, threads: usize) -> Options {
-    Options { block_size, threads }
+    Options { block_size, threads, index: false }
 }
 
 fn round_trip(data: &[u8], options: &Options) -> Vec<u8> {
@@ -84,7 +84,7 @@ fn blocks_smaller_than_a_line_work() {
 
 #[test]
 fn every_kind_of_damage_is_reported() {
-    let packed = compress(&SAMPLE[..5000], &Options::default());
+    let packed = compress(&SAMPLE[..5000], &Options { index: true, ..Default::default() });
     for i in 0..packed.len() {
         let mut damaged = packed.clone();
         damaged[i] ^= 0x10;
@@ -110,15 +110,19 @@ fn lines_with(packed: &[u8], text: &str, ignore_case: bool) -> Vec<(u64, Vec<u8>
 
 #[test]
 fn search_finds_the_same_lines_as_a_plain_scan() {
-    for block_size in [40, 20_000] {
-        let data = if block_size == 40 { &SAMPLE[..1500] } else { SAMPLE };
-        let packed = compress(data, &options(block_size, 2));
-        for text in ["GET /api/items/1", "conexão", "nothing like this", ""] {
-            let plain = String::from_utf8_lossy(data);
-            let expected: Vec<_> = (1..).zip(plain.lines()).filter(|(_, l)| l.contains(text)).collect();
-            let found = lines_with(&packed, text, false);
-            let found: Vec<_> = found.iter().map(|(n, l)| (*n, std::str::from_utf8(l).unwrap())).collect();
-            assert_eq!(found, expected, "{text:?} in blocks of {block_size}");
+    for block_size in [100, 60_000] {
+        let data = if block_size == 100 { &SAMPLE[..700] } else { SAMPLE };
+        let plain = compress(data, &options(block_size, 2));
+        let indexed = compress(data, &Options { index: true, ..options(block_size, 2) });
+        assert!(decompress(&indexed).unwrap() == data);
+        for text in ["GET /api/items/1", "conexão", "nothing like this", "", "port 4", "zz", ": "] {
+            let data = String::from_utf8_lossy(data);
+            let expected: Vec<_> = (1..).zip(data.lines()).filter(|(_, l)| l.contains(text)).collect();
+            for packed in [&plain, &indexed] {
+                let found = lines_with(packed, text, false);
+                let found: Vec<_> = found.iter().map(|(n, l)| (*n, std::str::from_utf8(l).unwrap())).collect();
+                assert_eq!(found, expected, "{text:?} in blocks of {block_size}");
+            }
         }
     }
 }

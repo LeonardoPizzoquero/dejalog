@@ -12,13 +12,15 @@
 //! # Ok::<(), dejalog::Error>(())
 //! ```
 //!
-//! [`compress_stream`], [`decompress_stream`] and [`search`] work on files of any size.
+//! [`compress_stream`], [`decompress_stream`] and [`search`] work on files of any size. With
+//! [`Options::index`], a search skips the parts of a file that cannot match.
 
 #![warn(missing_docs)]
 
 mod checksum;
 mod error;
 mod format;
+mod index;
 mod model;
 mod search;
 
