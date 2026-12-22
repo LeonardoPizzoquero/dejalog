@@ -1,0 +1,1500 @@
+2025-12-22T10:40:01.840Z db-01 sshd[2000]: Accepted publickey for deploy from 10.0.0.5 port 36168 ssh2
+{"ts":1766400002,"level":"WARN","seq":103,"msg":"job finished","id":"3d9c11e20b8f"}
+2025-12-22T10:40:02.645Z db-01 sshd[2000]: Accepted publickey for deploy from 10.0.0.15 port 34054 ssh2
+2025-12-22T10:40:04.570Z web-01 sshd[2000]: Accepted publickey for deploy from 10.0.1.3 port 48979 ssh2
+2025-12-22T10:40:05.835Z db-01 nginx: 10.0.2.36 GET /api/items/93 200 3168 0.372
+2025-12-22T10:40:07.696Z db-01 nginx: 10.0.1.32 GET /api/items/219 200 7718 0.586
+2025-12-22T10:40:08.083Z db-01 sshd[2000]: Accepted publickey for deploy from 10.0.1.16 port 49677 ssh2
+{"ts":1766400010,"level":"INFO","seq":121,"msg":"job finished","id":"6b0a830e07bc"}
+2025-12-22T10:40:10.040Z db-01 sshd[2000]: Accepted publickey for deploy from 10.0.3.27 port 35086 ssh2
+2025-12-22T10:40:12.508Z db-01 sshd[2001]: Accepted publickey for deploy from 10.0.2.39 port 59897 ssh2
+{"ts":1766400012,"level":"WARN","seq":128,"msg":"job finished","id":"93f4a5aa3c81"}
+2025-12-22T10:40:19.023Z web-02 sshd[2001]: Accepted publickey for deploy from 10.0.3.23 port 53295 ssh2
+2025-12-22T10:40:19.132Z db-01 sshd[2001]: Accepted publickey for deploy from 10.0.1.19 port 46227 ssh2
+{"ts":1766400020,"level":"WARN","seq":137,"msg":"job finished","id":"47208ca81811"}
+{"ts":1766400020,"level":"WARN","seq":141,"msg":"job finished","id":"3b12f52ddf5d"}
+2025-12-22T10:40:20.012Z web-02 sshd[2001]: Accepted publickey for deploy from 10.0.1.15 port 41950 ssh2
+2025-12-22T10:40:21.378Z db-01 sshd[2001]: Accepted publickey for deploy from 10.0.3.35 port 50880 ssh2
+2025-12-22T10:40:21.408Z web-02 sshd[2001]: Accepted publickey for deploy from 10.0.3.26 port 36785 ssh2
+2025-12-22T10:40:22.451Z web-01 sshd[2002]: Accepted publickey for deploy from 10.0.0.14 port 37204 ssh2
+2025-12-22T10:40:23.103Z web-02 sshd[2002]: Accepted publickey for deploy from 10.0.1.35 port 31671 ssh2
+2025-12-22T10:40:23.978Z web-02 nginx: 10.0.1.17 GET /api/items/187 404 2102 0.115
+2025-12-22T10:40:24.147Z web-01 sshd[2002]: Accepted publickey for deploy from 10.0.2.6 port 52454 ssh2
+2025-12-22T10:40:31.023Z web-01 sshd[2002]: Accepted publickey for deploy from 10.0.1.34 port 64619 ssh2
+2025-12-22T10:40:32.305Z db-01 nginx: 10.0.0.34 GET /api/items/47 200 8583 0.367
+2025-12-22T10:40:32.627Z web-01 nginx: 10.0.2.15 GET /api/items/123 404 3804 0.200
+2025-12-22T10:40:33.483Z web-02 nginx: 10.0.0.18 GET /api/items/100 500 5730 0.447
+2025-12-22T10:40:40.225Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:40:40.639Z db-01 sshd[2003]: Accepted publickey for deploy from 10.0.1.31 port 30125 ssh2
+2025-12-22T10:40:41.931Z web-02 nginx: 10.0.0.8 GET /api/items/103 404 3014 0.434
+2025-12-22T10:40:48.411Z db-01 sshd[2003]: Accepted publickey for deploy from 10.0.3.30 port 35565 ssh2
+2025-12-22T10:40:55.154Z db-01 sshd[2003]: Accepted publickey for deploy from 10.0.1.2 port 60497 ssh2
+2025-12-22T10:41:02.159Z db-01 nginx: 10.0.3.23 GET /api/items/281 200 440 0.014
+2025-12-22T10:41:09.892Z web-01 nginx: 10.0.1.28 GET /api/items/109 200 4216 0.213
+2025-12-22T10:41:11.557Z web-02 nginx: 10.0.2.17 GET /api/items/68 200 5886 0.898
+{"ts":1766400078,"level":"INFO","seq":192,"msg":"job finished","id":"70acdf703017"}
+2025-12-22T10:41:18.144Z web-02 nginx: 10.0.1.12 GET /api/items/62 500 1101 0.326
+2025-12-22T10:41:20.058Z web-01 nginx: 10.0.0.36 GET /api/items/98 200 781 0.772
+2025-12-22T10:41:22.333Z db-01 nginx: 10.0.0.29 GET /api/items/259 500 8481 0.199
+2025-12-22T10:41:23.964Z web-01 nginx: 10.0.3.33 GET /api/items/268 200 3409 0.840
+2025-12-22T10:41:23.074Z db-01 sshd[2004]: Accepted publickey for deploy from 10.0.3.21 port 45770 ssh2
+2025-12-22T10:41:24.918Z web-01 sshd[2004]: Accepted publickey for deploy from 10.0.2.8 port 53998 ssh2
+{"ts":1766400084,"level":"WARN","seq":213,"msg":"job finished","id":"7cbde28af604"}
+2025-12-22T10:41:24.413Z web-02 sshd[2004]: Accepted publickey for deploy from 10.0.3.33 port 57608 ssh2
+2025-12-22T10:41:24.346Z db-01 sshd[2004]: Accepted publickey for deploy from 10.0.2.2 port 60059 ssh2
+2025-12-22T10:41:25.983Z web-01 sshd[2004]: Accepted publickey for deploy from 10.0.2.33 port 37395 ssh2
+2025-12-22T10:41:25.927Z web-01 sshd[2005]: Accepted publickey for deploy from 10.0.2.3 port 47723 ssh2
+{"ts":1766400085,"level":"WARN","seq":224,"msg":"job finished","id":"53b9b34e8ece"}
+2025-12-22T10:41:25.916Z web-01 sshd[2005]: Accepted publickey for deploy from 10.0.1.28 port 47624 ssh2
+{"ts":1766400085,"level":"INFO","seq":228,"msg":"job finished","id":"dcde43b30f66"}
+2025-12-22T10:41:25.636Z web-01 sshd[2005]: Accepted publickey for deploy from 10.0.3.18 port 32831 ssh2
+{"ts":1766400087,"level":"INFO","seq":234,"msg":"job finished","id":"4fdeeea7bb64"}
+2025-12-22T10:41:34.456Z db-01 nginx: 10.0.1.19 GET /api/items/92 200 5775 0.804
+2025-12-22T10:41:35.486Z web-01 sshd[2005]: Accepted publickey for deploy from 10.0.1.33 port 59298 ssh2
+2025-12-22T10:41:35.315Z db-01 nginx: 10.0.3.33 GET /api/items/111 200 5704 0.199
+2025-12-22T10:41:42.857Z web-01 sshd[2006]: Accepted publickey for deploy from 10.0.2.4 port 30934 ssh2
+2025-12-22T10:41:42.681Z web-02 sshd[2006]: Accepted publickey for deploy from 10.0.0.6 port 63157 ssh2
+2025-12-22T10:41:49.470Z web-01 nginx: 10.0.2.3 GET /api/items/81 200 7394 0.004
+2025-12-22T10:41:50.035Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:41:50.085Z web-02 sshd[2006]: Accepted publickey for deploy from 10.0.2.25 port 48279 ssh2
+2025-12-22T10:41:52.270Z web-01 sshd[2006]: Accepted publickey for deploy from 10.0.0.6 port 39428 ssh2
+2025-12-22T10:41:53.644Z web-01 sshd[2006]: Accepted publickey for deploy from 10.0.2.20 port 35536 ssh2
+2025-12-22T10:41:55.737Z web-02 nginx: 10.0.3.21 GET /api/items/77 200 2461 0.044
+2025-12-22T10:42:02.770Z db-01 nginx: 10.0.1.34 GET /api/items/292 200 3857 0.085
+2025-12-22T10:42:02.855Z web-02 nginx: 10.0.0.25 GET /api/items/286 200 398 0.626
+2025-12-22T10:42:09.816Z web-01 sshd[2007]: Accepted publickey for deploy from 10.0.0.30 port 62962 ssh2
+2025-12-22T10:42:11.258Z web-01 nginx: 10.0.0.31 GET /api/items/136 200 3452 0.231
+2025-12-22T10:42:18.490Z db-01 sshd[2007]: Accepted publickey for deploy from 10.0.3.5 port 48829 ssh2
+2025-12-22T10:42:18.260Z db-01 sshd[2007]: Accepted publickey for deploy from 10.0.1.22 port 49950 ssh2
+2025-12-22T10:42:20.275Z db-01 sshd[2007]: Accepted publickey for deploy from 10.0.0.32 port 36522 ssh2
+2025-12-22T10:42:27.292Z web-02 nginx: 10.0.2.34 GET /api/items/239 404 2031 0.993
+2025-12-22T10:42:29.017Z web-02 sshd[2007]: Accepted publickey for deploy from 10.0.0.31 port 60079 ssh2
+2025-12-22T10:42:29.938Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:42:29.135Z db-01 sshd[2008]: Accepted publickey for deploy from 10.0.2.24 port 63341 ssh2
+2025-12-22T10:42:30.919Z web-02 nginx: 10.0.1.32 GET /api/items/202 200 2696 0.004
+2025-12-22T10:42:31.352Z web-02 sshd[2008]: Accepted publickey for deploy from 10.0.1.27 port 50714 ssh2
+2025-12-22T10:42:31.122Z web-01 sshd[2008]: Accepted publickey for deploy from 10.0.2.26 port 30768 ssh2
+2025-12-22T10:42:38.399Z db-01 sshd[2008]: Accepted publickey for deploy from 10.0.0.26 port 35006 ssh2
+2025-12-22T10:42:39.104Z web-01 nginx: 10.0.0.18 GET /api/items/147 200 4174 0.971
+2025-12-22T10:42:40.905Z web-01 sshd[2008]: Accepted publickey for deploy from 10.0.2.28 port 56217 ssh2
+2025-12-22T10:42:42.461Z db-01 nginx: 10.0.0.27 GET /api/items/71 200 8045 0.049
+2025-12-22T10:42:44.288Z web-02 sshd[2008]: Accepted publickey for deploy from 10.0.3.22 port 46760 ssh2
+2025-12-22T10:42:51.494Z db-01 sshd[2009]: Accepted publickey for deploy from 10.0.1.20 port 55845 ssh2
+2025-12-22T10:42:51.512Z web-02 nginx: 10.0.0.14 GET /api/items/282 200 7511 0.906
+2025-12-22T10:42:52.092Z web-01 sshd[2009]: Accepted publickey for deploy from 10.0.1.16 port 52410 ssh2
+2025-12-22T10:42:54.828Z db-01 sshd[2009]: Accepted publickey for deploy from 10.0.2.17 port 43247 ssh2
+2025-12-22T10:42:54.276Z web-02 sshd[2009]: Accepted publickey for deploy from 10.0.1.25 port 34067 ssh2
+2025-12-22T10:42:55.703Z db-01 nginx: 10.0.2.9 GET /api/items/271 200 1607 0.271
+2025-12-22T10:42:55.976Z web-02 sshd[2009]: Accepted publickey for deploy from 10.0.3.28 port 31429 ssh2
+2025-12-22T10:42:55.501Z web-01 sshd[2009]: Accepted publickey for deploy from 10.0.3.38 port 34793 ssh2
+2025-12-22T10:42:56.229Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+{"ts":1766400176,"level":"INFO","seq":336,"msg":"job finished","id":"202ac844b8fd"}
+2025-12-22T10:42:56.641Z web-02 nginx: 10.0.2.9 GET /api/items/271 404 1927 0.099
+2025-12-22T10:42:57.001Z web-01 sshd[2010]: Accepted publickey for deploy from 10.0.1.39 port 49760 ssh2
+2025-12-22T10:42:58.538Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:43:00.056Z web-01 sshd[2010]: Accepted publickey for deploy from 10.0.3.20 port 42721 ssh2
+2025-12-22T10:43:01.947Z web-02 sshd[2010]: Accepted publickey for deploy from 10.0.1.28 port 44862 ssh2
+2025-12-22T10:43:02.698Z web-02 nginx: 10.0.3.24 GET /api/items/102 200 4875 0.739
+2025-12-22T10:43:04.784Z web-01 sshd[2010]: Accepted publickey for deploy from 10.0.1.20 port 45126 ssh2
+2025-12-22T10:43:05.974Z db-01 sshd[2010]: Accepted publickey for deploy from 10.0.2.7 port 62490 ssh2
+{"ts":1766400187,"level":"INFO","seq":354,"msg":"job finished","id":"9844f2e2054d"}
+2025-12-22T10:43:07.145Z web-02 sshd[2011]: Accepted publickey for deploy from 10.0.0.39 port 33397 ssh2
+2025-12-22T10:43:14.750Z web-01 sshd[2011]: Accepted publickey for deploy from 10.0.3.21 port 35201 ssh2
+2025-12-22T10:43:14.319Z db-01 sshd[2011]: Accepted publickey for deploy from 10.0.3.3 port 54813 ssh2
+2025-12-22T10:43:15.080Z web-02 sshd[2011]: Accepted publickey for deploy from 10.0.0.1 port 35292 ssh2
+2025-12-22T10:43:16.987Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:43:17.089Z web-01 nginx: 10.0.2.28 GET /api/items/243 200 6196 0.542
+2025-12-22T10:43:18.646Z web-02 sshd[2011]: Accepted publickey for deploy from 10.0.3.2 port 46253 ssh2
+2025-12-22T10:43:25.064Z web-01 sshd[2011]: Accepted publickey for deploy from 10.0.0.30 port 46843 ssh2
+{"ts":1766400205,"level":"INFO","seq":379,"msg":"job finished","id":"bf16431dbc3f"}
+{"ts":1766400212,"level":"INFO","seq":382,"msg":"job finished","id":"d3750635afef"}
+2025-12-22T10:43:32.808Z web-02 sshd[2012]: Accepted publickey for deploy from 10.0.3.25 port 58176 ssh2
+{"ts":1766400213,"level":"WARN","seq":385,"msg":"job finished","id":"b12ed2a0169d"}
+2025-12-22T10:43:33.370Z db-01 sshd[2012]: Accepted publickey for deploy from 10.0.2.30 port 35178 ssh2
+2025-12-22T10:43:35.417Z web-01 sshd[2012]: Accepted publickey for deploy from 10.0.1.16 port 32219 ssh2
+2025-12-22T10:43:36.073Z web-02 sshd[2012]: Accepted publickey for deploy from 10.0.3.7 port 35510 ssh2
+2025-12-22T10:43:36.239Z web-01 sshd[2012]: Accepted publickey for deploy from 10.0.3.12 port 57318 ssh2
+2025-12-22T10:43:37.300Z web-02 nginx: 10.0.0.19 GET /api/items/291 200 6200 0.254
+2025-12-22T10:43:38.241Z web-01 sshd[2013]: Accepted publickey for deploy from 10.0.1.16 port 48438 ssh2
+2025-12-22T10:43:40.251Z db-01 sshd[2013]: Accepted publickey for deploy from 10.0.3.17 port 64492 ssh2
+2025-12-22T10:43:40.004Z web-02 nginx: 10.0.0.7 GET /api/items/119 404 6215 0.040
+2025-12-22T10:43:41.996Z db-01 sshd[2013]: Accepted publickey for deploy from 10.0.1.39 port 42724 ssh2
+2025-12-22T10:43:41.617Z web-02 nginx: 10.0.1.29 GET /api/items/4 200 5819 0.218
+2025-12-22T10:43:42.039Z db-01 sshd[2013]: Accepted publickey for deploy from 10.0.1.17 port 43332 ssh2
+2025-12-22T10:43:42.635Z web-02 sshd[2013]: Accepted publickey for deploy from 10.0.2.12 port 35107 ssh2
+2025-12-22T10:43:42.417Z web-01 nginx: 10.0.3.5 GET /api/items/203 500 2622 0.639
+2025-12-22T10:43:42.290Z db-01 sshd[2013]: Accepted publickey for deploy from 10.0.2.27 port 50158 ssh2
+2025-12-22T10:43:43.426Z web-01 sshd[2014]: Accepted publickey for deploy from 10.0.2.27 port 53840 ssh2
+2025-12-22T10:43:50.964Z web-01 sshd[2014]: Accepted publickey for deploy from 10.0.3.14 port 58453 ssh2
+2025-12-22T10:43:50.591Z web-02 sshd[2014]: Accepted publickey for deploy from 10.0.0.26 port 60205 ssh2
+2025-12-22T10:43:50.091Z db-01 sshd[2014]: Accepted publickey for deploy from 10.0.1.26 port 54303 ssh2
+2025-12-22T10:43:57.533Z web-01 sshd[2014]: Accepted publickey for deploy from 10.0.2.11 port 34397 ssh2
+2025-12-22T10:43:57.129Z web-01 sshd[2014]: Accepted publickey for deploy from 10.0.1.20 port 61636 ssh2
+2025-12-22T10:43:58.925Z db-01 nginx: 10.0.3.6 GET /api/items/83 200 6717 0.615
+2025-12-22T10:43:58.409Z db-01 sshd[2014]: Accepted publickey for deploy from 10.0.1.3 port 40255 ssh2
+2025-12-22T10:43:59.042Z db-01 sshd[2014]: Accepted publickey for deploy from 10.0.1.13 port 32498 ssh2
+2025-12-22T10:44:06.869Z db-01 sshd[2015]: Accepted publickey for deploy from 10.0.3.36 port 50068 ssh2
+2025-12-22T10:44:13.398Z db-01 sshd[2015]: Accepted publickey for deploy from 10.0.1.28 port 54081 ssh2
+2025-12-22T10:44:14.501Z web-02 sshd[2015]: Accepted publickey for deploy from 10.0.0.40 port 45417 ssh2
+{"ts":1766400255,"level":"INFO","seq":452,"msg":"job finished","id":"6e3b5bcb9370"}
+{"ts":1766400256,"level":"INFO","seq":453,"msg":"job finished","id":"bbc5ec1072ee"}
+2025-12-22T10:44:17.026Z web-01 sshd[2015]: Accepted publickey for deploy from 10.0.3.9 port 37181 ssh2
+2025-12-22T10:44:17.979Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:44:24.774Z web-02 sshd[2015]: Accepted publickey for deploy from 10.0.2.40 port 40404 ssh2
+{"ts":1766400265,"level":"WARN","seq":461,"msg":"job finished","id":"97853554ada8"}
+2025-12-22T10:44:26.186Z web-02 sshd[2016]: Accepted publickey for deploy from 10.0.0.13 port 40566 ssh2
+2025-12-22T10:44:33.811Z web-02 nginx: 10.0.3.11 GET /api/items/59 500 885 0.636
+2025-12-22T10:44:34.548Z db-01 nginx: 10.0.0.17 GET /api/items/202 200 4427 0.376
+2025-12-22T10:44:35.235Z web-01 sshd[2016]: Accepted publickey for deploy from 10.0.0.29 port 33164 ssh2
+2025-12-22T10:44:36.765Z web-01 sshd[2016]: Accepted publickey for deploy from 10.0.2.1 port 44525 ssh2
+2025-12-22T10:44:36.524Z web-02 nginx: 10.0.3.27 GET /api/items/25 200 8091 0.227
+2025-12-22T10:44:43.363Z web-02 sshd[2016]: Accepted publickey for deploy from 10.0.0.37 port 36970 ssh2
+2025-12-22T10:44:45.308Z db-01 nginx: 10.0.3.38 GET /api/items/69 200 6090 0.624
+2025-12-22T10:44:46.461Z web-01 sshd[2016]: Accepted publickey for deploy from 10.0.1.10 port 34172 ssh2
+{"ts":1766400293,"level":"INFO","seq":486,"msg":"job finished","id":"a51b0e5e928c"}
+2025-12-22T10:44:55.959Z db-01 nginx: 10.0.3.39 GET /api/items/253 200 2794 0.904
+2025-12-22T10:44:55.243Z web-01 nginx: 10.0.3.12 GET /api/items/30 200 292 0.613
+2025-12-22T10:45:02.622Z db-01 sshd[2017]: Accepted publickey for deploy from 10.0.1.34 port 63223 ssh2
+{"ts":1766400309,"level":"WARN","seq":496,"msg":"job finished","id":"0c69a03f2a2b"}
+2025-12-22T10:45:16.864Z web-02 nginx: 10.0.0.25 GET /api/items/239 200 7503 0.175
+2025-12-22T10:45:16.343Z db-01 sshd[2017]: Accepted publickey for deploy from 10.0.0.8 port 47255 ssh2
+2025-12-22T10:45:23.995Z web-02 sshd[2017]: Accepted publickey for deploy from 10.0.3.34 port 49373 ssh2
+2025-12-22T10:45:30.266Z web-01 sshd[2017]: Accepted publickey for deploy from 10.0.0.11 port 43289 ssh2
+2025-12-22T10:45:30.615Z web-01 sshd[2018]: Accepted publickey for deploy from 10.0.3.22 port 54867 ssh2
+2025-12-22T10:45:37.447Z db-01 sshd[2018]: Accepted publickey for deploy from 10.0.0.2 port 45324 ssh2
+2025-12-22T10:45:39.599Z web-01 nginx: 10.0.3.40 GET /api/items/290 200 2459 0.033
+2025-12-22T10:45:39.145Z db-01 nginx: 10.0.1.23 GET /api/items/15 200 772 0.138
+2025-12-22T10:45:46.877Z db-01 nginx: 10.0.0.5 GET /api/items/187 200 8837 0.891
+2025-12-22T10:45:46.114Z web-01 sshd[2018]: Accepted publickey for deploy from 10.0.1.14 port 32256 ssh2
+{"ts":1766400353,"level":"INFO","seq":523,"msg":"job finished","id":"c1e2cabe5e52"}
+2025-12-22T10:46:00.267Z web-01 sshd[2018]: Accepted publickey for deploy from 10.0.2.28 port 52996 ssh2
+2025-12-22T10:46:01.787Z db-01 sshd[2018]: Accepted publickey for deploy from 10.0.2.21 port 63012 ssh2
+2025-12-22T10:46:02.031Z web-02 nginx: 10.0.0.27 GET /api/items/266 200 5771 0.469
+2025-12-22T10:46:02.839Z web-02 nginx: 10.0.0.37 GET /api/items/88 404 111 0.524
+2025-12-22T10:46:03.503Z db-01 sshd[2019]: Accepted publickey for deploy from 10.0.3.7 port 42092 ssh2
+2025-12-22T10:46:04.966Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+{"ts":1766400365,"level":"INFO","seq":539,"msg":"job finished","id":"c9b47d83c1df"}
+2025-12-22T10:46:12.410Z web-02 nginx: 10.0.2.7 GET /api/items/45 404 502 0.372
+2025-12-22T10:46:13.905Z db-01 sshd[2019]: Accepted publickey for deploy from 10.0.1.25 port 45307 ssh2
+2025-12-22T10:46:14.595Z web-02 nginx: 10.0.0.23 GET /api/items/268 200 7467 0.662
+2025-12-22T10:46:21.593Z web-01 sshd[2019]: Accepted publickey for deploy from 10.0.3.17 port 38261 ssh2
+2025-12-22T10:46:22.196Z web-02 nginx: 10.0.1.33 GET /api/items/155 500 2622 0.723
+2025-12-22T10:46:22.241Z web-02 nginx: 10.0.2.11 GET /api/items/97 200 1757 0.165
+2025-12-22T10:46:29.813Z web-02 sshd[2020]: Accepted publickey for deploy from 10.0.1.10 port 49490 ssh2
+2025-12-22T10:46:30.211Z web-02 sshd[2020]: Accepted publickey for deploy from 10.0.0.18 port 60403 ssh2
+2025-12-22T10:46:30.512Z db-01 sshd[2020]: Accepted publickey for deploy from 10.0.3.15 port 49412 ssh2
+2025-12-22T10:46:31.758Z web-01 sshd[2020]: Accepted publickey for deploy from 10.0.3.1 port 58182 ssh2
+{"ts":1766400398,"level":"WARN","seq":565,"msg":"job finished","id":"50216eba35e0"}
+{"ts":1766400399,"level":"INFO","seq":566,"msg":"job finished","id":"d9744003ff33"}
+2025-12-22T10:46:40.691Z db-01 sshd[2020]: Accepted publickey for deploy from 10.0.3.34 port 41997 ssh2
+2025-12-22T10:46:47.929Z web-01 nginx: 10.0.3.32 GET /api/items/20 200 8992 0.218
+2025-12-22T10:46:54.467Z db-01 nginx: 10.0.0.37 GET /api/items/105 404 8481 0.016
+2025-12-22T10:46:55.700Z web-01 sshd[2021]: Accepted publickey for deploy from 10.0.3.14 port 55722 ssh2
+2025-12-22T10:46:57.258Z web-02 nginx: 10.0.2.4 GET /api/items/196 404 1097 0.013
+2025-12-22T10:46:58.271Z web-01 nginx: 10.0.2.38 GET /api/items/115 200 6651 0.940
+2025-12-22T10:47:00.217Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+{"ts":1766400420,"level":"INFO","seq":586,"msg":"job finished","id":"f6bfd08c33c8"}
+2025-12-22T10:47:00.301Z db-01 nginx: 10.0.3.30 GET /api/items/65 404 5902 0.784
+2025-12-22T10:47:00.695Z web-01 nginx: 10.0.2.28 GET /api/items/247 200 4697 0.358
+2025-12-22T10:47:07.638Z db-01 sshd[2022]: Accepted publickey for deploy from 10.0.3.28 port 35598 ssh2
+2025-12-22T10:47:14.058Z web-01 sshd[2022]: Accepted publickey for deploy from 10.0.2.25 port 51279 ssh2
+2025-12-22T10:47:14.214Z web-01 nginx: 10.0.0.1 GET /api/items/151 200 1753 0.578
+2025-12-22T10:47:14.213Z web-02 nginx: 10.0.2.10 GET /api/items/274 200 1571 0.668
+2025-12-22T10:47:16.080Z db-01 sshd[2022]: Accepted publickey for deploy from 10.0.1.34 port 58743 ssh2
+2025-12-22T10:47:23.239Z web-01 nginx: 10.0.2.27 GET /api/items/243 404 1047 0.484
+2025-12-22T10:47:23.613Z db-01 sshd[2022]: Accepted publickey for deploy from 10.0.1.35 port 30432 ssh2
+2025-12-22T10:47:23.860Z web-02 sshd[2022]: Accepted publickey for deploy from 10.0.3.19 port 54573 ssh2
+2025-12-22T10:47:24.652Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:47:31.828Z web-01 sshd[2023]: Accepted publickey for deploy from 10.0.0.22 port 63464 ssh2
+2025-12-22T10:47:32.218Z db-01 nginx: 10.0.1.3 GET /api/items/213 200 5637 0.094
+2025-12-22T10:47:39.445Z web-02 sshd[2023]: Accepted publickey for deploy from 10.0.1.19 port 57681 ssh2
+{"ts":1766400460,"level":"WARN","seq":627,"msg":"job finished","id":"80f5556ecb72"}
+2025-12-22T10:47:41.338Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:47:42.408Z db-01 sshd[2023]: Accepted publickey for deploy from 10.0.0.3 port 56609 ssh2
+2025-12-22T10:47:44.047Z web-01 sshd[2023]: Accepted publickey for deploy from 10.0.0.1 port 61133 ssh2
+2025-12-22T10:47:46.150Z db-01 nginx: 10.0.3.40 GET /api/items/43 200 736 0.667
+2025-12-22T10:47:47.431Z web-01 sshd[2023]: Accepted publickey for deploy from 10.0.1.3 port 30879 ssh2
+2025-12-22T10:47:48.189Z web-02 nginx: 10.0.2.20 GET /api/items/18 200 424 0.431
+2025-12-22T10:47:55.792Z web-02 sshd[2024]: Accepted publickey for deploy from 10.0.0.8 port 56519 ssh2
+2025-12-22T10:47:56.606Z db-01 sshd[2024]: Accepted publickey for deploy from 10.0.3.39 port 40177 ssh2
+2025-12-22T10:47:57.217Z web-01 nginx: 10.0.0.31 GET /api/items/8 404 168 0.009
+2025-12-22T10:48:04.890Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:48:04.751Z db-01 sshd[2024]: Accepted publickey for deploy from 10.0.1.29 port 42282 ssh2
+2025-12-22T10:48:04.300Z db-01 nginx: 10.0.1.6 GET /api/items/286 404 7636 0.670
+2025-12-22T10:48:05.015Z db-01 nginx: 10.0.0.4 GET /api/items/41 404 5186 0.312
+2025-12-22T10:48:07.061Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:48:08.989Z web-01 sshd[2025]: Accepted publickey for deploy from 10.0.1.10 port 53806 ssh2
+2025-12-22T10:48:15.394Z web-02 nginx: 10.0.3.31 GET /api/items/140 500 5560 0.292
+{"ts":1766400495,"level":"WARN","seq":665,"msg":"job finished","id":"e35cf9f4886c"}
+2025-12-22T10:48:15.789Z web-01 sshd[2025]: Accepted publickey for deploy from 10.0.3.39 port 59574 ssh2
+2025-12-22T10:48:16.161Z db-01 sshd[2025]: Accepted publickey for deploy from 10.0.2.28 port 32771 ssh2
+{"ts":1766400497,"level":"WARN","seq":672,"msg":"job finished","id":"88d858cb5fde"}
+2025-12-22T10:48:17.316Z db-01 nginx: 10.0.1.15 GET /api/items/30 404 7713 0.708
+2025-12-22T10:48:18.089Z db-01 nginx: 10.0.3.35 GET /api/items/182 200 3905 0.398
+{"ts":1766400500,"level":"INFO","seq":680,"msg":"job finished","id":"3673306c3a5a"}
+2025-12-22T10:48:20.591Z db-01 sshd[2026]: Accepted publickey for deploy from 10.0.2.24 port 53520 ssh2
+2025-12-22T10:48:21.887Z web-01 sshd[2026]: Accepted publickey for deploy from 10.0.3.24 port 54357 ssh2
+2025-12-22T10:48:28.611Z web-01 nginx: 10.0.1.21 GET /api/items/177 200 8600 0.607
+2025-12-22T10:48:28.580Z web-01 sshd[2026]: Accepted publickey for deploy from 10.0.3.38 port 47144 ssh2
+2025-12-22T10:48:29.838Z db-01 sshd[2026]: Accepted publickey for deploy from 10.0.3.38 port 38578 ssh2
+2025-12-22T10:48:30.085Z web-01 sshd[2026]: Accepted publickey for deploy from 10.0.1.25 port 33342 ssh2
+{"ts":1766400510,"level":"WARN","seq":696,"msg":"job finished","id":"1eb2ec125488"}
+2025-12-22T10:48:37.979Z db-01 sshd[2026]: Accepted publickey for deploy from 10.0.1.6 port 63194 ssh2
+2025-12-22T10:48:38.988Z web-01 sshd[2026]: Accepted publickey for deploy from 10.0.1.24 port 44530 ssh2
+{"ts":1766400518,"level":"INFO","seq":700,"msg":"job finished","id":"eb4ad653e980"}
+2025-12-22T10:48:38.103Z web-01 nginx: 10.0.3.4 GET /api/items/163 200 3349 0.677
+2025-12-22T10:48:39.331Z web-02 nginx: 10.0.0.31 GET /api/items/132 404 2123 0.375
+2025-12-22T10:48:40.479Z db-01 sshd[2027]: Accepted publickey for deploy from 10.0.1.1 port 42786 ssh2
+{"ts":1766400520,"level":"WARN","seq":711,"msg":"job finished","id":"bfc4e3825693"}
+2025-12-22T10:48:40.643Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:48:41.118Z db-01 sshd[2027]: Accepted publickey for deploy from 10.0.1.31 port 53988 ssh2
+2025-12-22T10:48:41.730Z web-02 sshd[2027]: Accepted publickey for deploy from 10.0.0.12 port 39483 ssh2
+2025-12-22T10:48:42.159Z web-01 sshd[2027]: Accepted publickey for deploy from 10.0.3.16 port 47767 ssh2
+2025-12-22T10:48:44.502Z web-01 sshd[2028]: Accepted publickey for deploy from 10.0.1.17 port 50844 ssh2
+2025-12-22T10:48:45.573Z web-02 sshd[2028]: Accepted publickey for deploy from 10.0.0.14 port 48758 ssh2
+2025-12-22T10:48:45.267Z web-01 nginx: 10.0.2.28 GET /api/items/122 200 6482 0.289
+{"ts":1766400525,"level":"WARN","seq":734,"msg":"job finished","id":"81fece99106f"}
+2025-12-22T10:48:46.368Z web-02 sshd[2028]: Accepted publickey for deploy from 10.0.2.12 port 32657 ssh2
+2025-12-22T10:48:47.863Z web-01 sshd[2028]: Accepted publickey for deploy from 10.0.1.9 port 64187 ssh2
+2025-12-22T10:48:47.910Z db-01 sshd[2028]: Accepted publickey for deploy from 10.0.0.6 port 62471 ssh2
+2025-12-22T10:48:48.315Z web-01 sshd[2028]: Accepted publickey for deploy from 10.0.1.38 port 30657 ssh2
+{"ts":1766400528,"level":"WARN","seq":746,"msg":"job finished","id":"d787482146d2"}
+2025-12-22T10:48:55.136Z db-01 sshd[2029]: Accepted publickey for deploy from 10.0.3.31 port 47449 ssh2
+2025-12-22T10:48:55.167Z db-01 nginx: 10.0.2.3 GET /api/items/191 500 166 0.356
+2025-12-22T10:48:56.797Z db-01 sshd[2029]: Accepted publickey for deploy from 10.0.1.21 port 54994 ssh2
+2025-12-22T10:48:58.457Z db-01 sshd[2029]: Accepted publickey for deploy from 10.0.0.32 port 31680 ssh2
+2025-12-22T10:49:00.633Z web-01 sshd[2029]: Accepted publickey for deploy from 10.0.0.15 port 41002 ssh2
+2025-12-22T10:49:00.098Z db-01 sshd[2029]: Accepted publickey for deploy from 10.0.0.2 port 42785 ssh2
+{"ts":1766400541,"level":"WARN","seq":760,"msg":"job finished","id":"59c71a555522"}
+2025-12-22T10:49:01.505Z db-01 sshd[2029]: Accepted publickey for deploy from 10.0.0.30 port 62817 ssh2
+2025-12-22T10:49:02.554Z db-01 sshd[2029]: Accepted publickey for deploy from 10.0.3.9 port 44905 ssh2
+2025-12-22T10:49:02.168Z web-01 nginx: 10.0.3.26 GET /api/items/200 404 8701 0.036
+2025-12-22T10:49:02.732Z web-02 sshd[2030]: Accepted publickey for deploy from 10.0.1.22 port 51012 ssh2
+2025-12-22T10:49:03.255Z web-02 sshd[2030]: Accepted publickey for deploy from 10.0.1.23 port 30757 ssh2
+2025-12-22T10:49:04.443Z web-01 nginx: 10.0.0.21 GET /api/items/259 200 3784 0.139
+2025-12-22T10:49:05.886Z db-01 nginx: 10.0.0.3 GET /api/items/137 500 4569 0.628
+2025-12-22T10:49:05.242Z web-01 sshd[2030]: Accepted publickey for deploy from 10.0.0.28 port 48843 ssh2
+2025-12-22T10:49:05.061Z db-01 sshd[2030]: Accepted publickey for deploy from 10.0.1.8 port 63671 ssh2
+2025-12-22T10:49:06.126Z db-01 sshd[2030]: Accepted publickey for deploy from 10.0.1.29 port 38609 ssh2
+2025-12-22T10:49:07.753Z web-01 nginx: 10.0.2.16 GET /api/items/280 200 7530 0.610
+2025-12-22T10:49:09.727Z web-02 nginx: 10.0.1.36 GET /api/items/236 500 5065 0.613
+2025-12-22T10:49:10.193Z db-01 sshd[2031]: Accepted publickey for deploy from 10.0.2.15 port 55111 ssh2
+2025-12-22T10:49:12.882Z web-01 sshd[2031]: Accepted publickey for deploy from 10.0.2.11 port 51230 ssh2
+2025-12-22T10:49:14.302Z web-01 sshd[2031]: Accepted publickey for deploy from 10.0.2.14 port 31427 ssh2
+2025-12-22T10:49:14.673Z web-01 nginx: 10.0.2.29 GET /api/items/265 404 7297 0.354
+2025-12-22T10:49:14.345Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:49:15.097Z db-01 nginx: 10.0.2.34 GET /api/items/244 200 2175 0.413
+2025-12-22T10:49:15.407Z db-01 sshd[2031]: Accepted publickey for deploy from 10.0.0.32 port 39806 ssh2
+{"ts":1766400556,"level":"WARN","seq":804,"msg":"job finished","id":"b91a49be7f80"}
+2025-12-22T10:49:17.006Z db-01 sshd[2032]: Accepted publickey for deploy from 10.0.3.21 port 62738 ssh2
+2025-12-22T10:49:18.446Z db-01 sshd[2032]: Accepted publickey for deploy from 10.0.2.10 port 54707 ssh2
+2025-12-22T10:49:20.992Z db-01 sshd[2032]: Accepted publickey for deploy from 10.0.2.21 port 45902 ssh2
+2025-12-22T10:49:21.048Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:49:23.634Z web-02 sshd[2032]: Accepted publickey for deploy from 10.0.2.35 port 63911 ssh2
+2025-12-22T10:49:25.608Z db-01 sshd[2032]: Accepted publickey for deploy from 10.0.2.3 port 53010 ssh2
+2025-12-22T10:49:26.419Z web-02 nginx: 10.0.1.7 GET /api/items/257 404 2616 0.880
+2025-12-22T10:49:27.764Z web-01 sshd[2032]: Accepted publickey for deploy from 10.0.2.34 port 41188 ssh2
+2025-12-22T10:49:28.524Z web-01 sshd[2032]: Accepted publickey for deploy from 10.0.0.20 port 37242 ssh2
+2025-12-22T10:49:35.536Z web-02 nginx: 10.0.3.11 GET /api/items/262 200 8362 0.893
+2025-12-22T10:49:36.583Z db-01 sshd[2033]: Accepted publickey for deploy from 10.0.0.23 port 32773 ssh2
+2025-12-22T10:49:43.727Z db-01 sshd[2033]: Accepted publickey for deploy from 10.0.0.20 port 30256 ssh2
+{"ts":1766400584,"level":"WARN","seq":844,"msg":"job finished","id":"8da1c4daf940"}
+{"ts":1766400586,"level":"INFO","seq":847,"msg":"job finished","id":"28222535ea0c"}
+2025-12-22T10:49:48.970Z db-01 sshd[2033]: Accepted publickey for deploy from 10.0.0.11 port 62140 ssh2
+{"ts":1766400589,"level":"WARN","seq":852,"msg":"job finished","id":"b72824d868cb"}
+2025-12-22T10:49:49.643Z web-01 sshd[2033]: Accepted publickey for deploy from 10.0.0.18 port 34130 ssh2
+2025-12-22T10:49:50.055Z web-01 sshd[2033]: Accepted publickey for deploy from 10.0.3.2 port 55951 ssh2
+2025-12-22T10:49:52.228Z web-01 sshd[2034]: Accepted publickey for deploy from 10.0.1.16 port 40446 ssh2
+2025-12-22T10:49:54.428Z db-01 sshd[2034]: Accepted publickey for deploy from 10.0.3.20 port 46512 ssh2
+2025-12-22T10:49:55.226Z web-02 sshd[2034]: Accepted publickey for deploy from 10.0.3.38 port 50260 ssh2
+2025-12-22T10:49:56.177Z web-01 sshd[2034]: Accepted publickey for deploy from 10.0.1.6 port 53487 ssh2
+2025-12-22T10:49:57.575Z web-02 sshd[2034]: Accepted publickey for deploy from 10.0.2.26 port 37529 ssh2
+2025-12-22T10:49:58.432Z web-02 sshd[2034]: Accepted publickey for deploy from 10.0.0.8 port 46052 ssh2
+2025-12-22T10:49:59.446Z web-01 sshd[2034]: Accepted publickey for deploy from 10.0.2.16 port 48293 ssh2
+2025-12-22T10:50:06.722Z web-01 sshd[2034]: Accepted publickey for deploy from 10.0.1.16 port 36070 ssh2
+2025-12-22T10:50:06.453Z web-02 nginx: 10.0.1.36 GET /api/items/123 200 6117 0.353
+2025-12-22T10:50:13.973Z web-02 sshd[2035]: Accepted publickey for deploy from 10.0.1.20 port 63084 ssh2
+{"ts":1766400613,"level":"WARN","seq":883,"msg":"job finished","id":"3f0a88df8c67"}
+2025-12-22T10:50:14.093Z db-01 sshd[2035]: Accepted publickey for deploy from 10.0.0.33 port 47721 ssh2
+2025-12-22T10:50:21.015Z web-02 sshd[2035]: Accepted publickey for deploy from 10.0.1.20 port 35638 ssh2
+2025-12-22T10:50:28.192Z db-01 nginx: 10.0.1.21 GET /api/items/56 200 6012 0.805
+2025-12-22T10:50:29.231Z web-02 sshd[2035]: Accepted publickey for deploy from 10.0.2.6 port 38266 ssh2
+2025-12-22T10:50:36.793Z db-01 sshd[2035]: Accepted publickey for deploy from 10.0.3.30 port 38661 ssh2
+2025-12-22T10:50:37.025Z db-01 sshd[2035]: Accepted publickey for deploy from 10.0.2.27 port 60315 ssh2
+2025-12-22T10:50:37.298Z web-01 sshd[2035]: Accepted publickey for deploy from 10.0.0.12 port 47752 ssh2
+2025-12-22T10:50:39.040Z db-01 nginx: 10.0.0.26 GET /api/items/83 404 3335 0.757
+2025-12-22T10:50:39.578Z web-01 nginx: 10.0.2.12 GET /api/items/292 404 8622 0.255
+{"ts":1766400640,"level":"INFO","seq":912,"msg":"job finished","id":"3e94f9607af3"}
+2025-12-22T10:50:47.795Z web-02 sshd[2036]: Accepted publickey for deploy from 10.0.2.14 port 35645 ssh2
+2025-12-22T10:50:48.539Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:50:49.756Z db-01 sshd[2036]: Accepted publickey for deploy from 10.0.2.33 port 59673 ssh2
+2025-12-22T10:50:51.689Z db-01 nginx: 10.0.1.28 GET /api/items/66 404 3191 0.044
+2025-12-22T10:50:58.556Z web-02 sshd[2036]: Accepted publickey for deploy from 10.0.1.16 port 46363 ssh2
+2025-12-22T10:50:58.206Z db-01 sshd[2036]: Accepted publickey for deploy from 10.0.3.6 port 50352 ssh2
+2025-12-22T10:50:58.243Z db-01 nginx: 10.0.3.31 GET /api/items/124 200 8534 0.692
+2025-12-22T10:50:58.601Z db-01 nginx: 10.0.1.10 GET /api/items/124 200 2022 0.548
+2025-12-22T10:50:58.851Z web-01 nginx: 10.0.3.26 GET /api/items/59 200 292 0.360
+2025-12-22T10:50:58.201Z web-01 sshd[2037]: Accepted publickey for deploy from 10.0.2.20 port 50245 ssh2
+2025-12-22T10:50:59.582Z web-02 sshd[2037]: Accepted publickey for deploy from 10.0.3.30 port 48973 ssh2
+2025-12-22T10:50:59.085Z db-01 sshd[2037]: Accepted publickey for deploy from 10.0.3.32 port 51739 ssh2
+2025-12-22T10:51:06.500Z web-01 sshd[2037]: Accepted publickey for deploy from 10.0.3.28 port 51090 ssh2
+{"ts":1766400666,"level":"WARN","seq":943,"msg":"job finished","id":"3ef9a72fc9b3"}
+2025-12-22T10:51:06.859Z web-01 nginx: 10.0.0.26 GET /api/items/152 200 3133 0.962
+2025-12-22T10:51:08.334Z web-02 sshd[2038]: Accepted publickey for deploy from 10.0.2.40 port 42094 ssh2
+2025-12-22T10:51:15.564Z web-02 sshd[2038]: Accepted publickey for deploy from 10.0.2.9 port 46616 ssh2
+2025-12-22T10:51:15.967Z web-01 sshd[2038]: Accepted publickey for deploy from 10.0.3.4 port 62399 ssh2
+2025-12-22T10:51:16.595Z db-01 nginx: 10.0.2.39 GET /api/items/42 200 3817 0.164
+2025-12-22T10:51:17.490Z web-01 sshd[2038]: Accepted publickey for deploy from 10.0.0.29 port 44304 ssh2
+2025-12-22T10:51:24.290Z web-01 sshd[2038]: Accepted publickey for deploy from 10.0.3.10 port 33624 ssh2
+{"ts":1766400686,"level":"INFO","seq":966,"msg":"job finished","id":"b989e76c808b"}
+2025-12-22T10:51:26.691Z web-02 sshd[2038]: Accepted publickey for deploy from 10.0.3.37 port 42806 ssh2
+2025-12-22T10:51:27.994Z db-01 nginx: 10.0.3.28 GET /api/items/80 404 1424 0.811
+2025-12-22T10:51:27.584Z web-02 nginx: 10.0.2.37 GET /api/items/189 404 2332 0.299
+{"ts":1766400688,"level":"INFO","seq":975,"msg":"job finished","id":"943ea9155bbc"}
+2025-12-22T10:51:29.451Z web-02 sshd[2039]: Accepted publickey for deploy from 10.0.1.37 port 47110 ssh2
+2025-12-22T10:51:29.767Z web-01 sshd[2039]: Accepted publickey for deploy from 10.0.1.36 port 44500 ssh2
+2025-12-22T10:51:30.232Z db-01 sshd[2039]: Accepted publickey for deploy from 10.0.2.32 port 60025 ssh2
+2025-12-22T10:51:30.695Z web-01 nginx: 10.0.0.27 GET /api/items/226 200 8333 0.551
+2025-12-22T10:51:37.850Z db-01 nginx: 10.0.0.30 GET /api/items/201 500 2895 0.968
+2025-12-22T10:51:37.794Z db-01 nginx: 10.0.1.24 GET /api/items/30 404 3971 0.047
+2025-12-22T10:51:37.307Z web-01 nginx: 10.0.1.30 GET /api/items/70 404 1526 0.621
+{"ts":1766400697,"level":"WARN","seq":990,"msg":"job finished","id":"c37ccdda241f"}
+{"ts":1766400704,"level":"WARN","seq":991,"msg":"job finished","id":"7d2eb8c68286"}
+2025-12-22T10:51:44.115Z web-01 sshd[2040]: Accepted publickey for deploy from 10.0.2.39 port 45889 ssh2
+2025-12-22T10:51:45.858Z db-01 sshd[2040]: Accepted publickey for deploy from 10.0.3.2 port 58827 ssh2
+2025-12-22T10:51:45.189Z web-01 sshd[2040]: Accepted publickey for deploy from 10.0.0.17 port 49007 ssh2
+{"ts":1766400712,"level":"WARN","seq":1002,"msg":"job finished","id":"065603887155"}
+2025-12-22T10:51:53.819Z web-01 sshd[2040]: Accepted publickey for deploy from 10.0.3.3 port 34889 ssh2
+{"ts":1766400713,"level":"INFO","seq":1008,"msg":"job finished","id":"544b5c6611ff"}
+2025-12-22T10:51:55.639Z web-01 sshd[2040]: Accepted publickey for deploy from 10.0.1.38 port 43853 ssh2
+2025-12-22T10:51:55.479Z web-02 nginx: 10.0.2.37 GET /api/items/182 200 188 0.336
+2025-12-22T10:51:56.897Z db-01 sshd[2041]: Accepted publickey for deploy from 10.0.1.30 port 32974 ssh2
+2025-12-22T10:52:03.393Z web-02 nginx: 10.0.1.18 GET /api/items/33 500 4383 0.357
+2025-12-22T10:52:05.924Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:52:05.810Z web-02 nginx: 10.0.0.24 GET /api/items/122 200 1270 0.304
+2025-12-22T10:52:06.893Z db-01 nginx: 10.0.1.23 GET /api/items/208 200 1080 0.704
+{"ts":1766400733,"level":"INFO","seq":1030,"msg":"job finished","id":"5967ff2359a8"}
+2025-12-22T10:52:13.456Z web-02 sshd[2041]: Accepted publickey for deploy from 10.0.3.26 port 49818 ssh2
+2025-12-22T10:52:13.744Z db-01 sshd[2041]: Accepted publickey for deploy from 10.0.2.17 port 52312 ssh2
+2025-12-22T10:52:13.183Z web-02 nginx: 10.0.0.38 GET /api/items/298 200 7755 0.357
+2025-12-22T10:52:20.326Z web-01 nginx: 10.0.0.32 GET /api/items/142 200 468 0.758
+2025-12-22T10:52:27.048Z web-02 sshd[2042]: Accepted publickey for deploy from 10.0.0.14 port 59354 ssh2
+{"ts":1766400747,"level":"INFO","seq":1045,"msg":"job finished","id":"2107f6905a86"}
+2025-12-22T10:52:29.005Z web-01 sshd[2042]: Accepted publickey for deploy from 10.0.2.9 port 47736 ssh2
+2025-12-22T10:52:31.329Z web-02 nginx: 10.0.0.14 GET /api/items/14 404 6730 0.610
+2025-12-22T10:52:32.089Z db-01 sshd[2042]: Accepted publickey for deploy from 10.0.3.3 port 51923 ssh2
+2025-12-22T10:52:33.026Z web-02 sshd[2042]: Accepted publickey for deploy from 10.0.3.1 port 50541 ssh2
+2025-12-22T10:52:33.095Z web-01 nginx: 10.0.2.11 GET /api/items/80 200 2427 0.529
+{"ts":1766400753,"level":"INFO","seq":1060,"msg":"job finished","id":"fb3ca848b3c8"}
+2025-12-22T10:52:35.781Z web-01 sshd[2043]: Accepted publickey for deploy from 10.0.2.31 port 50267 ssh2
+2025-12-22T10:52:42.542Z web-02 nginx: 10.0.2.34 GET /api/items/68 200 238 0.558
+2025-12-22T10:52:42.774Z web-01 sshd[2043]: Accepted publickey for deploy from 10.0.1.26 port 31831 ssh2
+2025-12-22T10:52:44.796Z web-01 sshd[2043]: Accepted publickey for deploy from 10.0.1.36 port 46981 ssh2
+2025-12-22T10:52:46.541Z web-01 nginx: 10.0.1.11 GET /api/items/180 200 7324 0.982
+2025-12-22T10:52:47.471Z web-01 nginx: 10.0.2.25 GET /api/items/166 200 1856 0.660
+{"ts":1766400767,"level":"WARN","seq":1078,"msg":"job finished","id":"e83268f1004c"}
+2025-12-22T10:52:48.726Z web-02 sshd[2043]: Accepted publickey for deploy from 10.0.0.17 port 45848 ssh2
+2025-12-22T10:52:48.305Z web-02 sshd[2044]: Accepted publickey for deploy from 10.0.3.18 port 44195 ssh2
+2025-12-22T10:52:50.842Z web-02 sshd[2044]: Accepted publickey for deploy from 10.0.2.9 port 48518 ssh2
+2025-12-22T10:52:50.327Z db-01 sshd[2044]: Accepted publickey for deploy from 10.0.1.11 port 59690 ssh2
+{"ts":1766400770,"level":"INFO","seq":1089,"msg":"job finished","id":"dd2c6f4f9cbd"}
+2025-12-22T10:52:50.997Z web-01 nginx: 10.0.0.10 GET /api/items/69 200 2560 0.503
+2025-12-22T10:52:51.092Z web-02 nginx: 10.0.3.26 GET /api/items/174 404 5589 0.980
+2025-12-22T10:52:51.138Z db-01 sshd[2044]: Accepted publickey for deploy from 10.0.0.3 port 45180 ssh2
+2025-12-22T10:52:53.915Z web-02 nginx: 10.0.0.4 GET /api/items/34 200 2063 0.957
+2025-12-22T10:52:53.151Z db-01 sshd[2044]: Accepted publickey for deploy from 10.0.1.35 port 62815 ssh2
+{"ts":1766400773,"level":"INFO","seq":1106,"msg":"job finished","id":"1288bb3cec31"}
+2025-12-22T10:52:54.989Z web-01 sshd[2045]: Accepted publickey for deploy from 10.0.2.5 port 42874 ssh2
+2025-12-22T10:52:56.010Z web-02 sshd[2045]: Accepted publickey for deploy from 10.0.2.18 port 32713 ssh2
+2025-12-22T10:53:03.895Z db-01 nginx: 10.0.2.27 GET /api/items/138 404 7003 0.318
+2025-12-22T10:53:04.902Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:53:04.747Z web-02 sshd[2045]: Accepted publickey for deploy from 10.0.2.40 port 45778 ssh2
+2025-12-22T10:53:04.415Z db-01 sshd[2045]: Accepted publickey for deploy from 10.0.0.4 port 51258 ssh2
+2025-12-22T10:53:11.994Z db-01 nginx: 10.0.2.30 GET /api/items/1 404 7800 0.510
+2025-12-22T10:53:13.729Z web-01 sshd[2045]: Accepted publickey for deploy from 10.0.3.23 port 55789 ssh2
+2025-12-22T10:53:15.643Z db-01 nginx: 10.0.2.5 GET /api/items/115 500 4430 0.262
+2025-12-22T10:53:16.226Z web-01 nginx: 10.0.3.37 GET /api/items/34 500 6055 0.524
+{"ts":1766400798,"level":"WARN","seq":1135,"msg":"job finished","id":"a3f92d7ea28f"}
+2025-12-22T10:53:25.125Z web-02 sshd[2046]: Accepted publickey for deploy from 10.0.2.28 port 40082 ssh2
+2025-12-22T10:53:32.678Z db-01 sshd[2046]: Accepted publickey for deploy from 10.0.2.23 port 64167 ssh2
+2025-12-22T10:53:33.297Z web-02 nginx: 10.0.2.26 GET /api/items/58 404 7927 0.731
+2025-12-22T10:53:33.500Z db-01 sshd[2046]: Accepted publickey for deploy from 10.0.1.24 port 45573 ssh2
+2025-12-22T10:53:35.018Z db-01 nginx: 10.0.3.17 GET /api/items/103 200 4344 0.058
+2025-12-22T10:53:35.261Z web-01 nginx: 10.0.2.21 GET /api/items/136 404 1586 0.525
+2025-12-22T10:53:36.632Z web-02 sshd[2047]: Accepted publickey for deploy from 10.0.3.19 port 32877 ssh2
+2025-12-22T10:53:43.993Z web-02 sshd[2047]: Accepted publickey for deploy from 10.0.0.19 port 58243 ssh2
+2025-12-22T10:53:50.132Z db-01 sshd[2047]: Accepted publickey for deploy from 10.0.3.38 port 42557 ssh2
+2025-12-22T10:53:57.880Z web-01 sshd[2047]: Accepted publickey for deploy from 10.0.1.22 port 35238 ssh2
+2025-12-22T10:53:58.958Z db-01 sshd[2047]: Accepted publickey for deploy from 10.0.3.32 port 31677 ssh2
+{"ts":1766400838,"level":"INFO","seq":1170,"msg":"job finished","id":"65ca70993322"}
+2025-12-22T10:53:59.758Z web-01 nginx: 10.0.0.15 GET /api/items/206 500 754 0.926
+2025-12-22T10:54:00.092Z web-01 nginx: 10.0.3.8 GET /api/items/40 500 343 0.102
+2025-12-22T10:54:00.728Z web-02 nginx: 10.0.0.13 GET /api/items/248 200 6937 0.844
+{"ts":1766400840,"level":"INFO","seq":1181,"msg":"job finished","id":"fd1a2fa7448c"}
+2025-12-22T10:54:02.392Z web-02 nginx: 10.0.0.21 GET /api/items/153 500 6558 0.511
+2025-12-22T10:54:03.821Z web-02 sshd[2048]: Accepted publickey for deploy from 10.0.1.25 port 46848 ssh2
+2025-12-22T10:54:04.667Z web-02 sshd[2048]: Accepted publickey for deploy from 10.0.1.35 port 60423 ssh2
+2025-12-22T10:54:11.952Z web-02 nginx: 10.0.1.24 GET /api/items/103 404 928 0.729
+2025-12-22T10:54:11.280Z web-01 sshd[2048]: Accepted publickey for deploy from 10.0.2.3 port 58777 ssh2
+2025-12-22T10:54:12.957Z db-01 nginx: 10.0.3.26 GET /api/items/228 200 3419 0.058
+2025-12-22T10:54:13.509Z web-01 sshd[2048]: Accepted publickey for deploy from 10.0.0.39 port 30930 ssh2
+2025-12-22T10:54:20.547Z web-01 sshd[2048]: Accepted publickey for deploy from 10.0.2.14 port 39553 ssh2
+2025-12-22T10:54:27.206Z web-01 nginx: 10.0.3.7 GET /api/items/26 404 3756 0.659
+2025-12-22T10:54:28.946Z db-01 nginx: 10.0.1.4 GET /api/items/69 200 2713 0.836
+{"ts":1766400869,"level":"WARN","seq":1205,"msg":"job finished","id":"420ee9728595"}
+2025-12-22T10:54:30.997Z web-01 sshd[2049]: Accepted publickey for deploy from 10.0.1.26 port 51470 ssh2
+2025-12-22T10:54:31.710Z web-01 nginx: 10.0.1.35 GET /api/items/102 404 2529 0.728
+2025-12-22T10:54:32.848Z web-02 nginx: 10.0.0.3 GET /api/items/63 200 8680 0.526
+2025-12-22T10:54:33.205Z web-02 sshd[2049]: Accepted publickey for deploy from 10.0.3.6 port 48350 ssh2
+2025-12-22T10:54:34.786Z web-01 sshd[2049]: Accepted publickey for deploy from 10.0.3.18 port 49651 ssh2
+2025-12-22T10:54:34.967Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:54:41.460Z web-02 sshd[2050]: Accepted publickey for deploy from 10.0.2.23 port 46213 ssh2
+2025-12-22T10:54:42.741Z db-01 sshd[2050]: Accepted publickey for deploy from 10.0.2.5 port 59817 ssh2
+2025-12-22T10:54:42.036Z web-01 nginx: 10.0.3.30 GET /api/items/21 500 1682 0.413
+2025-12-22T10:54:49.383Z db-01 sshd[2050]: Accepted publickey for deploy from 10.0.2.5 port 40740 ssh2
+2025-12-22T10:54:50.005Z db-01 nginx: 10.0.0.22 GET /api/items/246 200 2531 0.261
+2025-12-22T10:54:50.548Z db-01 sshd[2050]: Accepted publickey for deploy from 10.0.3.18 port 37705 ssh2
+2025-12-22T10:54:51.262Z web-02 sshd[2050]: Accepted publickey for deploy from 10.0.0.33 port 42957 ssh2
+2025-12-22T10:54:52.744Z db-01 nginx: 10.0.1.16 GET /api/items/257 200 1646 0.015
+2025-12-22T10:54:52.089Z web-01 nginx: 10.0.1.15 GET /api/items/79 200 596 0.424
+2025-12-22T10:54:54.679Z db-01 sshd[2051]: Accepted publickey for deploy from 10.0.0.6 port 44262 ssh2
+2025-12-22T10:54:54.074Z db-01 nginx: 10.0.0.16 GET /api/items/173 200 765 0.215
+{"ts":1766400901,"level":"INFO","seq":1248,"msg":"job finished","id":"514602c18c37"}
+2025-12-22T10:55:02.751Z db-01 sshd[2051]: Accepted publickey for deploy from 10.0.1.10 port 40953 ssh2
+2025-12-22T10:55:02.947Z web-01 nginx: 10.0.1.13 GET /api/items/170 200 136 0.792
+2025-12-22T10:55:03.769Z db-01 sshd[2051]: Accepted publickey for deploy from 10.0.2.5 port 34105 ssh2
+{"ts":1766400903,"level":"WARN","seq":1257,"msg":"job finished","id":"29879530e5dd"}
+2025-12-22T10:55:04.762Z web-02 sshd[2051]: Accepted publickey for deploy from 10.0.2.4 port 40795 ssh2
+{"ts":1766400905,"level":"INFO","seq":1265,"msg":"job finished","id":"f7ec116a8a89"}
+2025-12-22T10:55:06.242Z web-02 sshd[2052]: Accepted publickey for deploy from 10.0.3.36 port 33290 ssh2
+2025-12-22T10:55:07.415Z web-01 nginx: 10.0.2.25 GET /api/items/117 200 7079 0.793
+2025-12-22T10:55:07.899Z web-02 sshd[2052]: Accepted publickey for deploy from 10.0.0.8 port 57437 ssh2
+2025-12-22T10:55:08.218Z web-01 sshd[2052]: Accepted publickey for deploy from 10.0.2.35 port 53181 ssh2
+2025-12-22T10:55:09.090Z web-02 nginx: 10.0.2.22 GET /api/items/96 404 6765 0.661
+2025-12-22T10:55:09.842Z web-01 sshd[2052]: Accepted publickey for deploy from 10.0.0.25 port 55537 ssh2
+2025-12-22T10:55:10.229Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:55:12.809Z db-01 sshd[2052]: Accepted publickey for deploy from 10.0.2.33 port 42415 ssh2
+2025-12-22T10:55:12.106Z web-01 nginx: 10.0.0.12 GET /api/items/233 500 4199 0.737
+2025-12-22T10:55:19.950Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:55:26.272Z web-02 sshd[2053]: Accepted publickey for deploy from 10.0.2.29 port 53712 ssh2
+{"ts":1766400927,"level":"INFO","seq":1302,"msg":"job finished","id":"e00e0e9635fb"}
+2025-12-22T10:55:34.769Z db-01 nginx: 10.0.3.20 GET /api/items/78 500 7608 0.035
+2025-12-22T10:55:35.192Z db-01 sshd[2053]: Accepted publickey for deploy from 10.0.2.10 port 63291 ssh2
+2025-12-22T10:55:35.298Z db-01 sshd[2053]: Accepted publickey for deploy from 10.0.2.16 port 31691 ssh2
+2025-12-22T10:55:36.986Z db-01 nginx: 10.0.3.32 GET /api/items/185 200 5401 0.162
+{"ts":1766400938,"level":"INFO","seq":1319,"msg":"job finished","id":"4ed92982a220"}
+2025-12-22T10:55:45.304Z web-02 nginx: 10.0.0.38 GET /api/items/185 200 4552 0.309
+2025-12-22T10:55:46.111Z db-01 nginx: 10.0.3.26 GET /api/items/134 200 6544 0.320
+2025-12-22T10:55:47.857Z web-02 sshd[2054]: Accepted publickey for deploy from 10.0.3.33 port 40475 ssh2
+2025-12-22T10:55:48.868Z db-01 sshd[2054]: Accepted publickey for deploy from 10.0.3.36 port 56982 ssh2
+2025-12-22T10:55:48.830Z web-02 sshd[2054]: Accepted publickey for deploy from 10.0.3.34 port 37936 ssh2
+2025-12-22T10:55:49.846Z db-01 nginx: 10.0.0.35 GET /api/items/291 200 5884 0.602
+2025-12-22T10:55:50.098Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+{"ts":1766400957,"level":"INFO","seq":1341,"msg":"job finished","id":"b911f7a09efe"}
+2025-12-22T10:56:04.409Z web-02 nginx: 10.0.3.22 GET /api/items/256 200 5819 0.865
+2025-12-22T10:56:11.136Z web-01 nginx: 10.0.3.19 GET /api/items/174 200 6859 0.067
+2025-12-22T10:56:11.587Z db-01 nginx: 10.0.3.14 GET /api/items/141 200 2566 0.222
+{"ts":1766400971,"level":"INFO","seq":1347,"msg":"job finished","id":"b440a5bf96d9"}
+2025-12-22T10:56:18.790Z db-01 nginx: 10.0.2.5 GET /api/items/261 200 3581 0.904
+2025-12-22T10:56:19.023Z db-01 sshd[2055]: Accepted publickey for deploy from 10.0.0.24 port 63899 ssh2
+{"ts":1766400979,"level":"INFO","seq":1353,"msg":"job finished","id":"466a726639c5"}
+2025-12-22T10:56:21.550Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:56:21.543Z db-01 sshd[2055]: Accepted publickey for deploy from 10.0.2.22 port 45092 ssh2
+2025-12-22T10:56:21.796Z web-01 sshd[2055]: Accepted publickey for deploy from 10.0.0.15 port 31859 ssh2
+2025-12-22T10:56:23.741Z web-01 sshd[2055]: Accepted publickey for deploy from 10.0.0.18 port 37364 ssh2
+2025-12-22T10:56:24.682Z web-01 nginx: 10.0.3.15 GET /api/items/191 500 5487 0.658
+2025-12-22T10:56:25.464Z db-01 nginx: 10.0.1.28 GET /api/items/233 200 5688 0.616
+2025-12-22T10:56:25.753Z db-01 sshd[2056]: Accepted publickey for deploy from 10.0.1.5 port 31083 ssh2
+2025-12-22T10:56:26.206Z db-01 nginx: 10.0.1.17 GET /api/items/152 200 348 0.063
+2025-12-22T10:56:26.363Z db-01 sshd[2056]: Accepted publickey for deploy from 10.0.2.36 port 40724 ssh2
+2025-12-22T10:56:28.045Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:56:28.791Z web-01 sshd[2056]: Accepted publickey for deploy from 10.0.0.30 port 52474 ssh2
+2025-12-22T10:56:28.084Z web-02 sshd[2056]: Accepted publickey for deploy from 10.0.3.32 port 50874 ssh2
+{"ts":1766400989,"level":"WARN","seq":1388,"msg":"job finished","id":"a805407f2c24"}
+2025-12-22T10:56:29.164Z web-02 nginx: 10.0.3.25 GET /api/items/69 200 300 0.111
+2025-12-22T10:56:36.799Z web-01 sshd[2057]: Accepted publickey for deploy from 10.0.0.30 port 43366 ssh2
+{"ts":1766400998,"level":"WARN","seq":1395,"msg":"job finished","id":"a3b4c4d8bfa3"}
+2025-12-22T10:56:38.901Z web-01 sshd[2057]: Accepted publickey for deploy from 10.0.2.25 port 36426 ssh2
+{"ts":1766401000,"level":"WARN","seq":1398,"msg":"job finished","id":"114bc2fe2bd7"}
+{"ts":1766401002,"level":"INFO","seq":1399,"msg":"job finished","id":"a648b7820dc1"}
+2025-12-22T10:56:43.613Z web-02 nginx: 10.0.0.32 GET /api/items/33 200 3837 0.005
+2025-12-22T10:56:45.096Z web-01 nginx: 10.0.0.16 GET /api/items/1 200 7733 0.049
+2025-12-22T10:56:45.653Z db-01 nginx: 10.0.0.36 GET /api/items/212 200 767 0.153
+2025-12-22T10:56:45.191Z web-01 nginx: 10.0.0.7 GET /api/items/271 200 8480 0.323
+{"ts":1766401007,"level":"INFO","seq":1415,"msg":"job finished","id":"8fc680a23629"}
+2025-12-22T10:56:49.406Z db-01 nginx: 10.0.2.30 GET /api/items/4 500 3506 0.024
+2025-12-22T10:56:51.113Z db-01 sshd[2058]: Accepted publickey for deploy from 10.0.1.28 port 35659 ssh2
+2025-12-22T10:56:53.870Z web-01 nginx: 10.0.0.16 GET /api/items/46 200 4579 0.303
+2025-12-22T10:56:54.007Z web-01 sshd[2058]: Accepted publickey for deploy from 10.0.2.13 port 34914 ssh2
+2025-12-22T10:56:54.394Z web-02 nginx: 10.0.1.34 GET /api/items/209 500 3544 0.916
+{"ts":1766401021,"level":"INFO","seq":1427,"msg":"job finished","id":"e942d99824d4"}
+2025-12-22T10:57:02.261Z db-01 sshd[2058]: Accepted publickey for deploy from 10.0.2.29 port 38790 ssh2
+{"ts":1766401023,"level":"INFO","seq":1431,"msg":"job finished","id":"29b671608e3e"}
+2025-12-22T10:57:10.822Z web-01 nginx: 10.0.2.18 GET /api/items/7 404 8901 0.021
+{"ts":1766401030,"level":"WARN","seq":1438,"msg":"job finished","id":"144ccb6ad8b5"}
+2025-12-22T10:57:12.642Z web-02 sshd[2059]: Accepted publickey for deploy from 10.0.2.28 port 54059 ssh2
+2025-12-22T10:57:12.543Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+{"ts":1766401039,"level":"INFO","seq":1443,"msg":"job finished","id":"365ea5d5d2c8"}
+2025-12-22T10:57:19.441Z db-01 nginx: 10.0.0.17 GET /api/items/61 200 7266 0.614
+2025-12-22T10:57:19.263Z web-01 nginx: 10.0.1.22 GET /api/items/47 200 4341 0.618
+2025-12-22T10:57:26.311Z web-01 nginx: 10.0.0.26 GET /api/items/33 200 8866 0.015
+2025-12-22T10:57:27.663Z db-01 sshd[2060]: Accepted publickey for deploy from 10.0.0.32 port 47921 ssh2
+{"ts":1766401048,"level":"INFO","seq":1454,"msg":"job finished","id":"fd4371e6cba5"}
+{"ts":1766401055,"level":"INFO","seq":1455,"msg":"job finished","id":"d4296352d7f5"}
+{"ts":1766401055,"level":"INFO","seq":1456,"msg":"job finished","id":"30a0d87cb335"}
+2025-12-22T10:57:35.184Z web-01 sshd[2060]: Accepted publickey for deploy from 10.0.2.17 port 39414 ssh2
+{"ts":1766401056,"level":"INFO","seq":1458,"msg":"job finished","id":"956b91d27ae6"}
+2025-12-22T10:57:36.873Z web-01 sshd[2060]: Accepted publickey for deploy from 10.0.0.18 port 53289 ssh2
+2025-12-22T10:57:37.375Z web-01 sshd[2060]: Accepted publickey for deploy from 10.0.2.24 port 64278 ssh2
+{"ts":1766401064,"level":"INFO","seq":1462,"msg":"job finished","id":"a60b3956d9c5"}
+2025-12-22T10:57:44.656Z web-02 nginx: 10.0.2.16 GET /api/items/135 200 918 0.100
+2025-12-22T10:57:45.448Z web-02 sshd[2061]: Accepted publickey for deploy from 10.0.0.31 port 37591 ssh2
+2025-12-22T10:57:45.414Z web-01 nginx: 10.0.3.6 GET /api/items/249 404 2937 0.910
+2025-12-22T10:57:46.272Z web-02 sshd[2061]: Accepted publickey for deploy from 10.0.1.5 port 59092 ssh2
+{"ts":1766401067,"level":"WARN","seq":1477,"msg":"job finished","id":"3743be855385"}
+2025-12-22T10:57:49.057Z web-01 sshd[2061]: Accepted publickey for deploy from 10.0.3.34 port 64179 ssh2
+2025-12-22T10:57:49.271Z web-02 sshd[2061]: Accepted publickey for deploy from 10.0.0.31 port 60207 ssh2
+2025-12-22T10:57:56.100Z web-01 sshd[2061]: Accepted publickey for deploy from 10.0.3.21 port 48391 ssh2
+2025-12-22T10:58:03.263Z web-01 sshd[2061]: Accepted publickey for deploy from 10.0.3.31 port 63392 ssh2
+2025-12-22T10:58:03.663Z web-01 nginx: 10.0.0.35 GET /api/items/256 500 2372 0.651
+{"ts":1766401083,"level":"INFO","seq":1494,"msg":"job finished","id":"3a15b323de89"}
+{"ts":1766401083,"level":"WARN","seq":1498,"msg":"job finished","id":"f9b7706351f7"}
+2025-12-22T10:58:03.204Z web-01 sshd[2062]: Accepted publickey for deploy from 10.0.2.38 port 56344 ssh2
+2025-12-22T10:58:03.067Z web-02 sshd[2062]: Accepted publickey for deploy from 10.0.3.15 port 54491 ssh2
+2025-12-22T10:58:05.927Z web-01 nginx: 10.0.1.40 GET /api/items/99 404 3398 0.310
+2025-12-22T10:58:06.416Z web-01 sshd[2062]: Accepted publickey for deploy from 10.0.2.3 port 52489 ssh2
+2025-12-22T10:58:07.847Z web-01 nginx: 10.0.1.16 GET /api/items/80 500 4314 0.607
+2025-12-22T10:58:08.123Z web-02 sshd[2062]: Accepted publickey for deploy from 10.0.1.36 port 57264 ssh2
+2025-12-22T10:58:08.328Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:58:08.839Z web-02 sshd[2063]: Accepted publickey for deploy from 10.0.0.38 port 56799 ssh2
+{"ts":1766401089,"level":"WARN","seq":1520,"msg":"job finished","id":"d1d1ea2ec18c"}
+{"ts":1766401089,"level":"INFO","seq":1521,"msg":"job finished","id":"12c66b8ace08"}
+{"ts":1766401091,"level":"WARN","seq":1525,"msg":"job finished","id":"859be615cfae"}
+2025-12-22T10:58:13.391Z web-01 sshd[2063]: Accepted publickey for deploy from 10.0.2.37 port 46754 ssh2
+2025-12-22T10:58:20.717Z db-01 sshd[2063]: Accepted publickey for deploy from 10.0.2.5 port 33740 ssh2
+2025-12-22T10:58:22.455Z web-02 sshd[2063]: Accepted publickey for deploy from 10.0.2.1 port 52284 ssh2
+2025-12-22T10:58:29.440Z web-01 sshd[2063]: Accepted publickey for deploy from 10.0.2.15 port 43575 ssh2
+2025-12-22T10:58:31.379Z db-01 sshd[2064]: Accepted publickey for deploy from 10.0.1.15 port 53571 ssh2
+2025-12-22T10:58:32.655Z web-01 nginx: 10.0.1.15 GET /api/items/137 200 674 0.510
+2025-12-22T10:58:33.465Z web-02 nginx: 10.0.3.38 GET /api/items/296 500 5917 0.345
+2025-12-22T10:58:34.692Z db-01 sshd[2064]: Accepted publickey for deploy from 10.0.3.2 port 40547 ssh2
+2025-12-22T10:58:35.657Z web-01 sshd[2064]: Accepted publickey for deploy from 10.0.2.36 port 46290 ssh2
+2025-12-22T10:58:42.167Z web-01 sshd[2064]: Accepted publickey for deploy from 10.0.2.17 port 59813 ssh2
+2025-12-22T10:58:49.547Z web-02 sshd[2064]: Accepted publickey for deploy from 10.0.0.39 port 47854 ssh2
+2025-12-22T10:58:49.712Z web-01 nginx: 10.0.1.6 GET /api/items/3 200 3857 0.175
+2025-12-22T10:58:56.957Z web-01 sshd[2064]: Accepted publickey for deploy from 10.0.0.6 port 42998 ssh2
+2025-12-22T10:58:56.298Z web-02 sshd[2065]: Accepted publickey for deploy from 10.0.2.21 port 61381 ssh2
+2025-12-22T10:58:57.166Z web-02 sshd[2065]: Accepted publickey for deploy from 10.0.0.17 port 35989 ssh2
+2025-12-22T10:58:57.810Z db-01 nginx: 10.0.2.9 GET /api/items/169 200 8310 0.492
+2025-12-22T10:58:57.302Z db-01 nginx: 10.0.3.25 GET /api/items/9 200 5191 0.797
+2025-12-22T10:58:58.812Z db-01 sshd[2065]: Accepted publickey for deploy from 10.0.1.13 port 59632 ssh2
+2025-12-22T10:58:59.445Z web-01 nginx: 10.0.3.37 GET /api/items/7 200 3625 0.108
+2025-12-22T10:59:06.433Z db-01 sshd[2065]: Accepted publickey for deploy from 10.0.2.33 port 64940 ssh2
+2025-12-22T10:59:07.525Z web-02 sshd[2065]: Accepted publickey for deploy from 10.0.0.15 port 43858 ssh2
+2025-12-22T10:59:14.318Z db-01 nginx: 10.0.1.14 GET /api/items/134 200 2667 0.062
+{"ts":1766401155,"level":"WARN","seq":1583,"msg":"job finished","id":"c64e0e3f819a"}
+2025-12-22T10:59:17.526Z web-01 sshd[2066]: Accepted publickey for deploy from 10.0.0.21 port 39912 ssh2
+2025-12-22T10:59:17.122Z db-01 sshd[2066]: Accepted publickey for deploy from 10.0.1.21 port 64163 ssh2
+2025-12-22T10:59:18.674Z web-01 nginx: 10.0.0.7 GET /api/items/199 404 8012 0.067
+2025-12-22T10:59:25.788Z db-01 sshd[2066]: Accepted publickey for deploy from 10.0.3.27 port 54357 ssh2
+2025-12-22T10:59:27.052Z web-01 nginx: 10.0.2.40 GET /api/items/234 200 4654 0.133
+2025-12-22T10:59:29.673Z web-01 sshd[2066]: Accepted publickey for deploy from 10.0.0.20 port 52334 ssh2
+2025-12-22T10:59:30.032Z web-02 sshd[2066]: Accepted publickey for deploy from 10.0.0.4 port 38850 ssh2
+2025-12-22T10:59:32.838Z db-01 nginx: 10.0.2.11 GET /api/items/209 200 4016 0.174
+2025-12-22T10:59:33.995Z db-01 sshd[2067]: Accepted publickey for deploy from 10.0.1.30 port 37666 ssh2
+{"ts":1766401173,"level":"WARN","seq":1608,"msg":"job finished","id":"7719c23e35dc"}
+2025-12-22T10:59:34.937Z web-02 nginx: 10.0.1.13 GET /api/items/55 500 5641 0.802
+2025-12-22T10:59:34.328Z web-02 nginx: 10.0.1.40 GET /api/items/89 200 3162 0.660
+{"ts":1766401174,"level":"INFO","seq":1614,"msg":"job finished","id":"099be63f0079"}
+{"ts":1766401175,"level":"WARN","seq":1616,"msg":"job finished","id":"60d464f82b13"}
+{"ts":1766401176,"level":"INFO","seq":1617,"msg":"job finished","id":"eb69d124548a"}
+2025-12-22T10:59:43.832Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T10:59:44.245Z db-01 sshd[2067]: Accepted publickey for deploy from 10.0.2.9 port 52046 ssh2
+2025-12-22T10:59:51.899Z web-01 sshd[2068]: Accepted publickey for deploy from 10.0.1.21 port 33145 ssh2
+{"ts":1766401193,"level":"INFO","seq":1626,"msg":"job finished","id":"5727babcaddc"}
+2025-12-22T10:59:54.907Z web-01 sshd[2068]: Accepted publickey for deploy from 10.0.0.21 port 31675 ssh2
+2025-12-22T10:59:54.758Z web-01 sshd[2068]: Accepted publickey for deploy from 10.0.0.32 port 43004 ssh2
+2025-12-22T10:59:55.317Z db-01 sshd[2068]: Accepted publickey for deploy from 10.0.3.25 port 60832 ssh2
+2025-12-22T10:59:56.587Z web-01 nginx: 10.0.2.23 GET /api/items/266 200 8020 0.446
+2025-12-22T10:59:56.371Z db-01 sshd[2068]: Accepted publickey for deploy from 10.0.2.35 port 38182 ssh2
+2025-12-22T11:00:03.734Z web-01 sshd[2068]: Accepted publickey for deploy from 10.0.3.2 port 58135 ssh2
+2025-12-22T11:00:03.227Z db-01 nginx: 10.0.2.7 GET /api/items/30 200 6098 0.883
+2025-12-22T11:00:10.206Z web-02 sshd[2069]: Accepted publickey for deploy from 10.0.0.27 port 49776 ssh2
+2025-12-22T11:00:11.619Z web-02 sshd[2069]: Accepted publickey for deploy from 10.0.0.10 port 40752 ssh2
+{"ts":1766401211,"level":"INFO","seq":1650,"msg":"job finished","id":"81413517c6b3"}
+2025-12-22T11:00:11.218Z web-01 nginx: 10.0.1.36 GET /api/items/79 404 588 0.424
+2025-12-22T11:00:13.221Z db-01 nginx: 10.0.1.27 GET /api/items/240 200 1603 0.774
+2025-12-22T11:00:14.261Z web-01 nginx: 10.0.1.35 GET /api/items/265 200 3893 0.603
+2025-12-22T11:00:14.856Z web-02 nginx: 10.0.1.18 GET /api/items/262 200 8091 0.944
+{"ts":1766401215,"level":"INFO","seq":1659,"msg":"job finished","id":"3769a3827454"}
+2025-12-22T11:00:17.233Z web-01 sshd[2069]: Accepted publickey for deploy from 10.0.1.13 port 56878 ssh2
+2025-12-22T11:00:18.456Z web-01 sshd[2070]: Accepted publickey for deploy from 10.0.1.14 port 39342 ssh2
+2025-12-22T11:00:18.427Z web-02 sshd[2070]: Accepted publickey for deploy from 10.0.2.12 port 58824 ssh2
+2025-12-22T11:00:20.530Z web-01 sshd[2070]: Accepted publickey for deploy from 10.0.2.31 port 60921 ssh2
+2025-12-22T11:00:22.360Z db-01 nginx: 10.0.1.5 GET /api/items/197 200 6699 0.100
+2025-12-22T11:00:29.476Z db-01 sshd[2070]: Accepted publickey for deploy from 10.0.3.10 port 30420 ssh2
+2025-12-22T11:00:29.634Z web-02 sshd[2070]: Accepted publickey for deploy from 10.0.3.28 port 40254 ssh2
+{"ts":1766401231,"level":"WARN","seq":1684,"msg":"job finished","id":"9249970bdf6b"}
+2025-12-22T11:00:38.565Z web-02 sshd[2070]: Accepted publickey for deploy from 10.0.1.36 port 41954 ssh2
+2025-12-22T11:00:39.330Z web-02 sshd[2070]: Accepted publickey for deploy from 10.0.0.40 port 58889 ssh2
+2025-12-22T11:00:40.562Z db-01 sshd[2071]: Accepted publickey for deploy from 10.0.0.23 port 51305 ssh2
+2025-12-22T11:00:47.624Z db-01 sshd[2071]: Accepted publickey for deploy from 10.0.2.25 port 47078 ssh2
+{"ts":1766401247,"level":"INFO","seq":1697,"msg":"job finished","id":"e42a469c1988"}
+{"ts":1766401248,"level":"INFO","seq":1700,"msg":"job finished","id":"0f3935af003d"}
+2025-12-22T11:00:55.058Z web-02 sshd[2071]: Accepted publickey for deploy from 10.0.1.15 port 47290 ssh2
+{"ts":1766401255,"level":"INFO","seq":1703,"msg":"job finished","id":"7f32bf803390"}
+2025-12-22T11:01:02.129Z web-02 sshd[2071]: Accepted publickey for deploy from 10.0.1.39 port 32496 ssh2
+2025-12-22T11:01:02.335Z db-01 sshd[2071]: Accepted publickey for deploy from 10.0.0.2 port 41040 ssh2
+2025-12-22T11:01:02.623Z web-02 sshd[2071]: Accepted publickey for deploy from 10.0.1.13 port 42978 ssh2
+2025-12-22T11:01:03.400Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:01:04.169Z web-01 sshd[2072]: Accepted publickey for deploy from 10.0.0.12 port 39977 ssh2
+2025-12-22T11:01:05.560Z db-01 sshd[2072]: Accepted publickey for deploy from 10.0.0.29 port 30904 ssh2
+{"ts":1766401266,"level":"INFO","seq":1722,"msg":"job finished","id":"c956ea32a76e"}
+2025-12-22T11:01:08.707Z db-01 sshd[2072]: Accepted publickey for deploy from 10.0.3.11 port 30301 ssh2
+{"ts":1766401270,"level":"INFO","seq":1725,"msg":"job finished","id":"616a91e3b600"}
+2025-12-22T11:01:17.951Z db-01 sshd[2072]: Accepted publickey for deploy from 10.0.3.38 port 40568 ssh2
+2025-12-22T11:01:18.840Z web-01 sshd[2072]: Accepted publickey for deploy from 10.0.1.40 port 51384 ssh2
+{"ts":1766401279,"level":"WARN","seq":1736,"msg":"job finished","id":"466df3b9e79e"}
+{"ts":1766401279,"level":"WARN","seq":1740,"msg":"job finished","id":"4b49e83f1745"}
+2025-12-22T11:01:21.603Z web-01 nginx: 10.0.0.6 GET /api/items/53 404 4622 0.877
+2025-12-22T11:01:23.747Z web-02 sshd[2073]: Accepted publickey for deploy from 10.0.2.6 port 54140 ssh2
+2025-12-22T11:01:23.066Z db-01 sshd[2073]: Accepted publickey for deploy from 10.0.2.14 port 46917 ssh2
+2025-12-22T11:01:24.709Z db-01 sshd[2073]: Accepted publickey for deploy from 10.0.3.37 port 48194 ssh2
+2025-12-22T11:01:25.047Z db-01 sshd[2073]: Accepted publickey for deploy from 10.0.3.8 port 39495 ssh2
+2025-12-22T11:01:32.652Z web-02 sshd[2073]: Accepted publickey for deploy from 10.0.1.23 port 46325 ssh2
+2025-12-22T11:01:33.083Z web-01 sshd[2073]: Accepted publickey for deploy from 10.0.0.6 port 44117 ssh2
+{"ts":1766401294,"level":"INFO","seq":1763,"msg":"job finished","id":"22f9f4ef5a25"}
+2025-12-22T11:01:41.168Z web-01 nginx: 10.0.2.22 GET /api/items/115 404 3757 0.250
+2025-12-22T11:01:41.645Z web-02 sshd[2074]: Accepted publickey for deploy from 10.0.2.5 port 64927 ssh2
+2025-12-22T11:01:43.824Z web-02 sshd[2074]: Accepted publickey for deploy from 10.0.3.31 port 33961 ssh2
+2025-12-22T11:01:50.842Z db-01 sshd[2074]: Accepted publickey for deploy from 10.0.3.31 port 42840 ssh2
+2025-12-22T11:01:51.325Z web-02 nginx: 10.0.0.36 GET /api/items/86 200 7795 0.470
+2025-12-22T11:01:52.336Z web-01 sshd[2074]: Accepted publickey for deploy from 10.0.3.38 port 52466 ssh2
+2025-12-22T11:01:52.510Z db-01 sshd[2074]: Accepted publickey for deploy from 10.0.0.9 port 48521 ssh2
+2025-12-22T11:01:53.788Z web-01 nginx: 10.0.1.21 GET /api/items/163 200 7598 0.124
+2025-12-22T11:01:54.972Z db-01 nginx: 10.0.2.31 GET /api/items/102 500 2955 0.360
+2025-12-22T11:01:56.065Z web-02 sshd[2075]: Accepted publickey for deploy from 10.0.1.38 port 30644 ssh2
+2025-12-22T11:01:56.685Z web-01 sshd[2075]: Accepted publickey for deploy from 10.0.0.16 port 48788 ssh2
+2025-12-22T11:01:56.050Z web-02 nginx: 10.0.0.18 GET /api/items/45 200 5218 0.895
+2025-12-22T11:02:03.545Z web-01 nginx: 10.0.2.38 GET /api/items/7 500 3411 0.988
+2025-12-22T11:02:03.599Z db-01 sshd[2075]: Accepted publickey for deploy from 10.0.0.18 port 63787 ssh2
+2025-12-22T11:02:04.610Z db-01 sshd[2075]: Accepted publickey for deploy from 10.0.0.5 port 57817 ssh2
+2025-12-22T11:02:04.891Z db-01 nginx: 10.0.3.24 GET /api/items/12 200 982 0.994
+2025-12-22T11:02:06.136Z web-02 sshd[2075]: Accepted publickey for deploy from 10.0.2.36 port 54252 ssh2
+2025-12-22T11:02:07.113Z db-01 sshd[2075]: Accepted publickey for deploy from 10.0.1.10 port 38178 ssh2
+2025-12-22T11:02:07.508Z web-02 nginx: 10.0.0.36 GET /api/items/238 500 337 0.727
+2025-12-22T11:02:07.916Z web-02 sshd[2076]: Accepted publickey for deploy from 10.0.0.16 port 45825 ssh2
+2025-12-22T11:02:07.487Z web-01 nginx: 10.0.3.22 GET /api/items/114 200 7505 0.988
+2025-12-22T11:02:07.071Z web-02 nginx: 10.0.1.13 GET /api/items/43 200 1545 0.339
+2025-12-22T11:02:07.797Z web-02 nginx: 10.0.0.33 GET /api/items/126 200 2909 0.305
+2025-12-22T11:02:08.601Z web-01 nginx: 10.0.3.11 GET /api/items/255 200 2655 0.819
+2025-12-22T11:02:08.104Z db-01 nginx: 10.0.2.4 GET /api/items/98 500 6716 0.168
+2025-12-22T11:02:15.245Z web-02 sshd[2076]: Accepted publickey for deploy from 10.0.3.6 port 30233 ssh2
+2025-12-22T11:02:22.417Z web-01 nginx: 10.0.0.13 GET /api/items/275 200 6059 0.335
+2025-12-22T11:02:23.704Z web-02 sshd[2077]: Accepted publickey for deploy from 10.0.3.27 port 34528 ssh2
+2025-12-22T11:02:23.942Z db-01 sshd[2077]: Accepted publickey for deploy from 10.0.1.17 port 36545 ssh2
+2025-12-22T11:02:24.576Z web-02 sshd[2077]: Accepted publickey for deploy from 10.0.0.32 port 49132 ssh2
+2025-12-22T11:02:24.447Z web-01 sshd[2077]: Accepted publickey for deploy from 10.0.0.31 port 31648 ssh2
+2025-12-22T11:02:31.115Z web-02 nginx: 10.0.0.5 GET /api/items/123 200 3710 0.583
+2025-12-22T11:02:38.729Z web-02 sshd[2077]: Accepted publickey for deploy from 10.0.2.27 port 40603 ssh2
+2025-12-22T11:02:39.556Z db-01 sshd[2077]: Accepted publickey for deploy from 10.0.1.6 port 58224 ssh2
+2025-12-22T11:02:39.117Z web-02 nginx: 10.0.2.8 GET /api/items/48 200 149 0.153
+{"ts":1766401360,"level":"WARN","seq":1858,"msg":"job finished","id":"f43ff82747d7"}
+2025-12-22T11:02:47.744Z web-02 sshd[2078]: Accepted publickey for deploy from 10.0.1.31 port 38281 ssh2
+2025-12-22T11:02:48.284Z db-01 nginx: 10.0.1.40 GET /api/items/258 200 8345 0.022
+2025-12-22T11:02:49.121Z db-01 sshd[2078]: Accepted publickey for deploy from 10.0.2.18 port 59220 ssh2
+2025-12-22T11:02:50.297Z web-02 sshd[2078]: Accepted publickey for deploy from 10.0.3.35 port 56347 ssh2
+{"ts":1766401377,"level":"INFO","seq":1870,"msg":"job finished","id":"73b8bab1efaf"}
+2025-12-22T11:02:58.750Z db-01 sshd[2078]: Accepted publickey for deploy from 10.0.0.24 port 43590 ssh2
+2025-12-22T11:02:58.710Z web-01 nginx: 10.0.2.24 GET /api/items/140 500 1087 0.342
+2025-12-22T11:02:59.348Z web-02 sshd[2078]: Accepted publickey for deploy from 10.0.2.15 port 60948 ssh2
+2025-12-22T11:02:59.276Z web-02 sshd[2078]: Accepted publickey for deploy from 10.0.2.13 port 32832 ssh2
+{"ts":1766401386,"level":"INFO","seq":1882,"msg":"job finished","id":"276650655ac7"}
+2025-12-22T11:03:13.062Z db-01 nginx: 10.0.2.18 GET /api/items/126 200 691 0.852
+2025-12-22T11:03:13.521Z web-01 sshd[2079]: Accepted publickey for deploy from 10.0.1.24 port 37298 ssh2
+2025-12-22T11:03:14.401Z web-02 nginx: 10.0.2.2 GET /api/items/96 404 271 0.736
+2025-12-22T11:03:14.733Z web-01 sshd[2079]: Accepted publickey for deploy from 10.0.0.40 port 43556 ssh2
+2025-12-22T11:03:14.238Z web-02 sshd[2079]: Accepted publickey for deploy from 10.0.1.16 port 51102 ssh2
+2025-12-22T11:03:14.471Z web-01 nginx: 10.0.0.33 GET /api/items/122 200 7307 0.311
+2025-12-22T11:03:15.339Z web-02 sshd[2079]: Accepted publickey for deploy from 10.0.1.8 port 45753 ssh2
+2025-12-22T11:03:22.648Z web-01 sshd[2079]: Accepted publickey for deploy from 10.0.1.25 port 64058 ssh2
+2025-12-22T11:03:24.013Z web-01 sshd[2080]: Accepted publickey for deploy from 10.0.3.30 port 54924 ssh2
+2025-12-22T11:03:25.862Z web-02 nginx: 10.0.1.39 GET /api/items/281 404 2708 0.800
+2025-12-22T11:03:25.318Z web-02 nginx: 10.0.3.6 GET /api/items/109 200 1195 0.094
+2025-12-22T11:03:25.519Z web-02 sshd[2080]: Accepted publickey for deploy from 10.0.3.27 port 48958 ssh2
+2025-12-22T11:03:32.522Z db-01 nginx: 10.0.1.7 GET /api/items/253 200 6181 0.290
+2025-12-22T11:03:34.868Z web-02 sshd[2080]: Accepted publickey for deploy from 10.0.3.23 port 47954 ssh2
+2025-12-22T11:03:35.374Z db-01 nginx: 10.0.2.8 GET /api/items/273 200 2343 0.328
+2025-12-22T11:03:35.227Z web-02 sshd[2080]: Accepted publickey for deploy from 10.0.0.24 port 30240 ssh2
+2025-12-22T11:03:35.415Z web-02 nginx: 10.0.3.24 GET /api/items/120 200 7581 0.165
+2025-12-22T11:03:36.698Z web-02 sshd[2081]: Accepted publickey for deploy from 10.0.1.21 port 32764 ssh2
+{"ts":1766401417,"level":"INFO","seq":1931,"msg":"job finished","id":"cfae423b2817"}
+2025-12-22T11:03:44.890Z web-02 nginx: 10.0.1.33 GET /api/items/149 500 8842 0.134
+2025-12-22T11:03:45.694Z web-01 sshd[2081]: Accepted publickey for deploy from 10.0.2.20 port 44561 ssh2
+2025-12-22T11:03:52.129Z web-02 nginx: 10.0.2.37 GET /api/items/253 404 2779 0.822
+2025-12-22T11:03:59.956Z db-01 sshd[2081]: Accepted publickey for deploy from 10.0.0.38 port 63565 ssh2
+2025-12-22T11:04:06.927Z db-01 sshd[2081]: Accepted publickey for deploy from 10.0.0.12 port 31531 ssh2
+2025-12-22T11:04:06.244Z web-01 sshd[2081]: Accepted publickey for deploy from 10.0.3.35 port 43306 ssh2
+2025-12-22T11:04:07.381Z web-01 nginx: 10.0.1.22 GET /api/items/37 200 2069 0.051
+2025-12-22T11:04:14.890Z web-01 nginx: 10.0.2.6 GET /api/items/226 500 4692 0.553
+2025-12-22T11:04:14.093Z db-01 nginx: 10.0.1.20 GET /api/items/283 404 2441 0.382
+2025-12-22T11:04:16.961Z web-01 sshd[2082]: Accepted publickey for deploy from 10.0.3.13 port 48426 ssh2
+2025-12-22T11:04:17.046Z web-01 sshd[2082]: Accepted publickey for deploy from 10.0.2.26 port 36224 ssh2
+2025-12-22T11:04:17.522Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:04:19.214Z web-01 sshd[2082]: Accepted publickey for deploy from 10.0.2.26 port 52769 ssh2
+2025-12-22T11:04:20.940Z web-01 sshd[2082]: Accepted publickey for deploy from 10.0.1.28 port 60922 ssh2
+2025-12-22T11:04:22.361Z db-01 nginx: 10.0.1.16 GET /api/items/49 200 4611 0.349
+2025-12-22T11:04:22.447Z web-01 sshd[2082]: Accepted publickey for deploy from 10.0.1.21 port 49834 ssh2
+2025-12-22T11:04:23.299Z db-01 nginx: 10.0.1.11 GET /api/items/49 404 7742 0.437
+2025-12-22T11:04:30.421Z web-01 sshd[2083]: Accepted publickey for deploy from 10.0.0.10 port 63394 ssh2
+2025-12-22T11:04:30.284Z web-01 sshd[2083]: Accepted publickey for deploy from 10.0.3.25 port 36537 ssh2
+2025-12-22T11:04:30.661Z db-01 sshd[2083]: Accepted publickey for deploy from 10.0.1.29 port 61859 ssh2
+2025-12-22T11:04:30.039Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:04:32.645Z db-01 nginx: 10.0.1.20 GET /api/items/117 500 2907 0.648
+2025-12-22T11:04:33.707Z web-02 sshd[2083]: Accepted publickey for deploy from 10.0.0.11 port 40052 ssh2
+2025-12-22T11:04:34.254Z web-01 sshd[2083]: Accepted publickey for deploy from 10.0.0.13 port 35509 ssh2
+{"ts":1766401475,"level":"INFO","seq":1992,"msg":"job finished","id":"eafc4cd4d5c0"}
+2025-12-22T11:04:36.772Z web-01 sshd[2084]: Accepted publickey for deploy from 10.0.3.8 port 30541 ssh2
+2025-12-22T11:04:36.799Z web-01 nginx: 10.0.3.32 GET /api/items/116 200 5836 0.037
+2025-12-22T11:04:37.319Z web-02 nginx: 10.0.3.15 GET /api/items/38 500 8480 0.748
+2025-12-22T11:04:44.182Z web-02 nginx: 10.0.3.18 GET /api/items/209 200 894 0.560
+2025-12-22T11:04:45.701Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:04:46.863Z web-01 sshd[2084]: Accepted publickey for deploy from 10.0.3.11 port 60801 ssh2
+2025-12-22T11:04:46.658Z web-02 sshd[2084]: Accepted publickey for deploy from 10.0.1.10 port 30168 ssh2
+2025-12-22T11:04:53.532Z db-01 sshd[2084]: Accepted publickey for deploy from 10.0.3.21 port 45171 ssh2
+2025-12-22T11:04:54.044Z web-02 sshd[2084]: Accepted publickey for deploy from 10.0.0.19 port 50035 ssh2
+2025-12-22T11:04:56.025Z db-01 sshd[2085]: Accepted publickey for deploy from 10.0.0.20 port 54163 ssh2
+2025-12-22T11:05:03.120Z db-01 nginx: 10.0.3.8 GET /api/items/238 200 8070 0.967
+2025-12-22T11:05:04.992Z web-01 sshd[2085]: Accepted publickey for deploy from 10.0.1.25 port 51087 ssh2
+2025-12-22T11:05:05.600Z web-01 sshd[2085]: Accepted publickey for deploy from 10.0.2.8 port 59423 ssh2
+2025-12-22T11:05:06.282Z web-02 sshd[2085]: Accepted publickey for deploy from 10.0.3.40 port 40003 ssh2
+2025-12-22T11:05:08.125Z db-01 sshd[2085]: Accepted publickey for deploy from 10.0.2.16 port 31091 ssh2
+2025-12-22T11:05:09.932Z db-01 sshd[2085]: Accepted publickey for deploy from 10.0.3.20 port 58825 ssh2
+2025-12-22T11:05:16.308Z db-01 sshd[2085]: Accepted publickey for deploy from 10.0.0.26 port 31267 ssh2
+2025-12-22T11:05:17.016Z web-01 sshd[2085]: Accepted publickey for deploy from 10.0.3.6 port 39903 ssh2
+2025-12-22T11:05:19.199Z db-01 nginx: 10.0.0.36 GET /api/items/266 200 2333 0.290
+2025-12-22T11:05:20.859Z web-01 sshd[2086]: Accepted publickey for deploy from 10.0.1.21 port 36395 ssh2
+2025-12-22T11:05:22.102Z web-02 sshd[2086]: Accepted publickey for deploy from 10.0.0.8 port 34194 ssh2
+2025-12-22T11:05:24.296Z web-01 nginx: 10.0.2.32 GET /api/items/295 404 440 0.282
+2025-12-22T11:05:26.087Z web-01 sshd[2086]: Accepted publickey for deploy from 10.0.2.33 port 63840 ssh2
+2025-12-22T11:05:27.520Z db-01 sshd[2086]: Accepted publickey for deploy from 10.0.0.21 port 49088 ssh2
+2025-12-22T11:05:34.280Z db-01 sshd[2086]: Accepted publickey for deploy from 10.0.3.33 port 45796 ssh2
+2025-12-22T11:05:35.560Z db-01 sshd[2086]: Accepted publickey for deploy from 10.0.1.9 port 38388 ssh2
+2025-12-22T11:05:37.265Z db-01 sshd[2086]: Accepted publickey for deploy from 10.0.1.24 port 42712 ssh2
+2025-12-22T11:05:38.676Z web-01 sshd[2087]: Accepted publickey for deploy from 10.0.0.20 port 42087 ssh2
+2025-12-22T11:05:39.400Z db-01 sshd[2087]: Accepted publickey for deploy from 10.0.1.26 port 57841 ssh2
+2025-12-22T11:05:39.674Z db-01 nginx: 10.0.2.26 GET /api/items/205 500 6573 0.188
+2025-12-22T11:05:39.859Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:05:39.900Z web-02 nginx: 10.0.1.24 GET /api/items/236 404 5536 0.312
+{"ts":1766401540,"level":"INFO","seq":2076,"msg":"job finished","id":"56297a793013"}
+2025-12-22T11:05:40.993Z web-02 sshd[2087]: Accepted publickey for deploy from 10.0.1.22 port 49832 ssh2
+2025-12-22T11:05:40.225Z web-02 sshd[2087]: Accepted publickey for deploy from 10.0.0.28 port 60562 ssh2
+{"ts":1766401540,"level":"WARN","seq":2085,"msg":"job finished","id":"3d9140c3f510"}
+2025-12-22T11:05:40.682Z db-01 sshd[2088]: Accepted publickey for deploy from 10.0.3.38 port 35915 ssh2
+2025-12-22T11:05:40.587Z web-01 sshd[2088]: Accepted publickey for deploy from 10.0.0.24 port 38166 ssh2
+2025-12-22T11:05:42.149Z web-02 nginx: 10.0.3.36 GET /api/items/80 500 7673 0.266
+2025-12-22T11:05:43.444Z web-01 sshd[2088]: Accepted publickey for deploy from 10.0.2.39 port 48983 ssh2
+2025-12-22T11:05:45.104Z web-01 sshd[2088]: Accepted publickey for deploy from 10.0.2.33 port 51842 ssh2
+2025-12-22T11:05:46.456Z web-02 nginx: 10.0.3.34 GET /api/items/237 404 5295 0.920
+{"ts":1766401553,"level":"INFO","seq":2101,"msg":"job finished","id":"aade7e357ef6"}
+{"ts":1766401554,"level":"INFO","seq":2103,"msg":"job finished","id":"f8c7d046d759"}
+2025-12-22T11:05:54.031Z web-01 sshd[2088]: Accepted publickey for deploy from 10.0.0.29 port 61506 ssh2
+2025-12-22T11:06:01.237Z web-01 nginx: 10.0.0.27 GET /api/items/26 500 6821 0.238
+2025-12-22T11:06:02.009Z web-02 sshd[2089]: Accepted publickey for deploy from 10.0.0.33 port 32444 ssh2
+2025-12-22T11:06:04.027Z web-01 sshd[2089]: Accepted publickey for deploy from 10.0.2.1 port 33634 ssh2
+2025-12-22T11:06:05.599Z web-02 nginx: 10.0.2.7 GET /api/items/298 200 295 0.959
+2025-12-22T11:06:12.555Z db-01 sshd[2089]: Accepted publickey for deploy from 10.0.0.32 port 54613 ssh2
+2025-12-22T11:06:12.749Z web-02 sshd[2089]: Accepted publickey for deploy from 10.0.0.32 port 63071 ssh2
+2025-12-22T11:06:14.046Z db-01 sshd[2089]: Accepted publickey for deploy from 10.0.3.20 port 57608 ssh2
+2025-12-22T11:06:21.916Z web-01 nginx: 10.0.0.31 GET /api/items/180 500 7766 0.379
+2025-12-22T11:06:22.409Z db-01 sshd[2089]: Accepted publickey for deploy from 10.0.1.37 port 31909 ssh2
+{"ts":1766401583,"level":"WARN","seq":2137,"msg":"job finished","id":"e708a25e7991"}
+2025-12-22T11:06:25.328Z db-01 nginx: 10.0.0.10 GET /api/items/31 200 596 0.910
+2025-12-22T11:06:25.763Z db-01 sshd[2090]: Accepted publickey for deploy from 10.0.3.15 port 64654 ssh2
+2025-12-22T11:06:27.253Z web-02 nginx: 10.0.1.7 GET /api/items/265 404 5760 0.154
+{"ts":1766401588,"level":"WARN","seq":2146,"msg":"job finished","id":"7e39cbcc567e"}
+2025-12-22T11:06:28.855Z db-01 sshd[2090]: Accepted publickey for deploy from 10.0.0.26 port 34210 ssh2
+2025-12-22T11:06:29.952Z web-02 sshd[2090]: Accepted publickey for deploy from 10.0.3.9 port 32649 ssh2
+{"ts":1766401591,"level":"WARN","seq":2151,"msg":"job finished","id":"d64ad20919ea"}
+{"ts":1766401591,"level":"INFO","seq":2153,"msg":"job finished","id":"e9a5de09d767"}
+{"ts":1766401592,"level":"WARN","seq":2154,"msg":"job finished","id":"d57cfa552653"}
+2025-12-22T11:06:32.869Z db-01 sshd[2091]: Accepted publickey for deploy from 10.0.3.10 port 59360 ssh2
+2025-12-22T11:06:33.629Z web-02 nginx: 10.0.1.9 GET /api/items/78 200 423 0.673
+2025-12-22T11:06:33.330Z web-01 nginx: 10.0.0.20 GET /api/items/145 404 8943 0.160
+2025-12-22T11:06:33.212Z web-01 sshd[2091]: Accepted publickey for deploy from 10.0.1.11 port 30439 ssh2
+2025-12-22T11:06:33.679Z web-01 sshd[2091]: Accepted publickey for deploy from 10.0.1.30 port 56816 ssh2
+2025-12-22T11:06:40.205Z web-01 sshd[2091]: Accepted publickey for deploy from 10.0.3.22 port 58549 ssh2
+2025-12-22T11:06:47.897Z web-02 nginx: 10.0.2.9 GET /api/items/35 200 6948 0.282
+2025-12-22T11:06:54.289Z web-01 sshd[2091]: Accepted publickey for deploy from 10.0.2.29 port 61498 ssh2
+2025-12-22T11:06:55.460Z web-01 nginx: 10.0.0.8 GET /api/items/291 404 7095 0.256
+2025-12-22T11:06:56.442Z web-01 sshd[2092]: Accepted publickey for deploy from 10.0.1.33 port 30401 ssh2
+{"ts":1766401617,"level":"INFO","seq":2186,"msg":"job finished","id":"6473ec589334"}
+2025-12-22T11:07:04.332Z web-02 sshd[2092]: Accepted publickey for deploy from 10.0.1.19 port 60679 ssh2
+2025-12-22T11:07:05.943Z web-02 nginx: 10.0.1.12 GET /api/items/257 200 6862 0.709
+{"ts":1766401625,"level":"WARN","seq":2195,"msg":"job finished","id":"052ac0a47d20"}
+2025-12-22T11:07:06.652Z web-01 nginx: 10.0.0.6 GET /api/items/159 404 3412 0.415
+2025-12-22T11:07:08.110Z web-01 nginx: 10.0.2.25 GET /api/items/36 200 8590 0.115
+2025-12-22T11:07:15.584Z web-02 nginx: 10.0.3.23 GET /api/items/88 200 8400 0.543
+2025-12-22T11:07:16.748Z web-02 sshd[2093]: Accepted publickey for deploy from 10.0.2.32 port 32435 ssh2
+2025-12-22T11:07:17.354Z web-02 nginx: 10.0.1.4 GET /api/items/41 200 3962 0.498
+{"ts":1766401638,"level":"INFO","seq":2216,"msg":"job finished","id":"aae42c3d2dc6"}
+2025-12-22T11:07:18.068Z web-01 sshd[2093]: Accepted publickey for deploy from 10.0.2.24 port 51279 ssh2
+2025-12-22T11:07:25.498Z web-02 sshd[2093]: Accepted publickey for deploy from 10.0.0.6 port 32240 ssh2
+2025-12-22T11:07:32.456Z web-01 nginx: 10.0.2.24 GET /api/items/137 200 7753 0.181
+2025-12-22T11:07:33.731Z db-01 nginx: 10.0.1.39 GET /api/items/202 500 1157 0.191
+2025-12-22T11:07:34.342Z web-02 nginx: 10.0.0.36 GET /api/items/119 500 5315 0.013
+2025-12-22T11:07:35.511Z web-01 nginx: 10.0.2.20 GET /api/items/294 200 4983 0.208
+2025-12-22T11:07:42.364Z db-01 nginx: 10.0.3.37 GET /api/items/194 200 253 0.575
+2025-12-22T11:07:42.213Z web-02 nginx: 10.0.2.32 GET /api/items/282 500 3520 0.489
+2025-12-22T11:07:42.483Z web-01 nginx: 10.0.1.21 GET /api/items/133 200 2333 0.636
+2025-12-22T11:07:43.188Z db-01 sshd[2094]: Accepted publickey for deploy from 10.0.3.39 port 42958 ssh2
+2025-12-22T11:07:44.356Z db-01 sshd[2094]: Accepted publickey for deploy from 10.0.0.19 port 42658 ssh2
+2025-12-22T11:07:46.382Z db-01 sshd[2094]: Accepted publickey for deploy from 10.0.2.8 port 39680 ssh2
+2025-12-22T11:07:46.657Z web-02 sshd[2094]: Accepted publickey for deploy from 10.0.3.18 port 48571 ssh2
+2025-12-22T11:07:53.338Z web-01 sshd[2094]: Accepted publickey for deploy from 10.0.0.15 port 51038 ssh2
+2025-12-22T11:07:53.747Z db-01 sshd[2094]: Accepted publickey for deploy from 10.0.2.2 port 50247 ssh2
+2025-12-22T11:07:54.217Z web-02 nginx: 10.0.2.9 GET /api/items/60 200 5697 0.120
+2025-12-22T11:07:54.312Z web-02 sshd[2095]: Accepted publickey for deploy from 10.0.3.32 port 64467 ssh2
+2025-12-22T11:07:56.185Z web-02 sshd[2095]: Accepted publickey for deploy from 10.0.2.36 port 62691 ssh2
+2025-12-22T11:07:57.706Z web-01 sshd[2095]: Accepted publickey for deploy from 10.0.2.39 port 45435 ssh2
+2025-12-22T11:07:57.548Z db-01 sshd[2095]: Accepted publickey for deploy from 10.0.1.9 port 62387 ssh2
+2025-12-22T11:07:58.681Z db-01 sshd[2095]: Accepted publickey for deploy from 10.0.0.13 port 45114 ssh2
+2025-12-22T11:07:59.087Z web-02 sshd[2095]: Accepted publickey for deploy from 10.0.2.3 port 52889 ssh2
+2025-12-22T11:07:59.529Z db-01 sshd[2095]: Accepted publickey for deploy from 10.0.1.7 port 39739 ssh2
+2025-12-22T11:08:00.080Z web-02 sshd[2095]: Accepted publickey for deploy from 10.0.2.31 port 52147 ssh2
+2025-12-22T11:08:01.989Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:08:02.792Z db-01 sshd[2096]: Accepted publickey for deploy from 10.0.0.30 port 44693 ssh2
+2025-12-22T11:08:04.195Z db-01 sshd[2096]: Accepted publickey for deploy from 10.0.1.7 port 50801 ssh2
+2025-12-22T11:08:05.955Z db-01 sshd[2096]: Accepted publickey for deploy from 10.0.0.20 port 55195 ssh2
+2025-12-22T11:08:06.834Z db-01 sshd[2096]: Accepted publickey for deploy from 10.0.2.20 port 31652 ssh2
+2025-12-22T11:08:06.693Z db-01 sshd[2096]: Accepted publickey for deploy from 10.0.1.23 port 57857 ssh2
+2025-12-22T11:08:06.721Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:08:06.963Z db-01 sshd[2096]: Accepted publickey for deploy from 10.0.3.29 port 46588 ssh2
+2025-12-22T11:08:07.042Z web-02 sshd[2096]: Accepted publickey for deploy from 10.0.2.34 port 38957 ssh2
+2025-12-22T11:08:08.150Z web-01 nginx: 10.0.1.16 GET /api/items/299 200 2239 0.487
+2025-12-22T11:08:09.106Z web-02 sshd[2097]: Accepted publickey for deploy from 10.0.0.33 port 32769 ssh2
+2025-12-22T11:08:10.148Z db-01 sshd[2097]: Accepted publickey for deploy from 10.0.3.12 port 56474 ssh2
+2025-12-22T11:08:10.118Z web-02 sshd[2097]: Accepted publickey for deploy from 10.0.0.16 port 53851 ssh2
+{"ts":1766401692,"level":"INFO","seq":2316,"msg":"job finished","id":"5418179fb453"}
+2025-12-22T11:08:12.185Z web-01 sshd[2097]: Accepted publickey for deploy from 10.0.0.27 port 36067 ssh2
+{"ts":1766401693,"level":"INFO","seq":2323,"msg":"job finished","id":"8e0a24ab54de"}
+2025-12-22T11:08:20.352Z db-01 nginx: 10.0.1.3 GET /api/items/107 200 2028 0.732
+2025-12-22T11:08:21.798Z db-01 sshd[2097]: Accepted publickey for deploy from 10.0.2.34 port 39720 ssh2
+2025-12-22T11:08:28.591Z web-02 nginx: 10.0.0.32 GET /api/items/294 200 2203 0.330
+2025-12-22T11:08:35.531Z web-02 sshd[2098]: Accepted publickey for deploy from 10.0.1.36 port 63902 ssh2
+2025-12-22T11:08:36.995Z db-01 sshd[2098]: Accepted publickey for deploy from 10.0.2.20 port 35920 ssh2
+2025-12-22T11:08:37.507Z web-02 sshd[2098]: Accepted publickey for deploy from 10.0.0.26 port 41468 ssh2
+2025-12-22T11:08:39.015Z web-01 sshd[2098]: Accepted publickey for deploy from 10.0.1.37 port 33366 ssh2
+{"ts":1766401726,"level":"INFO","seq":2340,"msg":"job finished","id":"413c72c4924a"}
+2025-12-22T11:08:53.190Z web-02 sshd[2098]: Accepted publickey for deploy from 10.0.0.15 port 37495 ssh2
+{"ts":1766401734,"level":"INFO","seq":2348,"msg":"job finished","id":"cf17b97c89d1"}
+2025-12-22T11:08:55.712Z db-01 nginx: 10.0.1.7 GET /api/items/5 404 6789 0.250
+2025-12-22T11:09:02.222Z db-01 nginx: 10.0.3.22 GET /api/items/167 200 7292 0.612
+2025-12-22T11:09:02.892Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:09:02.350Z web-01 sshd[2099]: Accepted publickey for deploy from 10.0.1.33 port 59355 ssh2
+2025-12-22T11:09:02.548Z db-01 nginx: 10.0.1.20 GET /api/items/77 500 4472 0.255
+2025-12-22T11:09:04.268Z db-01 sshd[2099]: Accepted publickey for deploy from 10.0.1.19 port 58746 ssh2
+2025-12-22T11:09:04.897Z web-01 nginx: 10.0.3.9 GET /api/items/171 200 6563 0.819
+{"ts":1766401745,"level":"INFO","seq":2369,"msg":"job finished","id":"d38a6cece9d2"}
+2025-12-22T11:09:12.390Z web-02 sshd[2099]: Accepted publickey for deploy from 10.0.2.14 port 38857 ssh2
+2025-12-22T11:09:12.539Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:09:12.271Z web-01 sshd[2100]: Accepted publickey for deploy from 10.0.2.35 port 58385 ssh2
+2025-12-22T11:09:12.111Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:09:14.844Z web-02 sshd[2100]: Accepted publickey for deploy from 10.0.1.19 port 52697 ssh2
+2025-12-22T11:09:21.045Z web-01 nginx: 10.0.0.37 GET /api/items/85 500 4318 0.866
+2025-12-22T11:09:21.771Z web-02 sshd[2100]: Accepted publickey for deploy from 10.0.3.35 port 59778 ssh2
+2025-12-22T11:09:21.668Z web-02 sshd[2100]: Accepted publickey for deploy from 10.0.0.26 port 49469 ssh2
+2025-12-22T11:09:28.280Z web-02 nginx: 10.0.2.19 GET /api/items/45 200 800 0.085
+2025-12-22T11:09:29.953Z web-02 nginx: 10.0.3.22 GET /api/items/127 200 8546 0.511
+2025-12-22T11:09:29.376Z db-01 nginx: 10.0.0.16 GET /api/items/264 404 2315 0.554
+{"ts":1766401776,"level":"INFO","seq":2399,"msg":"job finished","id":"a67604b9f9a0"}
+2025-12-22T11:09:37.131Z web-02 sshd[2101]: Accepted publickey for deploy from 10.0.0.12 port 49290 ssh2
+2025-12-22T11:09:44.664Z web-01 nginx: 10.0.1.27 GET /api/items/278 200 5319 0.176
+2025-12-22T11:09:45.310Z web-02 sshd[2101]: Accepted publickey for deploy from 10.0.1.9 port 38881 ssh2
+2025-12-22T11:09:47.819Z web-01 nginx: 10.0.3.24 GET /api/items/271 200 7575 0.864
+2025-12-22T11:09:47.896Z web-02 nginx: 10.0.0.10 GET /api/items/165 404 399 0.538
+2025-12-22T11:09:47.324Z web-01 nginx: 10.0.3.17 GET /api/items/75 200 2137 0.372
+{"ts":1766401788,"level":"WARN","seq":2412,"msg":"job finished","id":"52394dd89720"}
+2025-12-22T11:09:55.728Z db-01 nginx: 10.0.0.23 GET /api/items/272 404 5924 0.760
+2025-12-22T11:09:57.820Z web-02 sshd[2102]: Accepted publickey for deploy from 10.0.1.5 port 35551 ssh2
+2025-12-22T11:10:04.041Z db-01 nginx: 10.0.3.3 GET /api/items/145 500 8929 0.181
+2025-12-22T11:10:06.696Z web-01 sshd[2102]: Accepted publickey for deploy from 10.0.1.7 port 58973 ssh2
+{"ts":1766401813,"level":"INFO","seq":2420,"msg":"job finished","id":"c766c10b7384"}
+2025-12-22T11:10:13.872Z db-01 nginx: 10.0.1.11 GET /api/items/295 404 7936 0.809
+2025-12-22T11:10:13.749Z web-02 nginx: 10.0.2.36 GET /api/items/18 200 7236 0.882
+2025-12-22T11:10:20.728Z db-01 sshd[2102]: Accepted publickey for deploy from 10.0.2.1 port 62073 ssh2
+2025-12-22T11:10:22.381Z db-01 sshd[2102]: Accepted publickey for deploy from 10.0.3.26 port 31802 ssh2
+2025-12-22T11:10:29.078Z web-01 sshd[2102]: Accepted publickey for deploy from 10.0.0.31 port 56229 ssh2
+2025-12-22T11:10:30.455Z db-01 sshd[2103]: Accepted publickey for deploy from 10.0.3.6 port 59126 ssh2
+2025-12-22T11:10:32.998Z db-01 nginx: 10.0.2.32 GET /api/items/112 404 1323 0.413
+2025-12-22T11:10:34.981Z web-01 nginx: 10.0.3.14 GET /api/items/114 200 3724 0.341
+2025-12-22T11:10:35.428Z web-02 sshd[2103]: Accepted publickey for deploy from 10.0.0.34 port 55534 ssh2
+2025-12-22T11:10:37.465Z web-02 nginx: 10.0.1.31 GET /api/items/147 404 746 0.098
+2025-12-22T11:10:39.888Z web-01 sshd[2103]: Accepted publickey for deploy from 10.0.0.32 port 45137 ssh2
+2025-12-22T11:10:40.006Z db-01 nginx: 10.0.0.22 GET /api/items/181 200 6436 0.598
+2025-12-22T11:10:40.145Z web-01 sshd[2103]: Accepted publickey for deploy from 10.0.2.20 port 31516 ssh2
+2025-12-22T11:10:42.959Z db-01 sshd[2103]: Accepted publickey for deploy from 10.0.2.15 port 36808 ssh2
+2025-12-22T11:10:42.264Z web-02 sshd[2104]: Accepted publickey for deploy from 10.0.3.35 port 46611 ssh2
+2025-12-22T11:10:44.656Z web-02 sshd[2104]: Accepted publickey for deploy from 10.0.2.36 port 34776 ssh2
+{"ts":1766401846,"level":"INFO","seq":2468,"msg":"job finished","id":"4b99f1b2ae1d"}
+2025-12-22T11:10:47.565Z db-01 sshd[2104]: Accepted publickey for deploy from 10.0.0.16 port 64675 ssh2
+2025-12-22T11:10:54.545Z db-01 sshd[2104]: Accepted publickey for deploy from 10.0.2.5 port 46696 ssh2
+2025-12-22T11:10:55.460Z web-01 sshd[2104]: Accepted publickey for deploy from 10.0.0.30 port 41706 ssh2
+{"ts":1766401862,"level":"WARN","seq":2477,"msg":"job finished","id":"8f149e89f858"}
+2025-12-22T11:11:04.549Z db-01 sshd[2104]: Accepted publickey for deploy from 10.0.0.35 port 33763 ssh2
+2025-12-22T11:11:04.866Z db-01 sshd[2104]: Accepted publickey for deploy from 10.0.3.27 port 49392 ssh2
+2025-12-22T11:11:05.135Z web-01 sshd[2105]: Accepted publickey for deploy from 10.0.0.35 port 46741 ssh2
+2025-12-22T11:11:06.866Z web-02 nginx: 10.0.0.39 GET /api/items/164 200 1077 0.431
+2025-12-22T11:11:06.954Z web-01 nginx: 10.0.3.14 GET /api/items/118 200 3861 0.223
+2025-12-22T11:11:07.956Z web-01 sshd[2105]: Accepted publickey for deploy from 10.0.2.31 port 56364 ssh2
+2025-12-22T11:11:08.548Z web-01 sshd[2105]: Accepted publickey for deploy from 10.0.3.12 port 36339 ssh2
+2025-12-22T11:11:09.873Z web-01 sshd[2105]: Accepted publickey for deploy from 10.0.1.24 port 35502 ssh2
+2025-12-22T11:11:11.702Z web-01 sshd[2105]: Accepted publickey for deploy from 10.0.3.25 port 57742 ssh2
+{"ts":1766401872,"level":"INFO","seq":2502,"msg":"job finished","id":"5f59541c45a3"}
+2025-12-22T11:11:12.961Z web-02 sshd[2105]: Accepted publickey for deploy from 10.0.3.33 port 58613 ssh2
+2025-12-22T11:11:14.066Z web-01 sshd[2106]: Accepted publickey for deploy from 10.0.2.22 port 50065 ssh2
+2025-12-22T11:11:14.001Z web-02 sshd[2106]: Accepted publickey for deploy from 10.0.3.30 port 34674 ssh2
+2025-12-22T11:11:16.538Z db-01 nginx: 10.0.1.2 GET /api/items/65 200 5727 0.414
+2025-12-22T11:11:16.954Z web-02 nginx: 10.0.1.35 GET /api/items/104 200 4179 0.956
+2025-12-22T11:11:23.624Z db-01 sshd[2106]: Accepted publickey for deploy from 10.0.2.1 port 37147 ssh2
+2025-12-22T11:11:23.364Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:11:30.850Z db-01 sshd[2106]: Accepted publickey for deploy from 10.0.0.11 port 60435 ssh2
+2025-12-22T11:11:31.294Z web-02 nginx: 10.0.3.2 GET /api/items/179 200 1197 0.771
+{"ts":1766401891,"level":"WARN","seq":2530,"msg":"job finished","id":"d658cf35a61e"}
+2025-12-22T11:11:31.898Z db-01 sshd[2107]: Accepted publickey for deploy from 10.0.3.6 port 63825 ssh2
+{"ts":1766401891,"level":"WARN","seq":2535,"msg":"job finished","id":"c569b1b0626b"}
+2025-12-22T11:11:33.180Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:11:33.880Z web-01 sshd[2107]: Accepted publickey for deploy from 10.0.2.26 port 52661 ssh2
+2025-12-22T11:11:34.718Z web-02 nginx: 10.0.3.13 GET /api/items/267 200 3407 0.337
+2025-12-22T11:11:35.042Z web-02 nginx: 10.0.1.20 GET /api/items/199 500 3852 0.408
+2025-12-22T11:11:37.318Z db-01 sshd[2107]: Accepted publickey for deploy from 10.0.0.7 port 38081 ssh2
+{"ts":1766401898,"level":"INFO","seq":2548,"msg":"job finished","id":"200bb8d58e11"}
+2025-12-22T11:11:40.244Z web-02 nginx: 10.0.3.26 GET /api/items/177 200 5652 0.632
+2025-12-22T11:11:40.876Z web-02 sshd[2108]: Accepted publickey for deploy from 10.0.3.4 port 44283 ssh2
+2025-12-22T11:11:42.751Z db-01 sshd[2108]: Accepted publickey for deploy from 10.0.2.1 port 38303 ssh2
+2025-12-22T11:11:42.164Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:11:42.838Z web-01 nginx: 10.0.2.25 GET /api/items/248 200 4349 0.686
+2025-12-22T11:11:43.331Z web-01 sshd[2108]: Accepted publickey for deploy from 10.0.2.21 port 31255 ssh2
+2025-12-22T11:11:45.665Z web-01 nginx: 10.0.3.1 GET /api/items/42 404 7581 0.657
+2025-12-22T11:11:46.120Z web-01 sshd[2108]: Accepted publickey for deploy from 10.0.3.36 port 50929 ssh2
+2025-12-22T11:11:46.070Z db-01 nginx: 10.0.3.34 GET /api/items/9 200 4961 0.076
+2025-12-22T11:11:46.577Z web-02 sshd[2108]: Accepted publickey for deploy from 10.0.0.13 port 48236 ssh2
+2025-12-22T11:11:46.239Z web-02 sshd[2109]: Accepted publickey for deploy from 10.0.0.27 port 55016 ssh2
+2025-12-22T11:11:47.139Z web-02 sshd[2109]: Accepted publickey for deploy from 10.0.1.11 port 39834 ssh2
+2025-12-22T11:11:54.547Z web-01 nginx: 10.0.1.32 GET /api/items/106 200 3118 0.147
+2025-12-22T11:11:54.224Z web-01 sshd[2109]: Accepted publickey for deploy from 10.0.2.6 port 64717 ssh2
+2025-12-22T11:11:54.791Z web-02 nginx: 10.0.0.7 GET /api/items/124 500 6988 0.530
+{"ts":1766401915,"level":"INFO","seq":2583,"msg":"job finished","id":"ae7ac5020602"}
+2025-12-22T11:11:57.168Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+{"ts":1766401918,"level":"INFO","seq":2588,"msg":"job finished","id":"c9467d43f50d"}
+2025-12-22T11:11:59.819Z db-01 nginx: 10.0.2.28 GET /api/items/136 404 795 0.447
+2025-12-22T11:12:00.854Z web-02 nginx: 10.0.1.35 GET /api/items/153 200 8108 0.484
+2025-12-22T11:12:00.512Z web-02 sshd[2110]: Accepted publickey for deploy from 10.0.2.31 port 64741 ssh2
+2025-12-22T11:12:01.641Z db-01 nginx: 10.0.3.2 GET /api/items/45 200 4698 0.150
+2025-12-22T11:12:02.815Z web-01 nginx: 10.0.3.39 GET /api/items/77 200 3467 0.906
+2025-12-22T11:12:02.449Z db-01 sshd[2110]: Accepted publickey for deploy from 10.0.1.37 port 64036 ssh2
+2025-12-22T11:12:02.547Z db-01 sshd[2110]: Accepted publickey for deploy from 10.0.0.10 port 34367 ssh2
+2025-12-22T11:12:09.384Z db-01 sshd[2110]: Accepted publickey for deploy from 10.0.3.19 port 54171 ssh2
+2025-12-22T11:12:09.496Z web-02 nginx: 10.0.1.15 GET /api/items/92 404 1983 0.947
+2025-12-22T11:12:10.120Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+{"ts":1766401931,"level":"WARN","seq":2619,"msg":"job finished","id":"da1841ffa7d2"}
+2025-12-22T11:12:11.587Z web-02 sshd[2111]: Accepted publickey for deploy from 10.0.1.13 port 39885 ssh2
+2025-12-22T11:12:11.407Z web-02 sshd[2111]: Accepted publickey for deploy from 10.0.0.7 port 45366 ssh2
+{"ts":1766401933,"level":"WARN","seq":2630,"msg":"job finished","id":"a2f5df302f94"}
+2025-12-22T11:12:13.481Z web-01 nginx: 10.0.3.9 GET /api/items/73 200 8896 0.345
+{"ts":1766401934,"level":"WARN","seq":2633,"msg":"job finished","id":"27f9732f2ebf"}
+2025-12-22T11:12:15.171Z web-01 sshd[2111]: Accepted publickey for deploy from 10.0.1.29 port 50578 ssh2
+2025-12-22T11:12:16.156Z web-02 nginx: 10.0.1.12 GET /api/items/207 200 8005 0.095
+2025-12-22T11:12:16.758Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:12:16.790Z web-02 sshd[2112]: Accepted publickey for deploy from 10.0.0.5 port 64136 ssh2
+2025-12-22T11:12:17.128Z db-01 nginx: 10.0.0.34 GET /api/items/261 200 7852 0.580
+2025-12-22T11:12:18.123Z web-02 sshd[2112]: Accepted publickey for deploy from 10.0.2.6 port 36955 ssh2
+2025-12-22T11:12:19.885Z web-02 sshd[2112]: Accepted publickey for deploy from 10.0.0.22 port 38152 ssh2
+2025-12-22T11:12:26.500Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:12:26.137Z db-01 nginx: 10.0.0.40 GET /api/items/6 200 1356 0.973
+2025-12-22T11:12:27.811Z web-02 sshd[2112]: Accepted publickey for deploy from 10.0.0.7 port 45665 ssh2
+2025-12-22T11:12:29.431Z db-01 sshd[2112]: Accepted publickey for deploy from 10.0.1.40 port 63896 ssh2
+2025-12-22T11:12:29.081Z db-01 sshd[2112]: Accepted publickey for deploy from 10.0.1.4 port 37001 ssh2
+2025-12-22T11:12:30.408Z web-02 nginx: 10.0.3.35 GET /api/items/244 200 3999 0.070
+2025-12-22T11:12:31.591Z web-02 sshd[2113]: Accepted publickey for deploy from 10.0.3.30 port 57712 ssh2
+2025-12-22T11:12:31.484Z web-01 nginx: 10.0.2.38 GET /api/items/77 200 8406 0.261
+{"ts":1766401953,"level":"WARN","seq":2668,"msg":"job finished","id":"8292217979de"}
+2025-12-22T11:12:33.364Z web-02 sshd[2113]: Accepted publickey for deploy from 10.0.3.16 port 46622 ssh2
+{"ts":1766401953,"level":"INFO","seq":2673,"msg":"job finished","id":"db3606ad5b25"}
+2025-12-22T11:12:40.699Z web-02 sshd[2113]: Accepted publickey for deploy from 10.0.3.17 port 40498 ssh2
+2025-12-22T11:12:41.599Z web-01 sshd[2113]: Accepted publickey for deploy from 10.0.0.30 port 37670 ssh2
+{"ts":1766401961,"level":"WARN","seq":2682,"msg":"job finished","id":"048d780812a4"}
+2025-12-22T11:12:43.959Z web-02 sshd[2114]: Accepted publickey for deploy from 10.0.3.4 port 55764 ssh2
+2025-12-22T11:12:43.638Z web-01 sshd[2114]: Accepted publickey for deploy from 10.0.1.6 port 63372 ssh2
+2025-12-22T11:12:45.089Z web-02 sshd[2114]: Accepted publickey for deploy from 10.0.1.11 port 32008 ssh2
+2025-12-22T11:12:46.392Z web-02 nginx: 10.0.0.3 GET /api/items/267 200 2494 0.044
+2025-12-22T11:12:46.723Z db-01 nginx: 10.0.1.13 GET /api/items/45 200 7683 0.960
+2025-12-22T11:12:47.721Z web-02 nginx: 10.0.1.38 GET /api/items/4 200 1132 0.936
+{"ts":1766401969,"level":"INFO","seq":2704,"msg":"job finished","id":"54fac0cc7271"}
+2025-12-22T11:12:49.786Z web-01 nginx: 10.0.1.10 GET /api/items/39 500 8985 0.379
+2025-12-22T11:12:50.806Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:12:57.678Z web-02 sshd[2115]: Accepted publickey for deploy from 10.0.2.17 port 44550 ssh2
+{"ts":1766401978,"level":"INFO","seq":2717,"msg":"job finished","id":"7be64be0a388"}
+2025-12-22T11:12:59.994Z web-01 sshd[2115]: Accepted publickey for deploy from 10.0.2.31 port 47506 ssh2
+2025-12-22T11:13:06.152Z web-02 sshd[2115]: Accepted publickey for deploy from 10.0.0.32 port 33150 ssh2
+2025-12-22T11:13:13.597Z web-01 sshd[2115]: Accepted publickey for deploy from 10.0.1.34 port 34811 ssh2
+2025-12-22T11:13:20.872Z web-01 sshd[2115]: Accepted publickey for deploy from 10.0.2.19 port 63497 ssh2
+2025-12-22T11:13:27.671Z web-01 sshd[2115]: Accepted publickey for deploy from 10.0.3.36 port 53038 ssh2
+2025-12-22T11:13:28.162Z web-02 sshd[2115]: Accepted publickey for deploy from 10.0.0.24 port 45871 ssh2
+{"ts":1766402009,"level":"WARN","seq":2741,"msg":"job finished","id":"d5904b7cd1f8"}
+2025-12-22T11:13:31.370Z db-01 sshd[2116]: Accepted publickey for deploy from 10.0.3.24 port 35047 ssh2
+2025-12-22T11:13:33.054Z web-02 sshd[2116]: Accepted publickey for deploy from 10.0.3.5 port 34746 ssh2
+2025-12-22T11:13:40.861Z web-01 nginx: 10.0.3.17 GET /api/items/32 200 460 0.937
+2025-12-22T11:13:47.101Z web-02 sshd[2116]: Accepted publickey for deploy from 10.0.1.7 port 49046 ssh2
+2025-12-22T11:13:47.977Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:13:47.435Z web-02 sshd[2116]: Accepted publickey for deploy from 10.0.1.25 port 54229 ssh2
+{"ts":1766402029,"level":"INFO","seq":2757,"msg":"job finished","id":"13697e000ac9"}
+2025-12-22T11:13:49.590Z db-01 nginx: 10.0.0.13 GET /api/items/107 200 5307 0.561
+2025-12-22T11:13:56.970Z web-02 sshd[2116]: Accepted publickey for deploy from 10.0.2.9 port 42313 ssh2
+{"ts":1766402038,"level":"WARN","seq":2766,"msg":"job finished","id":"be27dbdcd096"}
+2025-12-22T11:13:58.063Z web-02 sshd[2117]: Accepted publickey for deploy from 10.0.0.4 port 51477 ssh2
+2025-12-22T11:14:05.397Z web-02 nginx: 10.0.1.23 GET /api/items/36 500 3540 0.630
+{"ts":1766402046,"level":"INFO","seq":2774,"msg":"job finished","id":"257434b20ede"}
+2025-12-22T11:14:08.060Z web-02 nginx: 10.0.3.3 GET /api/items/71 200 2483 0.855
+2025-12-22T11:14:10.729Z web-02 sshd[2117]: Accepted publickey for deploy from 10.0.3.28 port 51419 ssh2
+2025-12-22T11:14:11.799Z db-01 sshd[2117]: Accepted publickey for deploy from 10.0.1.9 port 53023 ssh2
+2025-12-22T11:14:11.949Z web-02 sshd[2117]: Accepted publickey for deploy from 10.0.2.12 port 58373 ssh2
+2025-12-22T11:14:11.917Z db-01 nginx: 10.0.0.18 GET /api/items/252 404 5500 0.292
+2025-12-22T11:14:12.087Z web-02 nginx: 10.0.3.27 GET /api/items/58 404 2493 0.349
+{"ts":1766402054,"level":"INFO","seq":2793,"msg":"job finished","id":"2ed4d59cc071"}
+2025-12-22T11:14:15.829Z web-01 nginx: 10.0.2.6 GET /api/items/253 404 7314 0.740
+{"ts":1766402056,"level":"INFO","seq":2799,"msg":"job finished","id":"c624664cdd18"}
+2025-12-22T11:14:16.214Z web-01 sshd[2118]: Accepted publickey for deploy from 10.0.2.2 port 34228 ssh2
+2025-12-22T11:14:23.858Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:14:23.630Z web-02 sshd[2118]: Accepted publickey for deploy from 10.0.2.19 port 50547 ssh2
+2025-12-22T11:14:24.505Z web-02 sshd[2118]: Accepted publickey for deploy from 10.0.1.36 port 43263 ssh2
+{"ts":1766402064,"level":"INFO","seq":2811,"msg":"job finished","id":"1306d4ab4b77"}
+2025-12-22T11:14:24.081Z web-01 nginx: 10.0.2.4 GET /api/items/250 500 3418 0.376
+2025-12-22T11:14:26.222Z db-01 sshd[2119]: Accepted publickey for deploy from 10.0.0.15 port 39065 ssh2
+2025-12-22T11:14:26.115Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+{"ts":1766402067,"level":"INFO","seq":2820,"msg":"job finished","id":"e20662e5c9c7"}
+2025-12-22T11:14:34.952Z db-01 sshd[2119]: Accepted publickey for deploy from 10.0.1.25 port 33538 ssh2
+2025-12-22T11:14:36.578Z db-01 nginx: 10.0.1.11 GET /api/items/9 404 447 0.833
+2025-12-22T11:14:36.180Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+{"ts":1766402077,"level":"INFO","seq":2830,"msg":"job finished","id":"1f3d377ee75f"}
+2025-12-22T11:14:38.043Z db-01 nginx: 10.0.3.15 GET /api/items/234 200 6485 0.690
+2025-12-22T11:14:40.699Z web-01 nginx: 10.0.2.30 GET /api/items/204 200 8289 0.825
+2025-12-22T11:14:42.972Z web-01 sshd[2120]: Accepted publickey for deploy from 10.0.0.8 port 52164 ssh2
+2025-12-22T11:14:44.298Z web-02 nginx: 10.0.3.26 GET /api/items/277 500 3636 0.032
+2025-12-22T11:14:44.862Z web-01 sshd[2120]: Accepted publickey for deploy from 10.0.0.34 port 35777 ssh2
+2025-12-22T11:14:44.808Z db-01 sshd[2120]: Accepted publickey for deploy from 10.0.2.27 port 31687 ssh2
+{"ts":1766402086,"level":"INFO","seq":2842,"msg":"job finished","id":"2f16696c9fe6"}
+2025-12-22T11:14:53.556Z web-02 nginx: 10.0.3.6 GET /api/items/181 200 1689 0.610
+2025-12-22T11:14:55.491Z web-01 sshd[2120]: Accepted publickey for deploy from 10.0.3.13 port 60757 ssh2
+2025-12-22T11:14:55.424Z web-02 sshd[2120]: Accepted publickey for deploy from 10.0.1.29 port 62621 ssh2
+2025-12-22T11:14:56.445Z db-01 sshd[2121]: Accepted publickey for deploy from 10.0.1.31 port 60831 ssh2
+2025-12-22T11:14:57.294Z db-01 nginx: 10.0.1.23 GET /api/items/148 200 3476 0.930
+2025-12-22T11:14:57.147Z web-01 sshd[2121]: Accepted publickey for deploy from 10.0.0.34 port 47800 ssh2
+2025-12-22T11:14:59.926Z web-02 sshd[2121]: Accepted publickey for deploy from 10.0.2.13 port 45284 ssh2
+2025-12-22T11:15:01.090Z db-01 sshd[2121]: Accepted publickey for deploy from 10.0.0.39 port 59186 ssh2
+{"ts":1766402102,"level":"INFO","seq":2860,"msg":"job finished","id":"879c10032bdd"}
+2025-12-22T11:15:03.573Z db-01 sshd[2121]: Accepted publickey for deploy from 10.0.3.33 port 31383 ssh2
+2025-12-22T11:15:05.485Z web-01 sshd[2121]: Accepted publickey for deploy from 10.0.3.17 port 64767 ssh2
+2025-12-22T11:15:12.320Z db-01 sshd[2121]: Accepted publickey for deploy from 10.0.1.1 port 54035 ssh2
+{"ts":1766402114,"level":"INFO","seq":2867,"msg":"job finished","id":"318d2951d840"}
+2025-12-22T11:15:15.321Z web-01 nginx: 10.0.1.23 GET /api/items/259 404 2217 0.346
+2025-12-22T11:15:22.506Z web-01 sshd[2122]: Accepted publickey for deploy from 10.0.0.11 port 45394 ssh2
+2025-12-22T11:15:24.225Z db-01 sshd[2122]: Accepted publickey for deploy from 10.0.2.8 port 42849 ssh2
+2025-12-22T11:15:25.958Z web-02 sshd[2122]: Accepted publickey for deploy from 10.0.2.37 port 35730 ssh2
+2025-12-22T11:15:26.606Z db-01 nginx: 10.0.1.26 GET /api/items/300 200 2386 0.225
+2025-12-22T11:15:26.336Z web-01 nginx: 10.0.2.6 GET /api/items/245 500 7902 0.558
+2025-12-22T11:15:26.211Z web-01 sshd[2122]: Accepted publickey for deploy from 10.0.2.32 port 45178 ssh2
+2025-12-22T11:15:27.273Z db-01 nginx: 10.0.0.18 GET /api/items/5 200 8591 0.961
+2025-12-22T11:15:28.174Z web-02 nginx: 10.0.3.5 GET /api/items/67 200 4416 0.711
+2025-12-22T11:15:29.032Z db-01 sshd[2123]: Accepted publickey for deploy from 10.0.2.16 port 42779 ssh2
+{"ts":1766402130,"level":"WARN","seq":2890,"msg":"job finished","id":"7fb19e2fa6fa"}
+2025-12-22T11:15:32.866Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:15:39.007Z web-02 nginx: 10.0.1.34 GET /api/items/152 404 3460 0.350
+2025-12-22T11:15:39.033Z web-02 sshd[2123]: Accepted publickey for deploy from 10.0.3.10 port 56955 ssh2
+2025-12-22T11:15:39.542Z web-02 nginx: 10.0.3.24 GET /api/items/279 200 265 0.110
+2025-12-22T11:15:39.572Z db-01 sshd[2123]: Accepted publickey for deploy from 10.0.0.16 port 42568 ssh2
+{"ts":1766402146,"level":"INFO","seq":2905,"msg":"job finished","id":"db22b0ce28f3"}
+2025-12-22T11:15:47.576Z web-01 sshd[2124]: Accepted publickey for deploy from 10.0.2.29 port 38826 ssh2
+{"ts":1766402147,"level":"INFO","seq":2909,"msg":"job finished","id":"aacb73286661"}
+{"ts":1766402147,"level":"WARN","seq":2912,"msg":"job finished","id":"8ac2c084e276"}
+2025-12-22T11:15:49.999Z db-01 nginx: 10.0.3.33 GET /api/items/133 200 5168 0.657
+2025-12-22T11:15:50.612Z web-02 sshd[2124]: Accepted publickey for deploy from 10.0.0.19 port 53355 ssh2
+2025-12-22T11:15:57.622Z web-02 sshd[2124]: Accepted publickey for deploy from 10.0.2.37 port 51375 ssh2
+2025-12-22T11:15:58.289Z web-02 nginx: 10.0.3.19 GET /api/items/95 200 8926 0.849
+2025-12-22T11:15:58.327Z web-02 nginx: 10.0.0.35 GET /api/items/156 404 1179 0.844
+2025-12-22T11:15:58.698Z web-01 nginx: 10.0.3.37 GET /api/items/64 500 5501 0.923
+2025-12-22T11:15:58.823Z web-02 nginx: 10.0.0.39 GET /api/items/122 500 5002 0.110
+2025-12-22T11:15:59.226Z web-01 sshd[2125]: Accepted publickey for deploy from 10.0.0.24 port 33069 ssh2
+2025-12-22T11:16:01.688Z web-02 sshd[2125]: Accepted publickey for deploy from 10.0.1.19 port 45168 ssh2
+2025-12-22T11:16:02.176Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:16:03.545Z web-02 nginx: 10.0.3.36 GET /api/items/143 200 8548 0.805
+2025-12-22T11:16:04.541Z db-01 sshd[2125]: Accepted publickey for deploy from 10.0.1.14 port 34031 ssh2
+{"ts":1766402165,"level":"INFO","seq":2934,"msg":"job finished","id":"4252be863dd9"}
+2025-12-22T11:16:06.983Z web-02 sshd[2125]: Accepted publickey for deploy from 10.0.1.32 port 60396 ssh2
+2025-12-22T11:16:06.788Z db-01 sshd[2125]: Accepted publickey for deploy from 10.0.2.11 port 49166 ssh2
+{"ts":1766402167,"level":"WARN","seq":2941,"msg":"job finished","id":"59aa7047c0a6"}
+2025-12-22T11:16:08.938Z db-01 nginx: 10.0.3.26 GET /api/items/185 200 6139 0.140
+2025-12-22T11:16:08.504Z web-01 sshd[2126]: Accepted publickey for deploy from 10.0.1.31 port 56938 ssh2
+2025-12-22T11:16:08.283Z web-01 sshd[2126]: Accepted publickey for deploy from 10.0.0.21 port 43726 ssh2
+{"ts":1766402175,"level":"INFO","seq":2952,"msg":"job finished","id":"3aca8c643983"}
+2025-12-22T11:16:15.633Z db-01 sshd[2126]: Accepted publickey for deploy from 10.0.3.10 port 35099 ssh2
+2025-12-22T11:16:15.040Z db-01 sshd[2126]: Accepted publickey for deploy from 10.0.1.5 port 35316 ssh2
+{"ts":1766402175,"level":"INFO","seq":2957,"msg":"job finished","id":"aa5428d108f7"}
+2025-12-22T11:16:15.865Z web-01 sshd[2126]: Accepted publickey for deploy from 10.0.2.7 port 48803 ssh2
+2025-12-22T11:16:16.754Z web-01 sshd[2127]: Accepted publickey for deploy from 10.0.1.33 port 54690 ssh2
+{"ts":1766402177,"level":"INFO","seq":2961,"msg":"job finished","id":"776a976d91b2"}
+2025-12-22T11:16:24.259Z web-01 sshd[2127]: Accepted publickey for deploy from 10.0.0.13 port 61092 ssh2
+2025-12-22T11:16:31.858Z db-01 nginx: 10.0.0.11 GET /api/items/185 500 2206 0.651
+2025-12-22T11:16:38.192Z db-01 nginx: 10.0.3.3 GET /api/items/255 404 3491 0.335
+2025-12-22T11:16:39.906Z db-01 sshd[2127]: Accepted publickey for deploy from 10.0.2.14 port 59912 ssh2
+2025-12-22T11:16:39.799Z web-02 sshd[2127]: Accepted publickey for deploy from 10.0.1.7 port 59652 ssh2
+2025-12-22T11:16:39.031Z db-01 nginx: 10.0.2.8 GET /api/items/94 404 5072 0.663
+{"ts":1766402201,"level":"INFO","seq":2980,"msg":"job finished","id":"eea1308f1c89"}
+2025-12-22T11:16:41.786Z web-02 nginx: 10.0.2.32 GET /api/items/206 200 4978 0.775
+2025-12-22T11:16:41.428Z db-01 nginx: 10.0.0.19 GET /api/items/43 200 8440 0.592
+2025-12-22T11:16:41.224Z web-02 nginx: 10.0.1.12 GET /api/items/74 200 3060 0.953
+2025-12-22T11:16:42.118Z web-01 sshd[2128]: Accepted publickey for deploy from 10.0.0.2 port 42238 ssh2
+2025-12-22T11:16:42.245Z web-01 nginx: 10.0.2.34 GET /api/items/267 200 3229 0.677
+2025-12-22T11:16:43.816Z web-01 sshd[2128]: Accepted publickey for deploy from 10.0.3.24 port 41809 ssh2
+2025-12-22T11:16:43.114Z web-01 nginx: 10.0.0.26 GET /api/items/277 500 5954 0.933
+2025-12-22T11:16:44.306Z db-01 nginx: 10.0.2.28 GET /api/items/283 404 1003 0.564
+2025-12-22T11:16:44.837Z db-01 sshd[2128]: Accepted publickey for deploy from 10.0.0.26 port 48338 ssh2
+2025-12-22T11:16:45.631Z web-01 sshd[2129]: Accepted publickey for deploy from 10.0.1.16 port 31045 ssh2
+2025-12-22T11:16:47.951Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+{"ts":1766402207,"level":"INFO","seq":3004,"msg":"job finished","id":"9aebf0deb637"}
+2025-12-22T11:16:48.152Z web-01 sshd[2129]: Accepted publickey for deploy from 10.0.2.21 port 35460 ssh2
+2025-12-22T11:16:48.581Z web-02 nginx: 10.0.3.12 GET /api/items/111 200 3145 0.820
+{"ts":1766402215,"level":"INFO","seq":3013,"msg":"job finished","id":"479b91ee1610"}
+2025-12-22T11:16:55.726Z db-01 sshd[2129]: Accepted publickey for deploy from 10.0.3.37 port 59389 ssh2
+2025-12-22T11:16:56.848Z web-01 sshd[2129]: Accepted publickey for deploy from 10.0.2.14 port 56293 ssh2
+2025-12-22T11:17:03.365Z web-02 sshd[2129]: Accepted publickey for deploy from 10.0.1.34 port 64648 ssh2
+2025-12-22T11:17:03.780Z web-02 sshd[2130]: Accepted publickey for deploy from 10.0.3.22 port 52258 ssh2
+2025-12-22T11:17:10.470Z db-01 nginx: 10.0.1.38 GET /api/items/32 200 3049 0.927
+{"ts":1766402231,"level":"WARN","seq":3028,"msg":"job finished","id":"974d3a72d5cb"}
+2025-12-22T11:17:11.732Z db-01 nginx: 10.0.0.35 GET /api/items/54 404 6993 0.333
+2025-12-22T11:17:18.197Z web-02 sshd[2130]: Accepted publickey for deploy from 10.0.3.22 port 41875 ssh2
+2025-12-22T11:17:18.428Z web-01 sshd[2130]: Accepted publickey for deploy from 10.0.3.8 port 30848 ssh2
+2025-12-22T11:17:25.507Z web-01 sshd[2130]: Accepted publickey for deploy from 10.0.3.36 port 36881 ssh2
+2025-12-22T11:17:32.897Z web-01 nginx: 10.0.1.40 GET /api/items/224 200 4564 0.477
+2025-12-22T11:17:32.613Z web-02 nginx: 10.0.2.22 GET /api/items/10 200 1530 0.310
+2025-12-22T11:17:33.779Z web-02 sshd[2131]: Accepted publickey for deploy from 10.0.1.4 port 57610 ssh2
+2025-12-22T11:17:33.752Z db-01 sshd[2131]: Accepted publickey for deploy from 10.0.1.27 port 38547 ssh2
+2025-12-22T11:17:33.984Z web-01 sshd[2131]: Accepted publickey for deploy from 10.0.3.2 port 59371 ssh2
+2025-12-22T11:17:33.609Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:17:33.905Z web-02 sshd[2131]: Accepted publickey for deploy from 10.0.0.4 port 36954 ssh2
+2025-12-22T11:17:33.982Z web-01 sshd[2131]: Accepted publickey for deploy from 10.0.0.17 port 62347 ssh2
+2025-12-22T11:17:34.550Z db-01 sshd[2131]: Accepted publickey for deploy from 10.0.2.5 port 33960 ssh2
+2025-12-22T11:17:41.155Z web-01 nginx: 10.0.2.15 GET /api/items/290 200 7486 0.469
+2025-12-22T11:17:41.897Z web-02 sshd[2131]: Accepted publickey for deploy from 10.0.2.22 port 58619 ssh2
+2025-12-22T11:17:42.344Z web-01 nginx: 10.0.1.23 GET /api/items/199 200 3618 0.201
+2025-12-22T11:17:42.064Z db-01 nginx: 10.0.2.30 GET /api/items/165 200 8111 0.912
+2025-12-22T11:17:43.532Z web-02 nginx: 10.0.1.34 GET /api/items/53 200 1613 0.397
+2025-12-22T11:17:44.567Z web-02 sshd[2132]: Accepted publickey for deploy from 10.0.0.16 port 64282 ssh2
+2025-12-22T11:17:44.498Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:17:45.236Z db-01 sshd[2132]: Accepted publickey for deploy from 10.0.2.35 port 39403 ssh2
+2025-12-22T11:17:52.274Z web-02 sshd[2132]: Accepted publickey for deploy from 10.0.0.21 port 55614 ssh2
+2025-12-22T11:17:52.552Z db-01 nginx: 10.0.0.21 GET /api/items/291 200 5694 0.572
+2025-12-22T11:17:59.167Z db-01 sshd[2132]: Accepted publickey for deploy from 10.0.0.24 port 61715 ssh2
+2025-12-22T11:18:00.631Z db-01 nginx: 10.0.3.26 GET /api/items/242 200 5711 0.978
+2025-12-22T11:18:02.273Z web-02 nginx: 10.0.3.2 GET /api/items/293 200 4858 0.980
+2025-12-22T11:18:04.704Z web-02 sshd[2133]: Accepted publickey for deploy from 10.0.0.16 port 39710 ssh2
+2025-12-22T11:18:04.330Z db-01 sshd[2133]: Accepted publickey for deploy from 10.0.2.37 port 50920 ssh2
+2025-12-22T11:18:06.672Z db-01 nginx: 10.0.0.27 GET /api/items/248 500 5176 0.937
+2025-12-22T11:18:07.844Z web-01 sshd[2133]: Accepted publickey for deploy from 10.0.0.32 port 59234 ssh2
+2025-12-22T11:18:09.235Z web-02 nginx: 10.0.2.8 GET /api/items/110 200 982 0.294
+2025-12-22T11:18:10.046Z web-02 sshd[2133]: Accepted publickey for deploy from 10.0.0.37 port 40326 ssh2
+2025-12-22T11:18:11.515Z web-02 sshd[2133]: Accepted publickey for deploy from 10.0.3.11 port 48605 ssh2
+2025-12-22T11:18:13.446Z web-02 nginx: 10.0.0.8 GET /api/items/248 200 2415 0.432
+2025-12-22T11:18:14.716Z db-01 nginx: 10.0.0.27 GET /api/items/68 404 2572 0.884
+{"ts":1766402295,"level":"WARN","seq":3115,"msg":"job finished","id":"1b8805db160b"}
+2025-12-22T11:18:22.002Z web-02 nginx: 10.0.2.21 GET /api/items/48 500 4930 0.366
+{"ts":1766402303,"level":"INFO","seq":3120,"msg":"job finished","id":"b753ff17abdb"}
+2025-12-22T11:18:24.226Z web-01 sshd[2134]: Accepted publickey for deploy from 10.0.1.31 port 56245 ssh2
+2025-12-22T11:18:25.721Z web-01 nginx: 10.0.2.24 GET /api/items/273 404 3046 0.007
+2025-12-22T11:18:27.038Z web-02 sshd[2134]: Accepted publickey for deploy from 10.0.0.10 port 59958 ssh2
+2025-12-22T11:18:28.499Z web-01 nginx: 10.0.0.22 GET /api/items/80 500 7917 0.754
+2025-12-22T11:18:28.496Z db-01 sshd[2135]: Accepted publickey for deploy from 10.0.3.37 port 61361 ssh2
+2025-12-22T11:18:29.920Z db-01 sshd[2135]: Accepted publickey for deploy from 10.0.3.1 port 37020 ssh2
+{"ts":1766402310,"level":"INFO","seq":3141,"msg":"job finished","id":"e42aed0cbe33"}
+2025-12-22T11:18:32.771Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:18:33.621Z web-02 sshd[2135]: Accepted publickey for deploy from 10.0.1.14 port 60303 ssh2
+2025-12-22T11:18:35.498Z db-01 nginx: 10.0.3.28 GET /api/items/122 200 3994 0.771
+2025-12-22T11:18:36.857Z web-02 sshd[2135]: Accepted publickey for deploy from 10.0.1.24 port 36879 ssh2
+2025-12-22T11:18:37.077Z db-01 sshd[2135]: Accepted publickey for deploy from 10.0.0.34 port 44633 ssh2
+2025-12-22T11:18:44.457Z db-01 sshd[2135]: Accepted publickey for deploy from 10.0.3.25 port 46042 ssh2
+2025-12-22T11:18:45.421Z web-01 sshd[2136]: Accepted publickey for deploy from 10.0.2.10 port 33973 ssh2
+2025-12-22T11:18:45.895Z web-02 nginx: 10.0.2.9 GET /api/items/256 200 4197 0.124
+2025-12-22T11:18:47.775Z web-02 nginx: 10.0.1.1 GET /api/items/295 200 3115 0.048
+2025-12-22T11:18:47.767Z db-01 nginx: 10.0.2.13 GET /api/items/193 200 608 0.586
+2025-12-22T11:18:47.539Z web-02 nginx: 10.0.3.1 GET /api/items/294 404 5862 0.907
+2025-12-22T11:18:48.587Z web-01 sshd[2136]: Accepted publickey for deploy from 10.0.1.27 port 61472 ssh2
+2025-12-22T11:18:48.813Z web-01 sshd[2136]: Accepted publickey for deploy from 10.0.0.3 port 49866 ssh2
+2025-12-22T11:18:49.295Z web-01 nginx: 10.0.1.29 GET /api/items/191 200 5276 0.354
+2025-12-22T11:18:56.510Z db-01 sshd[2136]: Accepted publickey for deploy from 10.0.3.38 port 36879 ssh2
+2025-12-22T11:18:56.280Z web-01 sshd[2137]: Accepted publickey for deploy from 10.0.2.5 port 36449 ssh2
+2025-12-22T11:18:56.890Z web-02 sshd[2137]: Accepted publickey for deploy from 10.0.0.6 port 32267 ssh2
+2025-12-22T11:19:03.950Z web-02 nginx: 10.0.3.26 GET /api/items/208 500 8856 0.964
+2025-12-22T11:19:04.084Z web-02 sshd[2137]: Accepted publickey for deploy from 10.0.3.14 port 42309 ssh2
+2025-12-22T11:19:11.610Z web-01 sshd[2137]: Accepted publickey for deploy from 10.0.0.38 port 37572 ssh2
+2025-12-22T11:19:13.494Z web-01 nginx: 10.0.1.15 GET /api/items/287 200 5469 0.956
+{"ts":1766402354,"level":"INFO","seq":3206,"msg":"job finished","id":"64f3c7d9f3cc"}
+2025-12-22T11:19:16.499Z db-01 nginx: 10.0.2.34 GET /api/items/27 200 8511 0.398
+2025-12-22T11:19:23.256Z web-02 nginx: 10.0.2.32 GET /api/items/26 200 8175 0.870
+2025-12-22T11:19:23.769Z web-02 sshd[2138]: Accepted publickey for deploy from 10.0.0.31 port 56966 ssh2
+2025-12-22T11:19:23.892Z db-01 sshd[2138]: Accepted publickey for deploy from 10.0.0.29 port 36660 ssh2
+2025-12-22T11:19:30.686Z db-01 sshd[2138]: Accepted publickey for deploy from 10.0.0.35 port 31052 ssh2
+2025-12-22T11:19:30.875Z web-01 sshd[2138]: Accepted publickey for deploy from 10.0.1.6 port 37556 ssh2
+2025-12-22T11:19:37.341Z web-01 nginx: 10.0.0.5 GET /api/items/196 200 553 0.100
+2025-12-22T11:19:37.012Z db-01 sshd[2138]: Accepted publickey for deploy from 10.0.3.33 port 46613 ssh2
+{"ts":1766402378,"level":"INFO","seq":3227,"msg":"job finished","id":"76a9ffb3522f"}
+2025-12-22T11:19:38.073Z web-01 nginx: 10.0.2.40 GET /api/items/72 404 2503 0.600
+{"ts":1766402380,"level":"INFO","seq":3229,"msg":"job finished","id":"0cec613a2307"}
+2025-12-22T11:19:41.143Z web-01 sshd[2139]: Accepted publickey for deploy from 10.0.1.33 port 50256 ssh2
+2025-12-22T11:19:41.444Z db-01 nginx: 10.0.1.6 GET /api/items/54 200 4736 0.291
+{"ts":1766402381,"level":"WARN","seq":3237,"msg":"job finished","id":"afff1337c8b0"}
+2025-12-22T11:19:41.329Z db-01 sshd[2139]: Accepted publickey for deploy from 10.0.3.8 port 48498 ssh2
+2025-12-22T11:19:41.670Z web-01 nginx: 10.0.0.29 GET /api/items/204 200 3262 0.802
+2025-12-22T11:19:42.868Z web-02 sshd[2139]: Accepted publickey for deploy from 10.0.0.21 port 57216 ssh2
+2025-12-22T11:19:42.569Z web-02 sshd[2139]: Accepted publickey for deploy from 10.0.3.39 port 51271 ssh2
+2025-12-22T11:19:42.662Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:19:42.172Z db-01 sshd[2139]: Accepted publickey for deploy from 10.0.0.21 port 35986 ssh2
+2025-12-22T11:19:43.311Z db-01 sshd[2140]: Accepted publickey for deploy from 10.0.3.4 port 61330 ssh2
+{"ts":1766402385,"level":"WARN","seq":3257,"msg":"job finished","id":"268a1ded0874"}
+2025-12-22T11:19:52.860Z db-01 sshd[2140]: Accepted publickey for deploy from 10.0.0.26 port 35068 ssh2
+2025-12-22T11:19:53.923Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:20:00.772Z web-02 nginx: 10.0.2.13 GET /api/items/58 200 2380 0.908
+2025-12-22T11:20:07.518Z web-02 sshd[2140]: Accepted publickey for deploy from 10.0.3.6 port 56807 ssh2
+2025-12-22T11:20:14.975Z web-01 sshd[2140]: Accepted publickey for deploy from 10.0.1.30 port 61091 ssh2
+2025-12-22T11:20:16.446Z db-01 sshd[2140]: Accepted publickey for deploy from 10.0.0.14 port 37023 ssh2
+2025-12-22T11:20:16.778Z web-01 sshd[2140]: Accepted publickey for deploy from 10.0.3.40 port 61248 ssh2
+{"ts":1766402417,"level":"WARN","seq":3272,"msg":"job finished","id":"00adfd34ee11"}
+2025-12-22T11:20:17.504Z web-01 nginx: 10.0.3.29 GET /api/items/217 200 6601 0.760
+2025-12-22T11:20:17.355Z db-01 sshd[2141]: Accepted publickey for deploy from 10.0.2.21 port 64334 ssh2
+{"ts":1766402419,"level":"WARN","seq":3281,"msg":"job finished","id":"6448215d0594"}
+2025-12-22T11:20:19.191Z db-01 nginx: 10.0.2.27 GET /api/items/260 500 5063 0.118
+2025-12-22T11:20:20.711Z web-01 sshd[2141]: Accepted publickey for deploy from 10.0.2.22 port 41847 ssh2
+2025-12-22T11:20:21.941Z db-01 sshd[2141]: Accepted publickey for deploy from 10.0.2.40 port 31659 ssh2
+2025-12-22T11:20:22.436Z web-02 sshd[2141]: Accepted publickey for deploy from 10.0.0.39 port 57592 ssh2
+2025-12-22T11:20:24.162Z db-01 sshd[2141]: Accepted publickey for deploy from 10.0.1.37 port 33321 ssh2
+{"ts":1766402424,"level":"INFO","seq":3296,"msg":"job finished","id":"bc6ef909f8b3"}
+2025-12-22T11:20:31.268Z web-02 sshd[2142]: Accepted publickey for deploy from 10.0.2.38 port 38597 ssh2
+2025-12-22T11:20:31.180Z web-02 sshd[2142]: Accepted publickey for deploy from 10.0.1.11 port 30881 ssh2
+2025-12-22T11:20:31.337Z web-01 sshd[2142]: Accepted publickey for deploy from 10.0.0.31 port 40478 ssh2
+2025-12-22T11:20:33.352Z db-01 sshd[2142]: Accepted publickey for deploy from 10.0.1.25 port 61744 ssh2
+2025-12-22T11:20:33.284Z web-02 sshd[2142]: Accepted publickey for deploy from 10.0.3.25 port 64312 ssh2
+2025-12-22T11:20:35.010Z web-02 sshd[2142]: Accepted publickey for deploy from 10.0.0.38 port 55006 ssh2
+2025-12-22T11:20:37.101Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:20:39.198Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:20:39.438Z web-01 sshd[2143]: Accepted publickey for deploy from 10.0.0.15 port 33565 ssh2
+2025-12-22T11:20:39.478Z web-02 nginx: 10.0.1.17 GET /api/items/89 404 3055 0.285
+2025-12-22T11:20:40.269Z db-01 nginx: 10.0.1.28 GET /api/items/259 200 1005 0.178
+2025-12-22T11:20:42.572Z web-01 sshd[2143]: Accepted publickey for deploy from 10.0.3.31 port 53881 ssh2
+2025-12-22T11:20:42.272Z web-01 nginx: 10.0.1.5 GET /api/items/49 500 3273 0.409
+{"ts":1766402449,"level":"INFO","seq":3332,"msg":"job finished","id":"fe7ee0dd828b"}
+2025-12-22T11:20:51.706Z db-01 sshd[2143]: Accepted publickey for deploy from 10.0.2.37 port 45616 ssh2
+2025-12-22T11:20:52.806Z web-02 sshd[2143]: Accepted publickey for deploy from 10.0.3.33 port 37177 ssh2
+2025-12-22T11:20:59.504Z web-01 sshd[2143]: Accepted publickey for deploy from 10.0.0.20 port 57561 ssh2
+2025-12-22T11:21:00.696Z web-01 nginx: 10.0.3.27 GET /api/items/176 200 4290 0.670
+2025-12-22T11:21:01.024Z db-01 sshd[2144]: Accepted publickey for deploy from 10.0.0.15 port 56524 ssh2
+{"ts":1766402462,"level":"WARN","seq":3351,"msg":"job finished","id":"0a2e0dcbbbdd"}
+2025-12-22T11:21:02.390Z db-01 sshd[2144]: Accepted publickey for deploy from 10.0.2.34 port 60502 ssh2
+2025-12-22T11:21:03.996Z web-02 sshd[2144]: Accepted publickey for deploy from 10.0.0.1 port 36969 ssh2
+2025-12-22T11:21:03.922Z web-02 sshd[2144]: Accepted publickey for deploy from 10.0.2.32 port 36628 ssh2
+2025-12-22T11:21:03.363Z web-01 nginx: 10.0.2.35 GET /api/items/228 404 1718 0.480
+2025-12-22T11:21:03.771Z web-02 sshd[2144]: Accepted publickey for deploy from 10.0.2.28 port 36725 ssh2
+2025-12-22T11:21:03.427Z db-01 nginx: 10.0.0.14 GET /api/items/167 200 773 0.530
+2025-12-22T11:21:04.946Z db-01 sshd[2145]: Accepted publickey for deploy from 10.0.2.16 port 59043 ssh2
+2025-12-22T11:21:05.887Z db-01 sshd[2145]: Accepted publickey for deploy from 10.0.2.34 port 54065 ssh2
+2025-12-22T11:21:12.935Z web-02 sshd[2145]: Accepted publickey for deploy from 10.0.3.18 port 63351 ssh2
+2025-12-22T11:21:12.844Z web-01 sshd[2145]: Accepted publickey for deploy from 10.0.0.15 port 55910 ssh2
+2025-12-22T11:21:14.444Z web-01 sshd[2145]: Accepted publickey for deploy from 10.0.0.20 port 64548 ssh2
+2025-12-22T11:21:21.393Z web-02 sshd[2145]: Accepted publickey for deploy from 10.0.0.4 port 31011 ssh2
+2025-12-22T11:21:22.377Z web-01 nginx: 10.0.2.3 GET /api/items/178 500 7724 0.424
+2025-12-22T11:21:22.622Z db-01 sshd[2145]: Accepted publickey for deploy from 10.0.2.28 port 53208 ssh2
+2025-12-22T11:21:23.013Z web-02 sshd[2145]: Accepted publickey for deploy from 10.0.0.9 port 61253 ssh2
+2025-12-22T11:21:24.491Z web-01 sshd[2146]: Accepted publickey for deploy from 10.0.0.1 port 62113 ssh2
+2025-12-22T11:21:25.654Z web-01 sshd[2146]: Accepted publickey for deploy from 10.0.1.20 port 58281 ssh2
+2025-12-22T11:21:25.238Z web-01 nginx: 10.0.3.19 GET /api/items/16 200 4601 0.997
+2025-12-22T11:21:26.055Z web-02 nginx: 10.0.0.38 GET /api/items/265 404 1844 0.823
+2025-12-22T11:21:28.611Z web-01 sshd[2146]: Accepted publickey for deploy from 10.0.3.31 port 35471 ssh2
+2025-12-22T11:21:29.784Z web-02 sshd[2146]: Accepted publickey for deploy from 10.0.3.27 port 38590 ssh2
+2025-12-22T11:21:31.152Z web-01 nginx: 10.0.3.22 GET /api/items/93 200 785 0.524
+2025-12-22T11:21:38.893Z web-01 nginx: 10.0.0.22 GET /api/items/279 404 2829 0.700
+2025-12-22T11:21:45.478Z web-01 sshd[2146]: Accepted publickey for deploy from 10.0.3.8 port 39922 ssh2
+2025-12-22T11:21:52.271Z web-01 sshd[2147]: Accepted publickey for deploy from 10.0.1.10 port 58741 ssh2
+2025-12-22T11:21:52.137Z web-01 sshd[2147]: Accepted publickey for deploy from 10.0.1.5 port 33091 ssh2
+2025-12-22T11:21:52.439Z web-01 sshd[2147]: Accepted publickey for deploy from 10.0.2.36 port 55262 ssh2
+2025-12-22T11:21:59.720Z db-01 sshd[2147]: Accepted publickey for deploy from 10.0.0.30 port 63547 ssh2
+2025-12-22T11:21:59.143Z db-01 sshd[2147]: Accepted publickey for deploy from 10.0.3.3 port 49769 ssh2
+2025-12-22T11:22:01.501Z web-02 nginx: 10.0.3.12 GET /api/items/147 200 7202 0.970
+2025-12-22T11:22:01.742Z web-02 sshd[2147]: Accepted publickey for deploy from 10.0.1.20 port 63280 ssh2
+2025-12-22T11:22:02.842Z db-01 sshd[2147]: Accepted publickey for deploy from 10.0.1.21 port 54361 ssh2
+2025-12-22T11:22:03.758Z db-01 sshd[2147]: Accepted publickey for deploy from 10.0.3.34 port 64579 ssh2
+2025-12-22T11:22:03.948Z web-02 nginx: 10.0.1.5 GET /api/items/212 200 5271 0.925
+{"ts":1766402525,"level":"INFO","seq":3441,"msg":"job finished","id":"cfdd27b0bf17"}
+2025-12-22T11:22:07.987Z web-02 nginx: 10.0.1.20 GET /api/items/55 200 8642 0.540
+2025-12-22T11:22:14.341Z db-01 sshd[2148]: Accepted publickey for deploy from 10.0.2.27 port 54988 ssh2
+2025-12-22T11:22:21.457Z web-02 sshd[2148]: Accepted publickey for deploy from 10.0.2.24 port 30942 ssh2
+2025-12-22T11:22:22.721Z web-01 nginx: 10.0.3.13 GET /api/items/35 500 2148 0.567
+2025-12-22T11:22:24.439Z web-02 nginx: 10.0.3.33 GET /api/items/97 404 6982 0.344
+2025-12-22T11:22:25.024Z db-01 nginx: 10.0.3.34 GET /api/items/186 500 5943 0.742
+2025-12-22T11:22:26.692Z web-01 sshd[2148]: Accepted publickey for deploy from 10.0.0.37 port 45340 ssh2
+2025-12-22T11:22:27.860Z web-01 sshd[2149]: Accepted publickey for deploy from 10.0.0.2 port 64313 ssh2
+2025-12-22T11:22:29.182Z web-02 sshd[2149]: Accepted publickey for deploy from 10.0.1.33 port 34599 ssh2
+{"ts":1766402549,"level":"WARN","seq":3469,"msg":"job finished","id":"96edb04a63cf"}
+2025-12-22T11:22:29.242Z db-01 sshd[2149]: Accepted publickey for deploy from 10.0.1.20 port 45683 ssh2
+2025-12-22T11:22:29.684Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:22:29.709Z db-01 nginx: 10.0.3.7 GET /api/items/112 200 7202 0.107
+2025-12-22T11:22:29.501Z web-02 sshd[2149]: Accepted publickey for deploy from 10.0.1.12 port 39466 ssh2
+2025-12-22T11:22:30.626Z web-01 sshd[2149]: Accepted publickey for deploy from 10.0.0.28 port 56732 ssh2
+2025-12-22T11:22:37.218Z web-01 sshd[2149]: Accepted publickey for deploy from 10.0.3.31 port 31033 ssh2
+2025-12-22T11:22:37.378Z web-02 sshd[2150]: Accepted publickey for deploy from 10.0.2.28 port 44510 ssh2
+2025-12-22T11:22:37.936Z web-01 sshd[2150]: Accepted publickey for deploy from 10.0.2.27 port 42631 ssh2
+2025-12-22T11:22:37.729Z web-01 sshd[2150]: Accepted publickey for deploy from 10.0.2.15 port 44413 ssh2
+2025-12-22T11:22:39.188Z db-01 sshd[2150]: Accepted publickey for deploy from 10.0.1.11 port 41193 ssh2
+{"ts":1766402561,"level":"WARN","seq":3497,"msg":"job finished","id":"750eb240de9a"}
+2025-12-22T11:22:42.421Z web-01 nginx: 10.0.2.18 GET /api/items/62 404 7182 0.646
+2025-12-22T11:22:42.864Z db-01 sshd[2150]: Accepted publickey for deploy from 10.0.1.11 port 60625 ssh2
+2025-12-22T11:22:42.759Z web-02 sshd[2150]: Accepted publickey for deploy from 10.0.3.27 port 51795 ssh2
+2025-12-22T11:22:42.284Z web-01 sshd[2150]: Accepted publickey for deploy from 10.0.1.19 port 39213 ssh2
+{"ts":1766402563,"level":"INFO","seq":3505,"msg":"job finished","id":"889083d73863"}
+2025-12-22T11:22:50.176Z web-01 sshd[2151]: Accepted publickey for deploy from 10.0.2.17 port 60790 ssh2
+2025-12-22T11:22:51.720Z web-02 nginx: 10.0.3.37 GET /api/items/54 200 6578 0.271
+{"ts":1766402571,"level":"INFO","seq":3514,"msg":"job finished","id":"7715f563a25f"}
+2025-12-22T11:22:53.733Z web-01 sshd[2151]: Accepted publickey for deploy from 10.0.0.35 port 37778 ssh2
+{"ts":1766402574,"level":"WARN","seq":3519,"msg":"job finished","id":"5293e2a4e2ff"}
+2025-12-22T11:22:56.563Z web-02 sshd[2151]: Accepted publickey for deploy from 10.0.3.17 port 58477 ssh2
+2025-12-22T11:22:56.530Z web-02 sshd[2151]: Accepted publickey for deploy from 10.0.3.38 port 54380 ssh2
+2025-12-22T11:23:03.516Z web-01 nginx: 10.0.3.15 GET /api/items/221 500 3222 0.683
+2025-12-22T11:23:03.057Z web-02 sshd[2152]: Accepted publickey for deploy from 10.0.1.27 port 39732 ssh2
+2025-12-22T11:23:03.353Z db-01 nginx: 10.0.1.3 GET /api/items/180 404 6571 0.941
+2025-12-22T11:23:04.936Z web-02 nginx: 10.0.2.19 GET /api/items/131 404 5014 0.030
+2025-12-22T11:23:05.609Z db-01 sshd[2152]: Accepted publickey for deploy from 10.0.0.6 port 52111 ssh2
+2025-12-22T11:23:12.046Z web-02 nginx: 10.0.0.8 GET /api/items/142 500 1522 0.711
+2025-12-22T11:23:19.874Z web-02 sshd[2152]: Accepted publickey for deploy from 10.0.0.20 port 35954 ssh2
+{"ts":1766402599,"level":"WARN","seq":3545,"msg":"job finished","id":"f4863ff6d765"}
+2025-12-22T11:23:21.471Z db-01 sshd[2152]: Accepted publickey for deploy from 10.0.1.26 port 52455 ssh2
+2025-12-22T11:23:22.280Z db-01 sshd[2152]: Accepted publickey for deploy from 10.0.1.24 port 48144 ssh2
+{"ts":1766402603,"level":"WARN","seq":3551,"msg":"job finished","id":"89e900600f4e"}
+2025-12-22T11:23:23.595Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:23:25.292Z db-01 nginx: 10.0.2.20 GET /api/items/55 200 3086 0.102
+2025-12-22T11:23:32.953Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+{"ts":1766402613,"level":"INFO","seq":3561,"msg":"job finished","id":"7826313bd06f"}
+2025-12-22T11:23:34.858Z web-02 nginx: 10.0.1.32 GET /api/items/84 200 7799 0.368
+2025-12-22T11:23:36.699Z web-01 sshd[2153]: Accepted publickey for deploy from 10.0.0.11 port 50860 ssh2
+2025-12-22T11:23:37.004Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:23:44.954Z web-02 nginx: 10.0.1.39 GET /api/items/168 500 6276 0.952
+2025-12-22T11:23:46.696Z web-02 sshd[2154]: Accepted publickey for deploy from 10.0.2.24 port 42507 ssh2
+2025-12-22T11:23:47.238Z db-01 nginx: 10.0.2.24 GET /api/items/52 200 744 0.170
+2025-12-22T11:23:48.426Z web-02 sshd[2154]: Accepted publickey for deploy from 10.0.2.35 port 64495 ssh2
+2025-12-22T11:23:50.667Z db-01 sshd[2154]: Accepted publickey for deploy from 10.0.3.34 port 53008 ssh2
+2025-12-22T11:23:50.070Z web-02 nginx: 10.0.1.6 GET /api/items/17 200 6899 0.087
+2025-12-22T11:23:50.638Z web-01 nginx: 10.0.3.19 GET /api/items/221 200 2070 0.883
+2025-12-22T11:23:51.373Z web-01 nginx: 10.0.2.15 GET /api/items/230 200 4209 0.666
+{"ts":1766402632,"level":"INFO","seq":3586,"msg":"job finished","id":"7bb4f9785a11"}
+2025-12-22T11:23:53.540Z web-02 sshd[2154]: Accepted publickey for deploy from 10.0.2.1 port 39528 ssh2
+2025-12-22T11:23:53.423Z web-02 sshd[2155]: Accepted publickey for deploy from 10.0.2.38 port 34720 ssh2
+2025-12-22T11:23:53.605Z db-01 nginx: 10.0.0.33 GET /api/items/2 200 4800 0.025
+2025-12-22T11:23:55.223Z web-02 nginx: 10.0.3.28 GET /api/items/47 200 7621 0.637
+2025-12-22T11:23:57.504Z db-01 nginx: 10.0.2.31 GET /api/items/121 200 5972 0.494
+2025-12-22T11:23:57.176Z web-02 sshd[2155]: Accepted publickey for deploy from 10.0.3.28 port 38312 ssh2
+2025-12-22T11:23:58.674Z db-01 nginx: 10.0.0.7 GET /api/items/100 200 1029 0.038
+2025-12-22T11:23:59.603Z web-01 nginx: 10.0.3.2 GET /api/items/23 200 969 0.806
+2025-12-22T11:24:01.346Z web-01 nginx: 10.0.3.17 GET /api/items/270 500 6525 0.335
+2025-12-22T11:24:02.409Z web-01 sshd[2155]: Accepted publickey for deploy from 10.0.3.1 port 47209 ssh2
+2025-12-22T11:24:03.911Z db-01 sshd[2156]: Accepted publickey for deploy from 10.0.1.25 port 45004 ssh2
+2025-12-22T11:24:03.351Z web-01 sshd[2156]: Accepted publickey for deploy from 10.0.3.31 port 32807 ssh2
+2025-12-22T11:24:03.584Z db-01 sshd[2156]: Accepted publickey for deploy from 10.0.0.15 port 63462 ssh2
+2025-12-22T11:24:10.720Z web-02 sshd[2156]: Accepted publickey for deploy from 10.0.1.38 port 44228 ssh2
+2025-12-22T11:24:11.259Z web-02 sshd[2156]: Accepted publickey for deploy from 10.0.2.20 port 39443 ssh2
+2025-12-22T11:24:11.392Z db-01 sshd[2156]: Accepted publickey for deploy from 10.0.0.20 port 43062 ssh2
+2025-12-22T11:24:12.930Z db-01 sshd[2156]: Accepted publickey for deploy from 10.0.3.33 port 62074 ssh2
+2025-12-22T11:24:14.522Z web-02 sshd[2156]: Accepted publickey for deploy from 10.0.2.19 port 40752 ssh2
+2025-12-22T11:24:14.664Z web-02 nginx: 10.0.0.7 GET /api/items/263 200 8346 0.171
+2025-12-22T11:24:21.247Z web-02 sshd[2157]: Accepted publickey for deploy from 10.0.1.24 port 38698 ssh2
+2025-12-22T11:24:22.895Z db-01 sshd[2157]: Accepted publickey for deploy from 10.0.1.28 port 34650 ssh2
+2025-12-22T11:24:22.233Z web-02 sshd[2157]: Accepted publickey for deploy from 10.0.0.5 port 30724 ssh2
+2025-12-22T11:24:24.584Z web-01 sshd[2157]: Accepted publickey for deploy from 10.0.3.18 port 64581 ssh2
+2025-12-22T11:24:25.445Z db-01 sshd[2157]: Accepted publickey for deploy from 10.0.3.20 port 38260 ssh2
+{"ts":1766402666,"level":"INFO","seq":3647,"msg":"job finished","id":"9624db991986"}
+2025-12-22T11:24:26.279Z db-01 sshd[2157]: Accepted publickey for deploy from 10.0.3.28 port 53438 ssh2
+2025-12-22T11:24:27.618Z web-01 nginx: 10.0.1.35 GET /api/items/154 500 4706 0.986
+2025-12-22T11:24:34.313Z db-01 sshd[2157]: Accepted publickey for deploy from 10.0.2.9 port 63894 ssh2
+2025-12-22T11:24:34.802Z db-01 nginx: 10.0.3.26 GET /api/items/118 200 4686 0.384
+{"ts":1766402675,"level":"INFO","seq":3662,"msg":"job finished","id":"876e0d86f17a"}
+2025-12-22T11:24:36.610Z web-01 sshd[2158]: Accepted publickey for deploy from 10.0.2.25 port 46344 ssh2
+2025-12-22T11:24:36.091Z web-02 sshd[2158]: Accepted publickey for deploy from 10.0.0.40 port 37962 ssh2
+2025-12-22T11:24:43.668Z web-01 sshd[2158]: Accepted publickey for deploy from 10.0.1.30 port 60849 ssh2
+2025-12-22T11:24:43.597Z web-01 nginx: 10.0.3.25 GET /api/items/238 200 4786 0.690
+2025-12-22T11:24:44.258Z web-02 sshd[2158]: Accepted publickey for deploy from 10.0.3.29 port 55254 ssh2
+2025-12-22T11:24:46.469Z web-02 nginx: 10.0.3.22 GET /api/items/114 200 2589 0.462
+2025-12-22T11:24:46.564Z db-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:24:48.414Z web-02 sshd[2159]: Accepted publickey for deploy from 10.0.0.40 port 55075 ssh2
+2025-12-22T11:24:50.606Z web-02 sshd[2159]: Accepted publickey for deploy from 10.0.2.9 port 58828 ssh2
+2025-12-22T11:24:51.979Z db-01 nginx: 10.0.2.24 GET /api/items/237 404 7248 0.405
+2025-12-22T11:24:52.580Z web-01 sshd[2159]: Accepted publickey for deploy from 10.0.3.19 port 35166 ssh2
+2025-12-22T11:24:54.231Z web-01 sshd[2159]: Accepted publickey for deploy from 10.0.3.14 port 55065 ssh2
+2025-12-22T11:24:55.067Z web-02 sshd[2159]: Accepted publickey for deploy from 10.0.1.16 port 32636 ssh2
+2025-12-22T11:24:56.134Z db-01 nginx: 10.0.3.1 GET /api/items/273 200 5340 0.910
+2025-12-22T11:24:57.823Z db-01 sshd[2159]: Accepted publickey for deploy from 10.0.0.7 port 41505 ssh2
+2025-12-22T11:24:58.888Z web-02 sshd[2159]: Accepted publickey for deploy from 10.0.0.7 port 63780 ssh2
+2025-12-22T11:24:58.722Z web-01 nginx: 10.0.1.9 GET /api/items/198 200 7690 0.521
+2025-12-22T11:24:58.311Z web-02 sshd[2160]: Accepted publickey for deploy from 10.0.2.13 port 54836 ssh2
+{"ts":1766402705,"level":"WARN","seq":3717,"msg":"job finished","id":"9ce2545bccc7"}
+2025-12-22T11:25:05.691Z web-01 sshd[2160]: Accepted publickey for deploy from 10.0.1.35 port 34216 ssh2
+2025-12-22T11:25:06.089Z web-01 sshd[2160]: Accepted publickey for deploy from 10.0.0.10 port 62741 ssh2
+2025-12-22T11:25:07.228Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:25:07.966Z web-02 sshd[2160]: Accepted publickey for deploy from 10.0.2.15 port 39064 ssh2
+2025-12-22T11:25:08.310Z db-01 sshd[2160]: Accepted publickey for deploy from 10.0.3.25 port 31812 ssh2
+{"ts":1766402715,"level":"INFO","seq":3730,"msg":"job finished","id":"0e0048fcd483"}
+2025-12-22T11:25:15.592Z web-02 sshd[2161]: Accepted publickey for deploy from 10.0.2.37 port 49040 ssh2
+2025-12-22T11:25:16.920Z db-01 sshd[2161]: Accepted publickey for deploy from 10.0.3.7 port 30016 ssh2
+2025-12-22T11:25:16.455Z web-01 nginx: 10.0.1.34 GET /api/items/136 200 2113 0.845
+{"ts":1766402716,"level":"WARN","seq":3742,"msg":"job finished","id":"f084f920a3ad"}
+2025-12-22T11:25:16.729Z db-01 sshd[2161]: Accepted publickey for deploy from 10.0.3.17 port 35208 ssh2
+2025-12-22T11:25:17.088Z web-01 sshd[2161]: Accepted publickey for deploy from 10.0.0.7 port 35399 ssh2
+2025-12-22T11:25:18.985Z web-02 sshd[2161]: Accepted publickey for deploy from 10.0.1.22 port 57922 ssh2
+2025-12-22T11:25:20.696Z db-01 sshd[2161]: Accepted publickey for deploy from 10.0.2.38 port 38389 ssh2
+2025-12-22T11:25:20.784Z web-01 sshd[2161]: Accepted publickey for deploy from 10.0.0.4 port 36693 ssh2
+2025-12-22T11:25:22.635Z db-01 sshd[2162]: Accepted publickey for deploy from 10.0.1.8 port 47931 ssh2
+{"ts":1766402723,"level":"WARN","seq":3758,"msg":"job finished","id":"ebb6adecd7cb"}
+2025-12-22T11:25:30.738Z web-02 nginx: 10.0.1.37 GET /api/items/192 200 2525 0.469
+2025-12-22T11:25:30.088Z web-01 sshd[2162]: Accepted publickey for deploy from 10.0.2.5 port 53791 ssh2
+2025-12-22T11:25:30.132Z web-02 sshd[2162]: Accepted publickey for deploy from 10.0.2.19 port 46105 ssh2
+2025-12-22T11:25:30.145Z web-02 nginx: 10.0.3.16 GET /api/items/125 200 7086 0.174
+2025-12-22T11:25:31.609Z web-02 sshd[2162]: Accepted publickey for deploy from 10.0.1.7 port 49312 ssh2
+2025-12-22T11:25:32.657Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:25:32.188Z web-01 nginx: 10.0.3.37 GET /api/items/189 200 1307 0.957
+2025-12-22T11:25:32.707Z db-01 nginx: 10.0.1.33 GET /api/items/94 200 8090 0.540
+2025-12-22T11:25:34.204Z db-01 nginx: 10.0.3.9 GET /api/items/239 500 2056 0.336
+{"ts":1766402735,"level":"INFO","seq":3784,"msg":"job finished","id":"a48b7d500dcd"}
+2025-12-22T11:25:35.243Z web-02 nginx: 10.0.3.32 GET /api/items/198 200 2341 0.016
+2025-12-22T11:25:35.259Z web-01 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:25:36.712Z db-01 sshd[2163]: Accepted publickey for deploy from 10.0.3.18 port 61346 ssh2
+{"ts":1766402736,"level":"INFO","seq":3794,"msg":"job finished","id":"8655a29ec733"}
+2025-12-22T11:25:36.343Z web-02 sshd[2163]: Accepted publickey for deploy from 10.0.2.7 port 63126 ssh2
+2025-12-22T11:25:36.604Z db-01 sshd[2163]: Accepted publickey for deploy from 10.0.3.25 port 38467 ssh2
+2025-12-22T11:25:38.316Z db-01 sshd[2164]: Accepted publickey for deploy from 10.0.1.1 port 56965 ssh2
+2025-12-22T11:25:38.148Z web-01 sshd[2164]: Accepted publickey for deploy from 10.0.0.13 port 40725 ssh2
+2025-12-22T11:25:39.838Z web-02 nginx: 10.0.2.7 GET /api/items/40 200 2395 0.890
+2025-12-22T11:25:40.055Z web-01 nginx: 10.0.2.6 GET /api/items/231 200 6507 0.766
+2025-12-22T11:25:47.203Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+{"ts":1766402754,"level":"WARN","seq":3814,"msg":"job finished","id":"469381a051b9"}
+2025-12-22T11:25:55.915Z web-01 nginx: 10.0.0.40 GET /api/items/10 200 659 0.746
+2025-12-22T11:26:02.734Z db-01 sshd[2164]: Accepted publickey for deploy from 10.0.0.6 port 55330 ssh2
+2025-12-22T11:26:02.773Z web-02 worker: Falha na conexão com o serviço, nova tentativa em 5 s
+2025-12-22T11:26:02.763Z web-02 sshd[2165]: Accepted publickey for deploy from 10.0.1.29 port 46439 ssh2
+2025-12-22T11:26:02.143Z web-02 sshd[2165]: Accepted publickey for deploy from 10.0.3.28 port 31516 ssh2
+2025-12-22T11:26:04.913Z web-01 sshd[2165]: Accepted publickey for deploy from 10.0.3.3 port 48025 ssh2
+{"ts":1766402765,"level":"INFO","seq":3829,"msg":"job finished","id":"e1b799fc7831"}
+2025-12-22T11:26:07.198Z web-02 nginx: 10.0.1.29 GET /api/items/248 404 8324 0.577
+{"ts":1766402767,"level":"WARN","seq":3833,"msg":"job finished","id":"1ad4e24fb1a0"}
+{"ts":1766402774,"level":"WARN","seq":3834,"msg":"job finished","id":"5de90ac4dd2d"}
+2025-12-22T11:26:15.784Z web-02 sshd[2165]: Accepted publickey for deploy from 10.0.1.31 port 42858 ssh2
+2025-12-22T11:26:22.766Z db-01 nginx: 10.0.2.9 GET /api/items/141 200 7133 0.067
+{"ts":1766402789,"level":"INFO","seq":3841,"msg":"job finished","id":"9082f080d37d"}
+{"ts":1766402796,"level":"WARN","seq":3844,"msg":"job finished","id":"3362b1fcbf2a"}
+2025-12-22T11:26:36.060Z web-01 sshd[2166]: Accepted publickey for deploy from 10.0.0.27 port 48587 ssh2
+2025-12-22T11:26:36.258Z web-02 sshd[2166]: Accepted publickey for deploy from 10.0.2.11 port 53098 ssh2
+2025-12-22T11:26:43.876Z db-01 nginx: 10.0.2.9 GET /api/items/292 500 3157 0.254
+2025-12-22T11:26:43.573Z web-02 nginx: 10.0.0.21 GET /api/items/269 200 5675 0.308

@@ -1,0 +1,34 @@
+name: release
+
+# Publishing a GitHub release builds the programs and attaches them to it.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: ubuntu-latest, name: linux-x86_64, program: dejalog }
+          - { os: windows-latest, name: windows-x86_64.exe, program: dejalog.exe }
+          - { os: macos-latest, name: macos-arm64, program: dejalog }
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - name: The tag must match the version
+        run: test "$GITHUB_REF_NAME" = "v$(cargo metadata --no-deps --format-version 1 | jq -r '.packages[0].version')"
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: cargo build --release --locked
+      - run: |
+          cp "target/release/${{ matrix.program }}" "dejalog-${{ matrix.name }}"
+          gh release upload "$GITHUB_REF_NAME" "dejalog-${{ matrix.name }}"
+        env:
+          GH_TOKEN: ${{ github.token }}

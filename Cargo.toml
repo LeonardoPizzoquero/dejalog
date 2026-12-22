@@ -1,0 +1,18 @@
+[package]
+name = "dejalog"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+authors = ["Leonardo Pizzoquero"]
+description = "Lossless compression for logs and JSON lines that predicts whole words and numbers: much smaller files than xz or zstd"
+license = "MIT"
+repository = "https://github.com/LeonardoPizzoquero/dejalog"
+keywords = ["compression", "log", "json", "context-mixing", "cli"]
+categories = ["compression", "command-line-utilities"]
+include = ["src/**", "tests/**", "Cargo.toml", "README.md", "LICENSE"]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.release]
+codegen-units = 1
