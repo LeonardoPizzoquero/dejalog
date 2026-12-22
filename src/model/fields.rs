@@ -86,9 +86,9 @@ impl LineModel {
         let mut best = MIN_FIELD_SCORE - 1;
         if advice.varies {
             let mut gain = MIN_GAIN;
-            for j in 0..count {
-                if link.gains[j] > gain {
-                    gain = link.gains[j];
+            for (j, &g) in link.gains[..count].iter().enumerate() {
+                if g > gain {
+                    gain = g;
                     advice.nearest = Some(j);
                 }
             }

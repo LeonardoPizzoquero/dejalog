@@ -12,7 +12,7 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: rustup toolchain install stable --profile minimal --component rustfmt,clippy && rustup default stable
       - run: cargo fmt --check
       - run: cargo clippy --all-targets --locked
@@ -23,7 +23,7 @@ jobs:
   oldest-rust:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: rustup toolchain install 1.85 --profile minimal
       - run: cargo +1.85 check --locked
 
@@ -36,7 +36,7 @@ jobs:
         # macOS is ARM: the golden file proves that every kind of machine predicts the same.
         os: [ubuntu-latest, windows-latest, macos-latest]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: rustup toolchain install stable --profile minimal && rustup default stable
       # The model is slow without optimization; overflow checks stay on to catch arithmetic mistakes.
       - run: cargo test --release --locked
